@@ -1,0 +1,467 @@
+[
+ {
+  "word": "About",
+  "start": 0.0,
+  "end": 0.313
+ },
+ {
+  "word": "a",
+  "start": 0.348,
+  "end": 0.372
+ },
+ {
+  "word": "hundred",
+  "start": 0.441,
+  "end": 0.72
+ },
+ {
+  "word": "thousand",
+  "start": 0.755,
+  "end": 1.091
+ },
+ {
+  "word": "cloud",
+  "start": 1.149,
+  "end": 1.393
+ },
+ {
+  "word": "droplets",
+  "start": 1.416,
+  "end": 1.846
+ },
+ {
+  "word": "vanish",
+  "start": 1.904,
+  "end": 2.299
+ },
+ {
+  "word": "to",
+  "start": 2.345,
+  "end": 2.415
+ },
+ {
+  "word": "make",
+  "start": 2.473,
+  "end": 2.635
+ },
+ {
+  "word": "one",
+  "start": 2.694,
+  "end": 2.902
+ },
+ {
+  "word": "big",
+  "start": 2.961,
+  "end": 3.135
+ },
+ {
+  "word": "snowflake.",
+  "start": 3.193,
+  "end": 3.959
+ },
+ {
+  "word": "It's",
+  "start": 4.4,
+  "end": 4.598
+ },
+ {
+  "word": "below",
+  "start": 4.644,
+  "end": 4.899
+ },
+ {
+  "word": "freezing",
+  "start": 4.969,
+  "end": 5.329
+ },
+ {
+  "word": "in",
+  "start": 5.375,
+  "end": 5.422
+ },
+ {
+  "word": "here,",
+  "start": 5.48,
+  "end": 5.84
+ },
+ {
+  "word": "yet",
+  "start": 5.991,
+  "end": 6.153
+ },
+ {
+  "word": "most",
+  "start": 6.223,
+  "end": 6.478
+ },
+ {
+  "word": "are",
+  "start": 6.525,
+  "end": 6.641
+ },
+ {
+  "word": "still",
+  "start": 6.676,
+  "end": 6.873
+ },
+ {
+  "word": "liquid.",
+  "start": 6.931,
+  "end": 7.488
+ },
+ {
+  "word": "They",
+  "start": 7.999,
+  "end": 8.162
+ },
+ {
+  "word": "need",
+  "start": 8.22,
+  "end": 8.406
+ },
+ {
+  "word": "something",
+  "start": 8.464,
+  "end": 8.766
+ },
+ {
+  "word": "to",
+  "start": 8.8,
+  "end": 8.847
+ },
+ {
+  "word": "freeze",
+  "start": 8.905,
+  "end": 9.16
+ },
+ {
+  "word": "onto,",
+  "start": 9.207,
+  "end": 9.601
+ },
+ {
+  "word": "like",
+  "start": 9.636,
+  "end": 9.822
+ },
+ {
+  "word": "dust.",
+  "start": 9.88,
+  "end": 10.472
+ },
+ {
+  "word": "One",
+  "start": 11.169,
+  "end": 11.401
+ },
+ {
+  "word": "does,",
+  "start": 11.436,
+  "end": 11.993
+ },
+ {
+  "word": "and",
+  "start": 12.121,
+  "end": 12.26
+ },
+ {
+  "word": "becomes",
+  "start": 12.307,
+  "end": 12.678
+ },
+ {
+  "word": "a",
+  "start": 12.725,
+  "end": 12.748
+ },
+ {
+  "word": "tiny",
+  "start": 12.817,
+  "end": 13.189
+ },
+ {
+  "word": "six-sided",
+  "start": 13.305,
+  "end": 13.932
+ },
+ {
+  "word": "ice",
+  "start": 14.002,
+  "end": 14.222
+ },
+ {
+  "word": "prism.",
+  "start": 14.257,
+  "end": 14.826
+ },
+ {
+  "word": "Now",
+  "start": 15.639,
+  "end": 15.871
+ },
+ {
+  "word": "its",
+  "start": 15.941,
+  "end": 16.08
+ },
+ {
+  "word": "neighbors",
+  "start": 16.138,
+  "end": 16.498
+ },
+ {
+  "word": "shrink",
+  "start": 16.544,
+  "end": 16.811
+ },
+ {
+  "word": "into",
+  "start": 16.858,
+  "end": 17.009
+ },
+ {
+  "word": "vapor,",
+  "start": 17.067,
+  "end": 17.578
+ },
+ {
+  "word": "and",
+  "start": 17.752,
+  "end": 17.891
+ },
+ {
+  "word": "the",
+  "start": 17.937,
+  "end": 18.007
+ },
+ {
+  "word": "crystal",
+  "start": 18.054,
+  "end": 18.413
+ },
+ {
+  "word": "takes",
+  "start": 18.472,
+  "end": 18.75
+ },
+ {
+  "word": "it.",
+  "start": 18.82,
+  "end": 19.098
+ },
+ {
+  "word": "Its",
+  "start": 19.54,
+  "end": 19.737
+ },
+ {
+  "word": "corners",
+  "start": 19.807,
+  "end": 20.19
+ },
+ {
+  "word": "stick",
+  "start": 20.236,
+  "end": 20.457
+ },
+ {
+  "word": "out",
+  "start": 20.503,
+  "end": 20.619
+ },
+ {
+  "word": "farthest,",
+  "start": 20.689,
+  "end": 21.351
+ },
+ {
+  "word": "so",
+  "start": 21.444,
+  "end": 21.56
+ },
+ {
+  "word": "they",
+  "start": 21.618,
+  "end": 21.722
+ },
+ {
+  "word": "grow",
+  "start": 21.757,
+  "end": 21.92
+ },
+ {
+  "word": "fastest.",
+  "start": 21.989,
+  "end": 22.79
+ },
+ {
+  "word": "Six",
+  "start": 23.394,
+  "end": 23.661
+ },
+ {
+  "word": "branches.",
+  "start": 23.742,
+  "end": 24.462
+ },
+ {
+  "word": "Nothing",
+  "start": 25.066,
+  "end": 25.403
+ },
+ {
+  "word": "tells",
+  "start": 25.461,
+  "end": 25.716
+ },
+ {
+  "word": "those",
+  "start": 25.763,
+  "end": 25.972
+ },
+ {
+  "word": "six",
+  "start": 26.006,
+  "end": 26.215
+ },
+ {
+  "word": "arms",
+  "start": 26.297,
+  "end": 26.552
+ },
+ {
+  "word": "to",
+  "start": 26.61,
+  "end": 26.668
+ },
+ {
+  "word": "match.",
+  "start": 26.738,
+  "end": 27.249
+ },
+ {
+  "word": "When",
+  "start": 27.632,
+  "end": 27.806
+ },
+ {
+  "word": "they",
+  "start": 27.841,
+  "end": 27.945
+ },
+ {
+  "word": "do,",
+  "start": 28.003,
+  "end": 28.398
+ },
+ {
+  "word": "it's",
+  "start": 28.491,
+  "end": 28.665
+ },
+ {
+  "word": "because",
+  "start": 28.712,
+  "end": 29.025
+ },
+ {
+  "word": "they",
+  "start": 29.048,
+  "end": 29.164
+ },
+ {
+  "word": "fell",
+  "start": 29.234,
+  "end": 29.42
+ },
+ {
+  "word": "through",
+  "start": 29.478,
+  "end": 29.733
+ },
+ {
+  "word": "the",
+  "start": 29.78,
+  "end": 29.849
+ },
+ {
+  "word": "same",
+  "start": 29.896,
+  "end": 30.14
+ },
+ {
+  "word": "air.",
+  "start": 30.174,
+  "end": 30.674
+ },
+ {
+  "word": "So,",
+  "start": 31.184,
+  "end": 31.765
+ },
+ {
+  "word": "that",
+  "start": 31.881,
+  "end": 32.078
+ },
+ {
+  "word": "flake",
+  "start": 32.16,
+  "end": 32.473
+ },
+ {
+  "word": "on",
+  "start": 32.508,
+  "end": 32.578
+ },
+ {
+  "word": "your",
+  "start": 32.624,
+  "end": 32.74
+ },
+ {
+  "word": "glove?",
+  "start": 32.775,
+  "end": 33.344
+ },
+ {
+  "word": "It",
+  "start": 33.785,
+  "end": 33.924
+ },
+ {
+  "word": "used",
+  "start": 33.994,
+  "end": 34.191
+ },
+ {
+  "word": "to",
+  "start": 34.226,
+  "end": 34.273
+ },
+ {
+  "word": "be",
+  "start": 34.331,
+  "end": 34.412
+ },
+ {
+  "word": "a",
+  "start": 34.447,
+  "end": 34.47
+ },
+ {
+  "word": "piece",
+  "start": 34.505,
+  "end": 34.725
+ },
+ {
+  "word": "of",
+  "start": 34.76,
+  "end": 34.807
+ },
+ {
+  "word": "cloud.",
+  "start": 34.876,
+  "end": 35.619
+ }
+]

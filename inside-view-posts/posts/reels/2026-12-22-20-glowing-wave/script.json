@@ -1,0 +1,126 @@
+{
+ "number": 20,
+ "title": "Inside a Wave That Glows at Night",
+ "series": "inside view",
+ "topic": "tiny life",
+ "hook": "question",
+ "beats": [
+  {
+   "text": "Why does this wave light up only when it breaks?",
+   "media": "video",
+   "ref": "https://latzlab.ucsd.edu/bioluminescence/dinoflagellates-and-red-tides/dinoflagellate-bioluminescence/",
+   "prompt": "Very close low view of a small ocean wave breaking at night, its curling crest and foam glowing vivid electric blue, the dark smooth water in front of it not glowing, black sky."
+  },
+  {
+   "text": "Every spark is one living cell, called a dinoflagellate.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029497/",
+   "prompt": "Microscopic view inside dark blue sea water at night: a clear, glassy, spindle-shaped single cell with pointed ends, like Pyrocystis, a small golden mass in its middle and fine clear strands inside, large in the upper middle of the frame, several more of the same cells drifting blurred behind it, faint blue rim light.",
+   "label": "DINOFLAGELLATE@dinoflagellate",
+   "point": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "text": "Inside are tiny packets, holding light's fuel and its enzyme.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029497/",
+   "prompt": "Inside a living cell: many small round smooth translucent packets like tiny beads, dim dusky blue, sitting along a thin curved glistening clear membrane that sweeps across the frame, golden-green blurred cell parts behind.",
+   "label": "SCINTILLON@packets",
+   "point": [
+    0.47,
+    0.54
+   ]
+  },
+  {
+   "text": "But nothing happens. They're missing acid.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029497/",
+   "prompt": "Extreme macro of one single round translucent packet attached by a short neck to a thin clear membrane, packed with small dull grey-blue and amber protein blobs, dark and not glowing, moody low light."
+  },
+  {
+   "text": "And there's a whole sac of it right next door.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029497/",
+   "prompt": "Inside a living cell: a huge clear balloon-like sac filled with pale yellow-green fluid takes up most of the frame, its thin glistening membrane curving across, several small dim blue round packets on the membrane bulging into the sac.",
+   "label": "VACUOLE@sac",
+   "point": [
+    0.35,
+    0.42
+   ]
+  },
+  {
+   "text": "Then the wave breaks, and moving water strains the cell.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029497/",
+   "prompt": "Microscopic view: a clear, glassy, spindle-shaped single cell with pointed ends, like Pyrocystis, a small golden mass in its middle and fine clear strands inside, tilted, slightly bent by strong swirling streams of dark blue water rushing past it, fine streak lines and tiny bubbles curling around it, the cell whole and unbroken."
+  },
+  {
+   "text": "An electrical signal sweeps across the sac.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029497/",
+   "prompt": "A huge thin glistening clear membrane inside a living cell, seen from very close and curving across the whole frame, one soft bright ring-shaped ripple of pale violet-white light spreading along its surface, small dim blue round packets sitting on it."
+  },
+  {
+   "text": "Gates open. Acid floods the packets. Flash.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5298346/",
+   "prompt": "Extreme macro of one round translucent packet on a thin membrane, small channel-shaped protein gates open in its skin, a stream of tiny bright yellow specks pouring through them into the packet, the inside of the packet blazing brilliant electric blue."
+  },
+  {
+   "text": "All that in less than a fiftieth of a second.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029497/",
+   "prompt": "Microscopic view in black sea water: a clear, glassy, spindle-shaped single cell with pointed ends, like Pyrocystis, a small golden mass in its middle and fine clear strands inside, blazing brilliant electric blue from hundreds of tiny points of light inside it, large in the frame."
+  },
+  {
+   "text": "That flash startles whatever's eating it.",
+   "media": "video",
+   "ref": "https://latzlab.ucsd.edu/bioluminescence/dinoflagellates-and-red-tides/dinoflagellate-bioluminescence/",
+   "prompt": "Microscopic view in black sea water: a small see-through copepod with long antennae, whole and unharmed, lit up blue by a brilliantly glowing blue spindle-shaped cell right in front of it, the cell bright in the upper middle of the frame."
+  },
+  {
+   "text": "The wave just tripped the alarm.",
+   "media": "video",
+   "ref": "https://latzlab.ucsd.edu/bioluminescence/dinoflagellates-and-red-tides/dinoflagellate-bioluminescence/",
+   "prompt": "The wave clip of beat 1 again, pushing in slowly."
+  }
+ ],
+ "caption_short": "The blue glow in a breaking wave is thousands of single cells reacting to being shaken. What do you think they'd do on a perfectly calm night?",
+ "caption": "Some nights, the sea looks switched on. A wave rolls in dark, breaks, and turns electric blue.\n\nYou can do the same thing with your hand. Swish it through the right water and the light follows your fingers.\n\nWhat you're seeing is dinoflagellates, single cells that drift near the surface. Each one keeps its light chemistry in tiny packets called scintillons. Think of a flashlight with the switch off: everything is in there, waiting.\n\nThe switch is acid. When moving water strains the cell, a signal runs across its big inner sac, the vacuole. Channels open, protons rush into the packets, and they light up. From touch to light takes under 20 milliseconds, one of the fastest processes known in cells.\n\nThe stranger part is that some of them take the kit apart at dawn. One species destroys its packets every morning and starts building new ones at dusk.\n\nWhy bother? The flash startles small grazers, so they eat less. It may also work as a burglar alarm, calling in something bigger to eat the grazer.\n\nThe insides here are simplified and not to scale, and some colors are added. Some of the details are still being worked out.\n\nWhy do you think so much light in the sea is blue?",
+ "hashtags": [
+  "#Bioluminescence",
+  "#Plankton",
+  "#MarineBiology",
+  "#Ocean",
+  "#Science"
+ ],
+ "keywords": [
+  "bioluminescent waves",
+  "why does the ocean glow",
+  "dinoflagellates",
+  "glowing beach",
+  "sea sparkle"
+ ],
+ "thumbnail": {
+  "image": "img/b9.png"
+ },
+ "sources": [
+  {
+   "name": "Latz Laboratory, Scripps Institution of Oceanography, UC San Diego",
+   "url": "https://latzlab.ucsd.edu/bioluminescence/dinoflagellates-and-red-tides/dinoflagellate-bioluminescence/",
+   "quote": "any mechanical stress of sufficient magnitude, such as the forces in waves, surge, or by swimming animals (including us) can also trigger the luminescence. The time from stimulus to light emission is less than 20 ms, making it one of the most rapid cellular processes known. Dinoflagellate flashes cause a startle response in their predators, disrupting their feeding behavior and resulting in a decrease in grazing rate ... also thought to act as a \"burglar alarm\" to attract a secondary predator"
+  },
+  {
+   "name": "Valiadi & Iglesias-Rodriguez 2013, Microorganisms (review)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029497/",
+   "quote": "The production of light occurs in organelles termed scintillons, which contain the luciferin substrate, the luciferase enzyme (LCF) and, in some species, a luciferin binding protein. The shear stress exerted on the cell membrane triggers a mechanotransduction pathway to generate an action potential across the vacuole membrane and the associated scintillons. The influx of protons from the acidic vacuole rapidly lowers the pH of the scintillons and activates the bioluminescence chemistry. The LCF, LBP, luciferin, and the scintillons themselves are destroyed at dawn and then begin to be resynthesized at dusk"
+  },
+  {
+   "name": "Rodriguez et al. 2017, PLoS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5298346/",
+   "quote": "opens in response to depolarizing voltage across the vacuole membrane of bioluminescent dinoflagellates and conducts protons into specialized luminescence compartments (scintillons), thereby causing a pH drop that triggers light emission."
+  }
+ ]
+}

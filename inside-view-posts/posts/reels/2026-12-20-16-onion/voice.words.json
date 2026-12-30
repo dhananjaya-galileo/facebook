@@ -1,0 +1,467 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.151
+ },
+ {
+  "word": "chemical",
+  "start": 0.197,
+  "end": 0.569
+ },
+ {
+  "word": "that",
+  "start": 0.627,
+  "end": 0.731
+ },
+ {
+  "word": "makes",
+  "start": 0.766,
+  "end": 0.964
+ },
+ {
+  "word": "you",
+  "start": 0.998,
+  "end": 1.08
+ },
+ {
+  "word": "cry",
+  "start": 1.149,
+  "end": 1.451
+ },
+ {
+  "word": "isn't",
+  "start": 1.544,
+  "end": 1.788
+ },
+ {
+  "word": "in",
+  "start": 1.834,
+  "end": 1.904
+ },
+ {
+  "word": "a",
+  "start": 1.95,
+  "end": 1.974
+ },
+ {
+  "word": "whole",
+  "start": 2.032,
+  "end": 2.241
+ },
+ {
+  "word": "onion.",
+  "start": 2.299,
+  "end": 2.856
+ },
+ {
+  "word": "Your",
+  "start": 3.1,
+  "end": 3.262
+ },
+ {
+  "word": "knife",
+  "start": 3.309,
+  "end": 3.576
+ },
+ {
+  "word": "makes",
+  "start": 3.622,
+  "end": 3.866
+ },
+ {
+  "word": "it.",
+  "start": 3.924,
+  "end": 4.203
+ },
+ {
+  "word": "Inside",
+  "start": 4.586,
+  "end": 5.085
+ },
+ {
+  "word": "each",
+  "start": 5.132,
+  "end": 5.317
+ },
+ {
+  "word": "cell,",
+  "start": 5.375,
+  "end": 5.747
+ },
+ {
+  "word": "an",
+  "start": 5.77,
+  "end": 5.851
+ },
+ {
+  "word": "enzyme",
+  "start": 5.933,
+  "end": 6.455
+ },
+ {
+  "word": "sits",
+  "start": 6.502,
+  "end": 6.745
+ },
+ {
+  "word": "locked",
+  "start": 6.838,
+  "end": 7.198
+ },
+ {
+  "word": "in",
+  "start": 7.233,
+  "end": 7.303
+ },
+ {
+  "word": "a",
+  "start": 7.349,
+  "end": 7.372
+ },
+ {
+  "word": "sac,",
+  "start": 7.442,
+  "end": 7.883
+ },
+ {
+  "word": "the",
+  "start": 7.906,
+  "end": 7.988
+ },
+ {
+  "word": "vacuole.",
+  "start": 8.034,
+  "end": 8.719
+ },
+ {
+  "word": "The",
+  "start": 9.044,
+  "end": 9.149
+ },
+ {
+  "word": "stuff",
+  "start": 9.207,
+  "end": 9.439
+ },
+ {
+  "word": "it",
+  "start": 9.485,
+  "end": 9.543
+ },
+ {
+  "word": "reacts",
+  "start": 9.601,
+  "end": 10.019
+ },
+ {
+  "word": "with",
+  "start": 10.066,
+  "end": 10.24
+ },
+ {
+  "word": "waits",
+  "start": 10.31,
+  "end": 10.623
+ },
+ {
+  "word": "just",
+  "start": 10.693,
+  "end": 10.89
+ },
+ {
+  "word": "outside.",
+  "start": 10.937,
+  "end": 11.68
+ },
+ {
+  "word": "The",
+  "start": 11.923,
+  "end": 12.04
+ },
+ {
+  "word": "blade",
+  "start": 12.086,
+  "end": 12.446
+ },
+ {
+  "word": "squeezes",
+  "start": 12.504,
+  "end": 13.038
+ },
+ {
+  "word": "until",
+  "start": 13.096,
+  "end": 13.328
+ },
+ {
+  "word": "cells",
+  "start": 13.398,
+  "end": 13.723
+ },
+ {
+  "word": "burst,",
+  "start": 13.804,
+  "end": 14.373
+ },
+ {
+  "word": "and",
+  "start": 14.443,
+  "end": 14.582
+ },
+ {
+  "word": "the",
+  "start": 14.628,
+  "end": 14.698
+ },
+ {
+  "word": "two",
+  "start": 14.745,
+  "end": 14.93
+ },
+ {
+  "word": "mix.",
+  "start": 15.023,
+  "end": 15.557
+ },
+ {
+  "word": "A",
+  "start": 15.882,
+  "end": 15.952
+ },
+ {
+  "word": "second",
+  "start": 16.068,
+  "end": 16.405
+ },
+ {
+  "word": "enzyme",
+  "start": 16.474,
+  "end": 16.974
+ },
+ {
+  "word": "finishes",
+  "start": 17.032,
+  "end": 17.438
+ },
+ {
+  "word": "the",
+  "start": 17.496,
+  "end": 17.566
+ },
+ {
+  "word": "job.",
+  "start": 17.612,
+  "end": 18.158
+ },
+ {
+  "word": "Now",
+  "start": 18.483,
+  "end": 18.727
+ },
+ {
+  "word": "it",
+  "start": 18.808,
+  "end": 18.878
+ },
+ {
+  "word": "stings.",
+  "start": 18.936,
+  "end": 19.656
+ },
+ {
+  "word": "Cornell",
+  "start": 19.981,
+  "end": 20.364
+ },
+ {
+  "word": "filmed",
+  "start": 20.445,
+  "end": 20.747
+ },
+ {
+  "word": "the",
+  "start": 20.793,
+  "end": 20.863
+ },
+ {
+  "word": "spray:",
+  "start": 20.909,
+  "end": 21.49
+ },
+ {
+  "word": "up",
+  "start": 21.664,
+  "end": 21.803
+ },
+ {
+  "word": "to",
+  "start": 21.861,
+  "end": 21.931
+ },
+ {
+  "word": "about",
+  "start": 22.012,
+  "end": 22.256
+ },
+ {
+  "word": "ninety",
+  "start": 22.349,
+  "end": 22.697
+ },
+ {
+  "word": "miles",
+  "start": 22.767,
+  "end": 23.069
+ },
+ {
+  "word": "an",
+  "start": 23.115,
+  "end": 23.173
+ },
+ {
+  "word": "hour.",
+  "start": 23.208,
+  "end": 23.649
+ },
+ {
+  "word": "It",
+  "start": 23.893,
+  "end": 24.021
+ },
+ {
+  "word": "hits",
+  "start": 24.067,
+  "end": 24.265
+ },
+ {
+  "word": "your",
+  "start": 24.3,
+  "end": 24.427
+ },
+ {
+  "word": "eye,",
+  "start": 24.497,
+  "end": 24.938
+ },
+ {
+  "word": "and",
+  "start": 25.019,
+  "end": 25.182
+ },
+ {
+  "word": "nerves",
+  "start": 25.298,
+  "end": 25.681
+ },
+ {
+  "word": "in",
+  "start": 25.716,
+  "end": 25.774
+ },
+ {
+  "word": "the",
+  "start": 25.809,
+  "end": 25.879
+ },
+ {
+  "word": "cornea",
+  "start": 25.925,
+  "end": 26.343
+ },
+ {
+  "word": "call",
+  "start": 26.424,
+  "end": 26.668
+ },
+ {
+  "word": "for",
+  "start": 26.726,
+  "end": 26.831
+ },
+ {
+  "word": "tears.",
+  "start": 26.9,
+  "end": 27.527
+ },
+ {
+  "word": "A",
+  "start": 27.852,
+  "end": 27.922
+ },
+ {
+  "word": "sharp",
+  "start": 28.038,
+  "end": 28.34
+ },
+ {
+  "word": "knife,",
+  "start": 28.409,
+  "end": 28.874
+ },
+ {
+  "word": "moved",
+  "start": 29.025,
+  "end": 29.327
+ },
+ {
+  "word": "slowly,",
+  "start": 29.385,
+  "end": 30.07
+ },
+ {
+  "word": "throws",
+  "start": 30.151,
+  "end": 30.464
+ },
+ {
+  "word": "far",
+  "start": 30.557,
+  "end": 30.859
+ },
+ {
+  "word": "fewer",
+  "start": 30.975,
+  "end": 31.254
+ },
+ {
+  "word": "droplets.",
+  "start": 31.312,
+  "end": 32.02
+ },
+ {
+  "word": "The",
+  "start": 32.345,
+  "end": 32.473
+ },
+ {
+  "word": "onion",
+  "start": 32.543,
+  "end": 32.786
+ },
+ {
+  "word": "was",
+  "start": 32.844,
+  "end": 32.937
+ },
+ {
+  "word": "probably",
+  "start": 33.007,
+  "end": 33.413
+ },
+ {
+  "word": "just",
+  "start": 33.46,
+  "end": 33.622
+ },
+ {
+  "word": "defending",
+  "start": 33.657,
+  "end": 34.04
+ },
+ {
+  "word": "itself.",
+  "start": 34.087,
+  "end": 34.83
+ }
+]

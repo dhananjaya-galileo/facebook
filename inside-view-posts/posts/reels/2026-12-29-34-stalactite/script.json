@@ -1,0 +1,130 @@
+{
+ "number": 34,
+ "title": "Inside a Stalactite as It Grows",
+ "series": "inside view",
+ "topic": "Earth and planets",
+ "hook": "contradiction",
+ "beats": [
+  {
+   "text": "Stalactites look solid. But every one starts out hollow.",
+   "media": "video",
+   "ref": "https://www.nps.gov/subjects/caves/speleothems.htm",
+   "prompt": "Close low view of thick wet creamy orange stalactites hanging from a cave ceiling, glistening with water, warm light from the side, dark cave behind. The biggest stalactite is large in the upper middle of the frame. Nothing is cut open."
+  },
+  {
+   "text": "Go up. Rain's soaking through the soil,",
+   "media": "video",
+   "ref": "https://www.nps.gov/ozar/learn/education/speleothems.htm",
+   "prompt": "Macro cutaway of wet dark forest soil during rain: moss and leaf litter on top, fine pale roots and crumbs of brown earth below, clear water seeping down through the gaps between the crumbs. The seeping water is in the upper middle of the frame."
+  },
+  {
+   "text": "picking up carbon dioxide, and turning slightly acidic.",
+   "media": "video",
+   "ref": "https://www.nps.gov/ozar/learn/education/speleothems.htm",
+   "prompt": "Extreme macro inside dark wet soil: clear water flowing around crumbs of brown earth and thin pale roots, a few tiny round clear gas bubbles resting in the water. The water is in the upper middle of the frame."
+  },
+  {
+   "text": "That acid eats a little limestone on its way down.",
+   "media": "video",
+   "ref": "https://www.nps.gov/ozar/learn/education/speleothems.htm",
+   "prompt": "Macro cutaway of pale grey limestone rock with one narrow winding crack running from the top to the bottom, clear water trickling down inside the crack, the crack walls smooth and rounded by the water. The crack is in the upper middle of the frame.",
+   "label": "LIMESTONE@limestone",
+   "point": [
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "text": "Then it hangs from the cave ceiling, one drop.",
+   "media": "video",
+   "ref": "https://www.nps.gov/subjects/caves/speleothems.htm",
+   "prompt": "Extreme macro of one large clear round water drop hanging from a flat wet pale limestone cave ceiling, warm light shining through the drop, dark cave behind. The drop is large in the upper middle of the frame. Only one drop."
+  },
+  {
+   "text": "Its gas slips out, like soda going flat.",
+   "media": "video",
+   "ref": "https://www.nps.gov/ozar/learn/education/speleothems.htm",
+   "prompt": "Extreme macro of the side of one large clear hanging water drop filling the frame, faint tiny soft points of light drifting out of its smooth surface into the dark air, warm light behind. The drop surface is in the upper middle of the frame."
+  },
+  {
+   "text": "Without it, the stone can't stay dissolved. A thin film forms.",
+   "media": "video",
+   "ref": "https://www.nps.gov/subjects/caves/speleothems.htm",
+   "prompt": "Extreme macro of the upper rim of one clear hanging water drop where it touches pale stone, a very thin sparkling white film of tiny calcite crystals growing on the surface of the drop around the rim. The rim is in the upper middle of the frame.",
+   "label": "CALCITE@thin",
+   "point": [
+    0.45,
+    0.435
+   ]
+  },
+  {
+   "text": "The drop falls. A ring stays.",
+   "media": "video",
+   "ref": "https://www.nps.gov/subjects/caves/speleothems.htm",
+   "prompt": "Extreme macro looking up at a flat wet pale limestone cave ceiling with one small thin raised round ring of white calcite crystals on it, open in the middle, wet and sparkling. The ring is in the upper middle of the frame. Only one ring, no drop.",
+   "label": "RING@A",
+   "point": [
+    0.255,
+    0.39
+   ]
+  },
+  {
+   "text": "Ring by ring, that grows a straw, maybe an inch a century.",
+   "media": "video",
+   "ref": "https://www.nps.gov/ozar/learn/education/how-caves-form.htm",
+   "prompt": "Macro view of one thin straight hollow stone tube, as narrow as a drinking straw, translucent creamy white calcite, hanging straight down from a pale cave ceiling, its front half cut away to show the empty narrow channel inside filled with clear water, one round clear water drop at its lower tip, dark cave behind. The tube is in the upper middle of the frame.",
+   "label": "SODA STRAW@straw",
+   "point": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "text": "When it clogs, water runs down the outside, and it fattens up.",
+   "media": "video",
+   "ref": "https://www.nps.gov/ozar/learn/education/how-caves-form.htm",
+   "prompt": "Macro cutaway of one thick cone-shaped creamy orange stalactite hanging from a cave ceiling, sliced lengthwise: many thin curved tree-ring-like layers of cream and amber calcite around one narrow old tube in the centre that is plugged with white crystals, a thin film of clear water running down the outer surface, one drop at the tip. The stalactite is large in the upper middle of the frame."
+  }
+ ],
+ "caption_short": "That drip on the tour carries a trace of the hill above you. Would you still call a stalactite dead rock?",
+ "caption": "The drop that lands on your head in a cave isn't just water. It's carrying a little of the hill.\n\nLook up on a tour and you may spot thin white tubes among the big stone cones. They're called soda straws, and they are how stalactites begin. Water comes down the middle, and each drop leaves a trace of calcite around its edge.\n\nIt works like a bottle of soda left open. The water loses carbon dioxide to the cave air, and without that gas it can't keep hold of the mineral. In Great Basin National Park, the water arriving underground holds about 250 times more carbon dioxide than the air.\n\nHere's the stranger detail: size won't tell you age. A huge column can be younger than a straw two inches (5 cm) long, because the speed depends on the drip and on how much calcite it carries.\n\nSo an inch in 100 years is common for a straw, not a rule. The glowing dots stand in for gas nobody can see, and the layers are drawn bolder than life.\n\nThey break easily and grow back slowly, so look, but don't touch.\n\nWhat do you think happens to a stalactite during a long drought?",
+ "hashtags": [
+  "#Stalactites",
+  "#Caves",
+  "#Geology",
+  "#EarthScience",
+  "#Science"
+ ],
+ "keywords": [
+  "how do stalactites form",
+  "stalactite vs stalagmite",
+  "limestone cave",
+  "cave formations",
+  "carlsbad caverns"
+ ],
+ "thumbnail": {
+  "image": "img/b10.png"
+ },
+ "sources": [
+  {
+   "name": "National Park Service: Speleothems (Caves and Karst)",
+   "url": "https://www.nps.gov/subjects/caves/speleothems.htm",
+   "quote": "All stalactites, whatever their composition, begin their growth as hollow soda straws. With the loss of carbon dioxide, a thin film of carbonate material precipitates and covers the surface of the drop. When the drop falls to the floor, this film is left on the ceiling as a round rim of material—the initial growth ring of a soda straw"
+  },
+  {
+   "name": "National Park Service, Ozark: How Stalactites and Stalagmites Form",
+   "url": "https://www.nps.gov/ozar/learn/education/speleothems.htm",
+   "quote": "As it passes through organic material, it picks up carbon dioxide gas, creating carbonic acid. This weak acid passes through joints and cracks in limestone. The mineral calcite is dissolved from the limestone rock in which a cave is formed. When this water that now holds the dissolved rock is exposed to the air in the cave, it releases the carbon dioxide gas, much like when a bottle of soda is opened."
+  },
+  {
+   "name": "National Park Service, Ozark: How Caves Form",
+   "url": "https://www.nps.gov/ozar/learn/education/how-caves-form.htm",
+   "quote": "This happens very slowly, often taking 100 years for a straw to grow only one inch. Once one is broken, it takes a long time to grow back. A soda straw becomes a stalactite when the inside of the tube becomes blocked. Unable to run down the inside, water runs down the outside, depositing calcite and thickening the soda straw."
+  },
+  {
+   "name": "National Park Service, Great Basin: Speleothems",
+   "url": "https://www.nps.gov/grba/learn/nature/speleothems-cave-formations.htm",
+   "quote": "The carbon dioxide content of the groundwater entering the cave passage is about 250 times higher than that of the air. Without the carbon dioxide, the calcite cannot stay in solution. Growth rates vary depending on the amount of calcite in solution and the drop rate. The largest column in the cave may be younger than a two-inch long soda straw."
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+[
+ {
+  "word": "There's",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "a",
+  "start": 0.325,
+  "end": 0.348
+ },
+ {
+  "word": "spring",
+  "start": 0.395,
+  "end": 0.731
+ },
+ {
+  "word": "inside",
+  "start": 0.778,
+  "end": 1.103
+ },
+ {
+  "word": "an",
+  "start": 1.138,
+  "end": 1.196
+ },
+ {
+  "word": "ocarina.",
+  "start": 1.265,
+  "end": 1.974
+ },
+ {
+  "word": "It's",
+  "start": 2.218,
+  "end": 2.415
+ },
+ {
+  "word": "made",
+  "start": 2.461,
+  "end": 2.624
+ },
+ {
+  "word": "of",
+  "start": 2.647,
+  "end": 2.705
+ },
+ {
+  "word": "air.",
+  "start": 2.786,
+  "end": 3.251
+ },
+ {
+  "word": "You",
+  "start": 3.692,
+  "end": 3.82
+ },
+ {
+  "word": "may",
+  "start": 3.878,
+  "end": 4.005
+ },
+ {
+  "word": "know",
+  "start": 4.052,
+  "end": 4.191
+ },
+ {
+  "word": "it",
+  "start": 4.249,
+  "end": 4.307
+ },
+ {
+  "word": "from",
+  "start": 4.342,
+  "end": 4.481
+ },
+ {
+  "word": "Zelda.",
+  "start": 4.54,
+  "end": 5.143
+ },
+ {
+  "word": "Inside,",
+  "start": 5.584,
+  "end": 6.269
+ },
+ {
+  "word": "it's",
+  "start": 6.385,
+  "end": 6.571
+ },
+ {
+  "word": "just",
+  "start": 6.629,
+  "end": 6.827
+ },
+ {
+  "word": "hollow",
+  "start": 6.896,
+  "end": 7.187
+ },
+ {
+  "word": "clay.",
+  "start": 7.245,
+  "end": 7.802
+ },
+ {
+  "word": "Your",
+  "start": 8.243,
+  "end": 8.406
+ },
+ {
+  "word": "breath",
+  "start": 8.452,
+  "end": 8.684
+ },
+ {
+  "word": "squeezes",
+  "start": 8.766,
+  "end": 9.207
+ },
+ {
+  "word": "through",
+  "start": 9.242,
+  "end": 9.451
+ },
+ {
+  "word": "a",
+  "start": 9.474,
+  "end": 9.497
+ },
+ {
+  "word": "slot",
+  "start": 9.543,
+  "end": 9.95
+ },
+ {
+  "word": "and",
+  "start": 10.077,
+  "end": 10.228
+ },
+ {
+  "word": "becomes",
+  "start": 10.275,
+  "end": 10.612
+ },
+ {
+  "word": "a",
+  "start": 10.646,
+  "end": 10.681
+ },
+ {
+  "word": "jet.",
+  "start": 10.739,
+  "end": 11.215
+ },
+ {
+  "word": "The",
+  "start": 11.726,
+  "end": 11.854
+ },
+ {
+  "word": "jet",
+  "start": 11.923,
+  "end": 12.098
+ },
+ {
+  "word": "hits",
+  "start": 12.156,
+  "end": 12.365
+ },
+ {
+  "word": "a",
+  "start": 12.399,
+  "end": 12.434
+ },
+ {
+  "word": "sharp",
+  "start": 12.492,
+  "end": 12.759
+ },
+ {
+  "word": "edge,",
+  "start": 12.841,
+  "end": 13.305
+ },
+ {
+  "word": "and",
+  "start": 13.456,
+  "end": 13.607
+ },
+ {
+  "word": "some",
+  "start": 13.665,
+  "end": 13.827
+ },
+ {
+  "word": "dips",
+  "start": 13.886,
+  "end": 14.153
+ },
+ {
+  "word": "inside.",
+  "start": 14.199,
+  "end": 14.838
+ },
+ {
+  "word": "The",
+  "start": 15.348,
+  "end": 15.476
+ },
+ {
+  "word": "air",
+  "start": 15.534,
+  "end": 15.673
+ },
+ {
+  "word": "in",
+  "start": 15.72,
+  "end": 15.778
+ },
+ {
+  "word": "there",
+  "start": 15.813,
+  "end": 15.987
+ },
+ {
+  "word": "gets",
+  "start": 16.033,
+  "end": 16.207
+ },
+ {
+  "word": "squashed,",
+  "start": 16.254,
+  "end": 16.974
+ },
+ {
+  "word": "so",
+  "start": 17.125,
+  "end": 17.241
+ },
+ {
+  "word": "it",
+  "start": 17.31,
+  "end": 17.368
+ },
+ {
+  "word": "pushes",
+  "start": 17.403,
+  "end": 17.705
+ },
+ {
+  "word": "back.",
+  "start": 17.763,
+  "end": 18.181
+ },
+ {
+  "word": "Out",
+  "start": 18.785,
+  "end": 19.063
+ },
+ {
+  "word": "swings",
+  "start": 19.133,
+  "end": 19.447
+ },
+ {
+  "word": "the",
+  "start": 19.481,
+  "end": 19.551
+ },
+ {
+  "word": "jet.",
+  "start": 19.609,
+  "end": 20.085
+ },
+ {
+  "word": "Then",
+  "start": 20.596,
+  "end": 20.898
+ },
+ {
+  "word": "in",
+  "start": 20.991,
+  "end": 21.107
+ },
+ {
+  "word": "again.",
+  "start": 21.153,
+  "end": 21.606
+ },
+ {
+  "word": "On",
+  "start": 22.117,
+  "end": 22.303
+ },
+ {
+  "word": "one",
+  "start": 22.384,
+  "end": 22.651
+ },
+ {
+  "word": "small",
+  "start": 22.709,
+  "end": 23.022
+ },
+ {
+  "word": "ocarina:",
+  "start": 23.092,
+  "end": 23.731
+ },
+ {
+  "word": "eight",
+  "start": 24.172,
+  "end": 24.392
+ },
+ {
+  "word": "hundred",
+  "start": 24.45,
+  "end": 24.741
+ },
+ {
+  "word": "eighty",
+  "start": 24.799,
+  "end": 25.043
+ },
+ {
+  "word": "times",
+  "start": 25.112,
+  "end": 25.426
+ },
+ {
+  "word": "a",
+  "start": 25.461,
+  "end": 25.484
+ },
+ {
+  "word": "second.",
+  "start": 25.542,
+  "end": 26.111
+ },
+ {
+  "word": "That's",
+  "start": 26.494,
+  "end": 26.761
+ },
+ {
+  "word": "the",
+  "start": 26.819,
+  "end": 26.889
+ },
+ {
+  "word": "note.",
+  "start": 26.947,
+  "end": 27.318
+ },
+ {
+  "word": "Open",
+  "start": 27.759,
+  "end": 28.084
+ },
+ {
+  "word": "more",
+  "start": 28.142,
+  "end": 28.351
+ },
+ {
+  "word": "holes,",
+  "start": 28.398,
+  "end": 28.967
+ },
+ {
+  "word": "and",
+  "start": 29.083,
+  "end": 29.222
+ },
+ {
+  "word": "it",
+  "start": 29.28,
+  "end": 29.338
+ },
+ {
+  "word": "climbs.",
+  "start": 29.385,
+  "end": 30.035
+ },
+ {
+  "word": "It's",
+  "start": 30.476,
+  "end": 30.673
+ },
+ {
+  "word": "a",
+  "start": 30.697,
+  "end": 30.731
+ },
+ {
+  "word": "spring,",
+  "start": 30.801,
+  "end": 31.405
+ },
+ {
+  "word": "not",
+  "start": 31.579,
+  "end": 31.753
+ },
+ {
+  "word": "a",
+  "start": 31.8,
+  "end": 31.823
+ },
+ {
+  "word": "long",
+  "start": 31.892,
+  "end": 32.136
+ },
+ {
+  "word": "pipe.",
+  "start": 32.206,
+  "end": 32.67
+ },
+ {
+  "word": "That's",
+  "start": 33.112,
+  "end": 33.413
+ },
+ {
+  "word": "how",
+  "start": 33.46,
+  "end": 33.553
+ },
+ {
+  "word": "something",
+  "start": 33.622,
+  "end": 33.913
+ },
+ {
+  "word": "so",
+  "start": 33.982,
+  "end": 34.122
+ },
+ {
+  "word": "small",
+  "start": 34.203,
+  "end": 34.598
+ },
+ {
+  "word": "sings",
+  "start": 34.714,
+  "end": 35.074
+ },
+ {
+  "word": "so",
+  "start": 35.12,
+  "end": 35.294
+ },
+ {
+  "word": "low.",
+  "start": 35.387,
+  "end": 36.084
+ }
+]

@@ -1,0 +1,477 @@
+[
+ {
+  "word": "Right",
+  "start": 0.0,
+  "end": 0.255
+ },
+ {
+  "word": "now,",
+  "start": 0.302,
+  "end": 0.708
+ },
+ {
+  "word": "there",
+  "start": 0.824,
+  "end": 0.998
+ },
+ {
+  "word": "may",
+  "start": 1.022,
+  "end": 1.115
+ },
+ {
+  "word": "be",
+  "start": 1.173,
+  "end": 1.254
+ },
+ {
+  "word": "radioactive",
+  "start": 1.324,
+  "end": 1.997
+ },
+ {
+  "word": "metal",
+  "start": 2.032,
+  "end": 2.276
+ },
+ {
+  "word": "on",
+  "start": 2.334,
+  "end": 2.403
+ },
+ {
+  "word": "your",
+  "start": 2.45,
+  "end": 2.566
+ },
+ {
+  "word": "ceiling.",
+  "start": 2.624,
+  "end": 3.146
+ },
+ {
+  "word": "It's",
+  "start": 3.471,
+  "end": 3.657
+ },
+ {
+  "word": "inside",
+  "start": 3.715,
+  "end": 4.145
+ },
+ {
+  "word": "the",
+  "start": 4.168,
+  "end": 4.238
+ },
+ {
+  "word": "smoke",
+  "start": 4.296,
+  "end": 4.574
+ },
+ {
+  "word": "alarm,",
+  "start": 4.609,
+  "end": 5.097
+ },
+ {
+  "word": "and",
+  "start": 5.248,
+  "end": 5.387
+ },
+ {
+  "word": "it's",
+  "start": 5.445,
+  "end": 5.573
+ },
+ {
+  "word": "there",
+  "start": 5.631,
+  "end": 5.875
+ },
+ {
+  "word": "to",
+  "start": 5.921,
+  "end": 5.968
+ },
+ {
+  "word": "protect",
+  "start": 6.026,
+  "end": 6.385
+ },
+ {
+  "word": "you.",
+  "start": 6.444,
+  "end": 6.792
+ },
+ {
+  "word": "In",
+  "start": 7.396,
+  "end": 7.512
+ },
+ {
+  "word": "the",
+  "start": 7.546,
+  "end": 7.616
+ },
+ {
+  "word": "ionization",
+  "start": 7.709,
+  "end": 8.417
+ },
+ {
+  "word": "type,",
+  "start": 8.487,
+  "end": 8.916
+ },
+ {
+  "word": "there's",
+  "start": 9.033,
+  "end": 9.253
+ },
+ {
+  "word": "a",
+  "start": 9.288,
+  "end": 9.311
+ },
+ {
+  "word": "small",
+  "start": 9.381,
+  "end": 9.776
+ },
+ {
+  "word": "metal",
+  "start": 9.857,
+  "end": 10.101
+ },
+ {
+  "word": "chamber.",
+  "start": 10.17,
+  "end": 10.739
+ },
+ {
+  "word": "In",
+  "start": 11.18,
+  "end": 11.331
+ },
+ {
+  "word": "it",
+  "start": 11.389,
+  "end": 11.482
+ },
+ {
+  "word": "sits",
+  "start": 11.564,
+  "end": 11.819
+ },
+ {
+  "word": "a",
+  "start": 11.865,
+  "end": 11.889
+ },
+ {
+  "word": "speck",
+  "start": 11.958,
+  "end": 12.237
+ },
+ {
+  "word": "of",
+  "start": 12.283,
+  "end": 12.341
+ },
+ {
+  "word": "americium,",
+  "start": 12.399,
+  "end": 13.212
+ },
+ {
+  "word": "sealed",
+  "start": 13.386,
+  "end": 13.781
+ },
+ {
+  "word": "in",
+  "start": 13.827,
+  "end": 13.886
+ },
+ {
+  "word": "foil.",
+  "start": 14.002,
+  "end": 14.559
+ },
+ {
+  "word": "It",
+  "start": 14.884,
+  "end": 15.023
+ },
+ {
+  "word": "shoots",
+  "start": 15.081,
+  "end": 15.418
+ },
+ {
+  "word": "out",
+  "start": 15.476,
+  "end": 15.662
+ },
+ {
+  "word": "alpha",
+  "start": 15.743,
+  "end": 16.068
+ },
+ {
+  "word": "particles,",
+  "start": 16.126,
+  "end": 16.823
+ },
+ {
+  "word": "which",
+  "start": 16.892,
+  "end": 17.09
+ },
+ {
+  "word": "knock",
+  "start": 17.159,
+  "end": 17.368
+ },
+ {
+  "word": "electrons",
+  "start": 17.438,
+  "end": 18.042
+ },
+ {
+  "word": "off",
+  "start": 18.1,
+  "end": 18.239
+ },
+ {
+  "word": "the",
+  "start": 18.274,
+  "end": 18.344
+ },
+ {
+  "word": "air.",
+  "start": 18.413,
+  "end": 18.912
+ },
+ {
+  "word": "The",
+  "start": 19.423,
+  "end": 19.539
+ },
+ {
+  "word": "charged",
+  "start": 19.597,
+  "end": 20.027
+ },
+ {
+  "word": "air",
+  "start": 20.085,
+  "end": 20.329
+ },
+ {
+  "word": "carries",
+  "start": 20.398,
+  "end": 20.747
+ },
+ {
+  "word": "a",
+  "start": 20.793,
+  "end": 20.828
+ },
+ {
+  "word": "weak,",
+  "start": 20.909,
+  "end": 21.211
+ },
+ {
+  "word": "steady",
+  "start": 21.258,
+  "end": 21.594
+ },
+ {
+  "word": "current",
+  "start": 21.664,
+  "end": 22.024
+ },
+ {
+  "word": "between",
+  "start": 22.082,
+  "end": 22.384
+ },
+ {
+  "word": "two",
+  "start": 22.43,
+  "end": 22.604
+ },
+ {
+  "word": "plates.",
+  "start": 22.674,
+  "end": 23.255
+ },
+ {
+  "word": "Then",
+  "start": 23.638,
+  "end": 23.835
+ },
+ {
+  "word": "smoke",
+  "start": 23.951,
+  "end": 24.334
+ },
+ {
+  "word": "drifts",
+  "start": 24.369,
+  "end": 24.671
+ },
+ {
+  "word": "in",
+  "start": 24.741,
+  "end": 24.857
+ },
+ {
+  "word": "and",
+  "start": 24.926,
+  "end": 25.008
+ },
+ {
+  "word": "gets",
+  "start": 25.077,
+  "end": 25.275
+ },
+ {
+  "word": "in",
+  "start": 25.309,
+  "end": 25.368
+ },
+ {
+  "word": "the",
+  "start": 25.414,
+  "end": 25.484
+ },
+ {
+  "word": "way.",
+  "start": 25.518,
+  "end": 26.006
+ },
+ {
+  "word": "The",
+  "start": 26.331,
+  "end": 26.447
+ },
+ {
+  "word": "current",
+  "start": 26.494,
+  "end": 26.807
+ },
+ {
+  "word": "drops.",
+  "start": 26.854,
+  "end": 27.481
+ },
+ {
+  "word": "The",
+  "start": 27.724,
+  "end": 27.84
+ },
+ {
+  "word": "alarm",
+  "start": 27.899,
+  "end": 28.27
+ },
+ {
+  "word": "screams.",
+  "start": 28.363,
+  "end": 29.199
+ },
+ {
+  "word": "And",
+  "start": 29.477,
+  "end": 29.605
+ },
+ {
+  "word": "those",
+  "start": 29.652,
+  "end": 29.849
+ },
+ {
+  "word": "particles?",
+  "start": 29.884,
+  "end": 30.558
+ },
+ {
+  "word": "Foil",
+  "start": 30.883,
+  "end": 31.289
+ },
+ {
+  "word": "and",
+  "start": 31.359,
+  "end": 31.452
+ },
+ {
+  "word": "ceramic",
+  "start": 31.51,
+  "end": 32.021
+ },
+ {
+  "word": "keep",
+  "start": 32.067,
+  "end": 32.241
+ },
+ {
+  "word": "them",
+  "start": 32.288,
+  "end": 32.404
+ },
+ {
+  "word": "inside.",
+  "start": 32.45,
+  "end": 33.077
+ },
+ {
+  "word": "Safe",
+  "start": 33.356,
+  "end": 33.658
+ },
+ {
+  "word": "up",
+  "start": 33.692,
+  "end": 33.797
+ },
+ {
+  "word": "there,",
+  "start": 33.843,
+  "end": 34.064
+ },
+ {
+  "word": "as",
+  "start": 34.087,
+  "end": 34.157
+ },
+ {
+  "word": "long",
+  "start": 34.226,
+  "end": 34.424
+ },
+ {
+  "word": "as",
+  "start": 34.47,
+  "end": 34.54
+ },
+ {
+  "word": "nobody",
+  "start": 34.61,
+  "end": 34.923
+ },
+ {
+  "word": "opens",
+  "start": 34.993,
+  "end": 35.306
+ },
+ {
+  "word": "it.",
+  "start": 35.376,
+  "end": 35.852
+ }
+]

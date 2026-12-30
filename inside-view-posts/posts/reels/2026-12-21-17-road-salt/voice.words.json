@@ -1,0 +1,442 @@
+[
+ {
+  "word": "Even",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "frozen",
+  "start": 0.372,
+  "end": 0.743
+ },
+ {
+  "word": "solid,",
+  "start": 0.813,
+  "end": 1.3
+ },
+ {
+  "word": "the",
+  "start": 1.416,
+  "end": 1.533
+ },
+ {
+  "word": "ice",
+  "start": 1.614,
+  "end": 1.846
+ },
+ {
+  "word": "on",
+  "start": 1.892,
+  "end": 1.962
+ },
+ {
+  "word": "your",
+  "start": 2.009,
+  "end": 2.113
+ },
+ {
+  "word": "street",
+  "start": 2.159,
+  "end": 2.438
+ },
+ {
+  "word": "is",
+  "start": 2.496,
+  "end": 2.601
+ },
+ {
+  "word": "wet.",
+  "start": 2.682,
+  "end": 3.123
+ },
+ {
+  "word": "There's",
+  "start": 3.564,
+  "end": 3.808
+ },
+ {
+  "word": "always",
+  "start": 3.843,
+  "end": 4.122
+ },
+ {
+  "word": "a",
+  "start": 4.156,
+  "end": 4.191
+ },
+ {
+  "word": "film",
+  "start": 4.261,
+  "end": 4.481
+ },
+ {
+  "word": "of",
+  "start": 4.54,
+  "end": 4.598
+ },
+ {
+  "word": "water",
+  "start": 4.679,
+  "end": 4.969
+ },
+ {
+  "word": "on",
+  "start": 5.039,
+  "end": 5.108
+ },
+ {
+  "word": "top.",
+  "start": 5.166,
+  "end": 5.724
+ },
+ {
+  "word": "That's",
+  "start": 6.049,
+  "end": 6.316
+ },
+ {
+  "word": "all",
+  "start": 6.374,
+  "end": 6.583
+ },
+ {
+  "word": "road",
+  "start": 6.676,
+  "end": 6.873
+ },
+ {
+  "word": "salt",
+  "start": 6.931,
+  "end": 7.187
+ },
+ {
+  "word": "needs.",
+  "start": 7.245,
+  "end": 7.779
+ },
+ {
+  "word": "A",
+  "start": 8.29,
+  "end": 8.371
+ },
+ {
+  "word": "grain",
+  "start": 8.452,
+  "end": 8.754
+ },
+ {
+  "word": "dissolves",
+  "start": 8.824,
+  "end": 9.276
+ },
+ {
+  "word": "into",
+  "start": 9.323,
+  "end": 9.462
+ },
+ {
+  "word": "the",
+  "start": 9.52,
+  "end": 9.59
+ },
+ {
+  "word": "film,",
+  "start": 9.648,
+  "end": 10.124
+ },
+ {
+  "word": "and",
+  "start": 10.24,
+  "end": 10.403
+ },
+ {
+  "word": "splits",
+  "start": 10.472,
+  "end": 10.832
+ },
+ {
+  "word": "into",
+  "start": 10.879,
+  "end": 11.018
+ },
+ {
+  "word": "sodium",
+  "start": 11.088,
+  "end": 11.482
+ },
+ {
+  "word": "and",
+  "start": 11.529,
+  "end": 11.598
+ },
+ {
+  "word": "chloride.",
+  "start": 11.645,
+  "end": 12.376
+ },
+ {
+  "word": "Look",
+  "start": 12.817,
+  "end": 13.015
+ },
+ {
+  "word": "closer.",
+  "start": 13.061,
+  "end": 13.618
+ },
+ {
+  "word": "Water",
+  "start": 14.315,
+  "end": 14.64
+ },
+ {
+  "word": "molecules",
+  "start": 14.687,
+  "end": 15.232
+ },
+ {
+  "word": "keep",
+  "start": 15.314,
+  "end": 15.511
+ },
+ {
+  "word": "breaking",
+  "start": 15.557,
+  "end": 15.883
+ },
+ {
+  "word": "off",
+  "start": 15.941,
+  "end": 16.068
+ },
+ {
+  "word": "the",
+  "start": 16.103,
+  "end": 16.173
+ },
+ {
+  "word": "ice,",
+  "start": 16.254,
+  "end": 16.718
+ },
+ {
+  "word": "and",
+  "start": 16.893,
+  "end": 17.044
+ },
+ {
+  "word": "others",
+  "start": 17.125,
+  "end": 17.415
+ },
+ {
+  "word": "keep",
+  "start": 17.485,
+  "end": 17.647
+ },
+ {
+  "word": "locking",
+  "start": 17.705,
+  "end": 17.996
+ },
+ {
+  "word": "on.",
+  "start": 18.065,
+  "end": 18.425
+ },
+ {
+  "word": "Salt",
+  "start": 19.122,
+  "end": 19.447
+ },
+ {
+  "word": "doesn't",
+  "start": 19.493,
+  "end": 19.76
+ },
+ {
+  "word": "knock",
+  "start": 19.795,
+  "end": 20.039
+ },
+ {
+  "word": "any",
+  "start": 20.109,
+  "end": 20.248
+ },
+ {
+  "word": "more",
+  "start": 20.306,
+  "end": 20.48
+ },
+ {
+  "word": "of",
+  "start": 20.515,
+  "end": 20.573
+ },
+ {
+  "word": "them",
+  "start": 20.619,
+  "end": 20.747
+ },
+ {
+  "word": "loose.",
+  "start": 20.805,
+  "end": 21.362
+ },
+ {
+  "word": "It",
+  "start": 21.688,
+  "end": 21.804
+ },
+ {
+  "word": "just",
+  "start": 21.85,
+  "end": 21.989
+ },
+ {
+  "word": "gets",
+  "start": 22.036,
+  "end": 22.21
+ },
+ {
+  "word": "in",
+  "start": 22.245,
+  "end": 22.303
+ },
+ {
+  "word": "the",
+  "start": 22.338,
+  "end": 22.407
+ },
+ {
+  "word": "way",
+  "start": 22.442,
+  "end": 22.605
+ },
+ {
+  "word": "of",
+  "start": 22.651,
+  "end": 22.698
+ },
+ {
+  "word": "the",
+  "start": 22.756,
+  "end": 22.825
+ },
+ {
+  "word": "ones",
+  "start": 22.895,
+  "end": 23.116
+ },
+ {
+  "word": "coming",
+  "start": 23.174,
+  "end": 23.417
+ },
+ {
+  "word": "back.",
+  "start": 23.464,
+  "end": 23.951
+ },
+ {
+  "word": "So",
+  "start": 24.555,
+  "end": 24.683
+ },
+ {
+  "word": "the",
+  "start": 24.741,
+  "end": 24.811
+ },
+ {
+  "word": "ice",
+  "start": 24.88,
+  "end": 25.124
+ },
+ {
+  "word": "loses",
+  "start": 25.17,
+  "end": 25.484
+ },
+ {
+  "word": "ground,",
+  "start": 25.542,
+  "end": 26.006
+ },
+ {
+  "word": "and",
+  "start": 26.099,
+  "end": 26.239
+ },
+ {
+  "word": "the",
+  "start": 26.285,
+  "end": 26.355
+ },
+ {
+  "word": "melt",
+  "start": 26.39,
+  "end": 26.587
+ },
+ {
+  "word": "feeds",
+  "start": 26.645,
+  "end": 26.912
+ },
+ {
+  "word": "itself.",
+  "start": 26.947,
+  "end": 27.527
+ },
+ {
+  "word": "Below",
+  "start": 28.131,
+  "end": 28.433
+ },
+ {
+  "word": "about",
+  "start": 28.503,
+  "end": 28.723
+ },
+ {
+  "word": "zero",
+  "start": 28.781,
+  "end": 29.083
+ },
+ {
+  "word": "Fahrenheit,",
+  "start": 29.164,
+  "end": 29.64
+ },
+ {
+  "word": "though,",
+  "start": 29.664,
+  "end": 30.047
+ },
+ {
+  "word": "even",
+  "start": 30.372,
+  "end": 30.627
+ },
+ {
+  "word": "the",
+  "start": 30.662,
+  "end": 30.732
+ },
+ {
+  "word": "salt",
+  "start": 30.79,
+  "end": 31.08
+ },
+ {
+  "word": "gives",
+  "start": 31.138,
+  "end": 31.359
+ },
+ {
+  "word": "up.",
+  "start": 31.428,
+  "end": 31.951
+ }
+]

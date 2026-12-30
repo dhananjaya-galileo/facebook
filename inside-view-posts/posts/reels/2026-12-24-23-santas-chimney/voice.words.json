@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Santa",
+  "start": 0.0,
+  "end": 0.441
+ },
+ {
+  "word": "comes",
+  "start": 0.499,
+  "end": 0.708
+ },
+ {
+  "word": "down",
+  "start": 0.755,
+  "end": 0.906
+ },
+ {
+  "word": "the",
+  "start": 0.94,
+  "end": 1.01
+ },
+ {
+  "word": "one",
+  "start": 1.08,
+  "end": 1.242
+ },
+ {
+  "word": "place",
+  "start": 1.277,
+  "end": 1.579
+ },
+ {
+  "word": "where",
+  "start": 1.602,
+  "end": 1.753
+ },
+ {
+  "word": "everything",
+  "start": 1.8,
+  "end": 2.148
+ },
+ {
+  "word": "goes",
+  "start": 2.183,
+  "end": 2.368
+ },
+ {
+  "word": "up.",
+  "start": 2.438,
+  "end": 2.775
+ },
+ {
+  "word": "Look",
+  "start": 3.158,
+  "end": 3.344
+ },
+ {
+  "word": "inside",
+  "start": 3.39,
+  "end": 3.68
+ },
+ {
+  "word": "the",
+  "start": 3.715,
+  "end": 3.785
+ },
+ {
+  "word": "chimney.",
+  "start": 3.82,
+  "end": 4.319
+ },
+ {
+  "word": "This",
+  "start": 4.447,
+  "end": 4.632
+ },
+ {
+  "word": "is",
+  "start": 4.679,
+  "end": 4.748
+ },
+ {
+  "word": "called",
+  "start": 4.807,
+  "end": 5.05
+ },
+ {
+  "word": "the",
+  "start": 5.074,
+  "end": 5.143
+ },
+ {
+  "word": "flue.",
+  "start": 5.19,
+  "end": 5.7
+ },
+ {
+  "word": "The",
+  "start": 6.142,
+  "end": 6.258
+ },
+ {
+  "word": "fire",
+  "start": 6.316,
+  "end": 6.641
+ },
+ {
+  "word": "fills",
+  "start": 6.687,
+  "end": 6.92
+ },
+ {
+  "word": "it",
+  "start": 6.966,
+  "end": 7.024
+ },
+ {
+  "word": "with",
+  "start": 7.059,
+  "end": 7.187
+ },
+ {
+  "word": "hot",
+  "start": 7.245,
+  "end": 7.465
+ },
+ {
+  "word": "gas,",
+  "start": 7.512,
+  "end": 8.104
+ },
+ {
+  "word": "thinner",
+  "start": 8.313,
+  "end": 8.626
+ },
+ {
+  "word": "than",
+  "start": 8.673,
+  "end": 8.789
+ },
+ {
+  "word": "cold",
+  "start": 8.858,
+  "end": 9.102
+ },
+ {
+  "word": "air.",
+  "start": 9.149,
+  "end": 9.555
+ },
+ {
+  "word": "Thinner",
+  "start": 10.066,
+  "end": 10.403
+ },
+ {
+  "word": "means",
+  "start": 10.449,
+  "end": 10.658
+ },
+ {
+  "word": "lighter,",
+  "start": 10.728,
+  "end": 11.227
+ },
+ {
+  "word": "so",
+  "start": 11.378,
+  "end": 11.494
+ },
+ {
+  "word": "the",
+  "start": 11.552,
+  "end": 11.622
+ },
+ {
+  "word": "whole",
+  "start": 11.668,
+  "end": 11.912
+ },
+ {
+  "word": "column",
+  "start": 11.958,
+  "end": 12.295
+ },
+ {
+  "word": "rises.",
+  "start": 12.33,
+  "end": 12.98
+ },
+ {
+  "word": "And",
+  "start": 13.363,
+  "end": 13.537
+ },
+ {
+  "word": "down",
+  "start": 13.607,
+  "end": 13.827
+ },
+ {
+  "word": "here,",
+  "start": 13.897,
+  "end": 14.257
+ },
+ {
+  "word": "the",
+  "start": 14.431,
+  "end": 14.536
+ },
+ {
+  "word": "pressure",
+  "start": 14.594,
+  "end": 14.919
+ },
+ {
+  "word": "drops",
+  "start": 14.942,
+  "end": 15.244
+ },
+ {
+  "word": "a",
+  "start": 15.279,
+  "end": 15.314
+ },
+ {
+  "word": "little.",
+  "start": 15.36,
+  "end": 15.824
+ },
+ {
+  "word": "So",
+  "start": 16.335,
+  "end": 16.475
+ },
+ {
+  "word": "your",
+  "start": 16.533,
+  "end": 16.66
+ },
+ {
+  "word": "room",
+  "start": 16.718,
+  "end": 16.916
+ },
+ {
+  "word": "pushes",
+  "start": 16.974,
+  "end": 17.276
+ },
+ {
+  "word": "air",
+  "start": 17.334,
+  "end": 17.496
+ },
+ {
+  "word": "in,",
+  "start": 17.566,
+  "end": 17.856
+ },
+ {
+  "word": "right",
+  "start": 18.007,
+  "end": 18.204
+ },
+ {
+  "word": "past",
+  "start": 18.251,
+  "end": 18.529
+ },
+ {
+  "word": "the",
+  "start": 18.576,
+  "end": 18.646
+ },
+ {
+  "word": "logs.",
+  "start": 18.704,
+  "end": 19.284
+ },
+ {
+  "word": "That",
+  "start": 19.725,
+  "end": 19.923
+ },
+ {
+  "word": "steady",
+  "start": 19.992,
+  "end": 20.283
+ },
+ {
+  "word": "pull",
+  "start": 20.341,
+  "end": 20.573
+ },
+ {
+  "word": "has",
+  "start": 20.631,
+  "end": 20.747
+ },
+ {
+  "word": "a",
+  "start": 20.793,
+  "end": 20.828
+ },
+ {
+  "word": "name:",
+  "start": 20.898,
+  "end": 21.316
+ },
+ {
+  "word": "draft.",
+  "start": 21.49,
+  "end": 22.187
+ },
+ {
+  "word": "It",
+  "start": 22.628,
+  "end": 22.767
+ },
+ {
+  "word": "feeds",
+  "start": 22.825,
+  "end": 23.104
+ },
+ {
+  "word": "the",
+  "start": 23.162,
+  "end": 23.232
+ },
+ {
+  "word": "fire",
+  "start": 23.29,
+  "end": 23.708
+ },
+ {
+  "word": "and",
+  "start": 23.742,
+  "end": 23.893
+ },
+ {
+  "word": "carries",
+  "start": 23.963,
+  "end": 24.334
+ },
+ {
+  "word": "the",
+  "start": 24.393,
+  "end": 24.462
+ },
+ {
+  "word": "smoke",
+  "start": 24.509,
+  "end": 24.81
+ },
+ {
+  "word": "outside.",
+  "start": 24.845,
+  "end": 25.553
+ },
+ {
+  "word": "Some",
+  "start": 26.25,
+  "end": 26.494
+ },
+ {
+  "word": "smoke",
+  "start": 26.529,
+  "end": 26.819
+ },
+ {
+  "word": "hits",
+  "start": 26.865,
+  "end": 27.063
+ },
+ {
+  "word": "the",
+  "start": 27.121,
+  "end": 27.191
+ },
+ {
+  "word": "cool",
+  "start": 27.237,
+  "end": 27.458
+ },
+ {
+  "word": "walls",
+  "start": 27.516,
+  "end": 27.841
+ },
+ {
+  "word": "and",
+  "start": 27.875,
+  "end": 27.957
+ },
+ {
+  "word": "sticks.",
+  "start": 28.015,
+  "end": 28.607
+ },
+ {
+  "word": "That's",
+  "start": 28.99,
+  "end": 29.245
+ },
+ {
+  "word": "creosote,",
+  "start": 29.315,
+  "end": 29.977
+ },
+ {
+  "word": "and",
+  "start": 30.058,
+  "end": 30.209
+ },
+ {
+  "word": "it",
+  "start": 30.267,
+  "end": 30.325
+ },
+ {
+  "word": "burns.",
+  "start": 30.372,
+  "end": 30.975
+ },
+ {
+  "word": "Colder",
+  "start": 31.486,
+  "end": 31.823
+ },
+ {
+  "word": "night,",
+  "start": 31.881,
+  "end": 32.229
+ },
+ {
+  "word": "stronger",
+  "start": 32.403,
+  "end": 32.845
+ },
+ {
+  "word": "pull.",
+  "start": 32.903,
+  "end": 33.39
+ },
+ {
+  "word": "Good",
+  "start": 33.901,
+  "end": 34.087
+ },
+ {
+  "word": "luck,",
+  "start": 34.122,
+  "end": 34.319
+ },
+ {
+  "word": "Santa.",
+  "start": 34.342,
+  "end": 35.109
+ }
+]

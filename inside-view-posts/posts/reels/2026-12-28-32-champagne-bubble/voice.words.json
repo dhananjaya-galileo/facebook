@@ -1,0 +1,472 @@
+[
+ {
+  "word": "Champagne",
+  "start": 0.0,
+  "end": 0.65
+ },
+ {
+  "word": "can't",
+  "start": 0.697,
+  "end": 0.94
+ },
+ {
+  "word": "start",
+  "start": 0.998,
+  "end": 1.231
+ },
+ {
+  "word": "a",
+  "start": 1.265,
+  "end": 1.289
+ },
+ {
+  "word": "bubble",
+  "start": 1.335,
+  "end": 1.602
+ },
+ {
+  "word": "by",
+  "start": 1.625,
+  "end": 1.753
+ },
+ {
+  "word": "itself.",
+  "start": 1.823,
+  "end": 2.508
+ },
+ {
+  "word": "It",
+  "start": 2.682,
+  "end": 2.798
+ },
+ {
+  "word": "needs",
+  "start": 2.844,
+  "end": 3.03
+ },
+ {
+  "word": "some",
+  "start": 3.053,
+  "end": 3.204
+ },
+ {
+  "word": "help.",
+  "start": 3.251,
+  "end": 3.727
+ },
+ {
+  "word": "Follow",
+  "start": 4.005,
+  "end": 4.296
+ },
+ {
+  "word": "one",
+  "start": 4.365,
+  "end": 4.516
+ },
+ {
+  "word": "stream",
+  "start": 4.563,
+  "end": 4.853
+ },
+ {
+  "word": "down",
+  "start": 4.911,
+  "end": 5.074
+ },
+ {
+  "word": "to",
+  "start": 5.108,
+  "end": 5.155
+ },
+ {
+  "word": "the",
+  "start": 5.201,
+  "end": 5.271
+ },
+ {
+  "word": "glass.",
+  "start": 5.306,
+  "end": 5.968
+ },
+ {
+  "word": "There's",
+  "start": 6.084,
+  "end": 6.304
+ },
+ {
+  "word": "a",
+  "start": 6.327,
+  "end": 6.362
+ },
+ {
+  "word": "fiber,",
+  "start": 6.432,
+  "end": 6.885
+ },
+ {
+  "word": "off",
+  "start": 6.931,
+  "end": 7.094
+ },
+ {
+  "word": "a",
+  "start": 7.14,
+  "end": 7.163
+ },
+ {
+  "word": "towel",
+  "start": 7.221,
+  "end": 7.628
+ },
+ {
+  "word": "or",
+  "start": 7.697,
+  "end": 7.779
+ },
+ {
+  "word": "out",
+  "start": 7.837,
+  "end": 7.964
+ },
+ {
+  "word": "of",
+  "start": 7.999,
+  "end": 8.046
+ },
+ {
+  "word": "the",
+  "start": 8.081,
+  "end": 8.15
+ },
+ {
+  "word": "air.",
+  "start": 8.22,
+  "end": 8.731
+ },
+ {
+  "word": "It's",
+  "start": 8.975,
+  "end": 9.172
+ },
+ {
+  "word": "hollow,",
+  "start": 9.23,
+  "end": 9.729
+ },
+ {
+  "word": "and",
+  "start": 9.752,
+  "end": 9.845
+ },
+ {
+  "word": "it",
+  "start": 9.903,
+  "end": 9.973
+ },
+ {
+  "word": "trapped",
+  "start": 10.019,
+  "end": 10.379
+ },
+ {
+  "word": "air",
+  "start": 10.437,
+  "end": 10.704
+ },
+ {
+  "word": "as",
+  "start": 10.762,
+  "end": 10.844
+ },
+ {
+  "word": "you",
+  "start": 10.89,
+  "end": 10.971
+ },
+ {
+  "word": "poured.",
+  "start": 11.053,
+  "end": 11.668
+ },
+ {
+  "word": "Gas",
+  "start": 12.051,
+  "end": 12.365
+ },
+ {
+  "word": "dissolved",
+  "start": 12.423,
+  "end": 12.899
+ },
+ {
+  "word": "in",
+  "start": 12.922,
+  "end": 12.98
+ },
+ {
+  "word": "the",
+  "start": 13.026,
+  "end": 13.096
+ },
+ {
+  "word": "wine",
+  "start": 13.142,
+  "end": 13.444
+ },
+ {
+  "word": "slips",
+  "start": 13.479,
+  "end": 13.804
+ },
+ {
+  "word": "into",
+  "start": 13.839,
+  "end": 13.978
+ },
+ {
+  "word": "that",
+  "start": 14.036,
+  "end": 14.164
+ },
+ {
+  "word": "pocket.",
+  "start": 14.222,
+  "end": 14.826
+ },
+ {
+  "word": "The",
+  "start": 15.07,
+  "end": 15.186
+ },
+ {
+  "word": "pocket",
+  "start": 15.244,
+  "end": 15.615
+ },
+ {
+  "word": "swells,",
+  "start": 15.685,
+  "end": 16.405
+ },
+ {
+  "word": "and",
+  "start": 16.463,
+  "end": 16.602
+ },
+ {
+  "word": "a",
+  "start": 16.66,
+  "end": 16.683
+ },
+ {
+  "word": "bubble",
+  "start": 16.753,
+  "end": 17.078
+ },
+ {
+  "word": "pops",
+  "start": 17.136,
+  "end": 17.461
+ },
+ {
+  "word": "off",
+  "start": 17.508,
+  "end": 17.647
+ },
+ {
+  "word": "the",
+  "start": 17.682,
+  "end": 17.751
+ },
+ {
+  "word": "end.",
+  "start": 17.833,
+  "end": 18.286
+ },
+ {
+  "word": "Then",
+  "start": 18.46,
+  "end": 18.645
+ },
+ {
+  "word": "another.",
+  "start": 18.692,
+  "end": 19.284
+ },
+ {
+  "word": "About",
+  "start": 19.493,
+  "end": 19.783
+ },
+ {
+  "word": "thirty",
+  "start": 19.853,
+  "end": 20.213
+ },
+ {
+  "word": "every",
+  "start": 20.329,
+  "end": 20.654
+ },
+ {
+  "word": "second.",
+  "start": 20.735,
+  "end": 21.339
+ },
+ {
+  "word": "Each",
+  "start": 21.618,
+  "end": 21.838
+ },
+ {
+  "word": "one",
+  "start": 21.908,
+  "end": 22.094
+ },
+ {
+  "word": "soaks",
+  "start": 22.152,
+  "end": 22.43
+ },
+ {
+  "word": "up",
+  "start": 22.477,
+  "end": 22.558
+ },
+ {
+  "word": "more",
+  "start": 22.604,
+  "end": 22.779
+ },
+ {
+  "word": "gas",
+  "start": 22.825,
+  "end": 23.15
+ },
+ {
+  "word": "as",
+  "start": 23.208,
+  "end": 23.278
+ },
+ {
+  "word": "it",
+  "start": 23.336,
+  "end": 23.394
+ },
+ {
+  "word": "climbs.",
+  "start": 23.44,
+  "end": 24.102
+ },
+ {
+  "word": "At",
+  "start": 24.346,
+  "end": 24.485
+ },
+ {
+  "word": "the",
+  "start": 24.52,
+  "end": 24.59
+ },
+ {
+  "word": "top",
+  "start": 24.648,
+  "end": 24.95
+ },
+ {
+  "word": "it",
+  "start": 25.043,
+  "end": 25.135
+ },
+ {
+  "word": "bursts,",
+  "start": 25.205,
+  "end": 25.902
+ },
+ {
+  "word": "and",
+  "start": 25.948,
+  "end": 26.099
+ },
+ {
+  "word": "shoots",
+  "start": 26.169,
+  "end": 26.471
+ },
+ {
+  "word": "up",
+  "start": 26.517,
+  "end": 26.598
+ },
+ {
+  "word": "a",
+  "start": 26.645,
+  "end": 26.668
+ },
+ {
+  "word": "tiny",
+  "start": 26.726,
+  "end": 27.063
+ },
+ {
+  "word": "jet.",
+  "start": 27.132,
+  "end": 27.632
+ },
+ {
+  "word": "That",
+  "start": 27.806,
+  "end": 28.015
+ },
+ {
+  "word": "spray",
+  "start": 28.084,
+  "end": 28.421
+ },
+ {
+  "word": "carries",
+  "start": 28.491,
+  "end": 28.816
+ },
+ {
+  "word": "the",
+  "start": 28.862,
+  "end": 28.932
+ },
+ {
+  "word": "aroma",
+  "start": 28.99,
+  "end": 29.385
+ },
+ {
+  "word": "up",
+  "start": 29.443,
+  "end": 29.547
+ },
+ {
+  "word": "to",
+  "start": 29.594,
+  "end": 29.64
+ },
+ {
+  "word": "your",
+  "start": 29.698,
+  "end": 29.814
+ },
+ {
+  "word": "nose.",
+  "start": 29.884,
+  "end": 30.476
+ },
+ {
+  "word": "Cheers,",
+  "start": 30.627,
+  "end": 31.219
+ },
+ {
+  "word": "lint.",
+  "start": 31.289,
+  "end": 31.997
+ }
+]

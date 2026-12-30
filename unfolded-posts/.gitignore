@@ -1,0 +1,10 @@
+.env
+.DS_Store
+__pycache__/
+inbox/
+posts/*/*/img/
+posts/*/*/*.mp3
+posts/*/*/*.mp4
+voice-samples/
+posts/*/*/*.before-cta-removal
+space back music/

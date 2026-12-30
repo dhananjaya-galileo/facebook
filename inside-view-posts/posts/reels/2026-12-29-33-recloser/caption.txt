@@ -1,0 +1,3 @@
+A blink isn't the grid failing. It's the grid checking whether the problem went away by itself. How many blinks before you reach for the flashlight?
+
+#PowerOutage #Recloser #ElectricalEngineering #HowThingsWork #Science

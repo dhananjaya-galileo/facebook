@@ -1,0 +1,153 @@
+{
+ "number": 16,
+ "title": "Inside an Onion as You Cut It",
+ "series": "inside view",
+ "topic": "food and cooking",
+ "hook": "contradiction",
+ "beats": [
+  {
+   "text": "The chemical that makes you cry isn't in a whole onion.",
+   "media": "video",
+   "ref": "https://arxiv.org/html/2505.06016v1",
+   "prompt": "Veo 3.1 Lite. Very close view of one whole purple-red onion on a dark wooden board, its thin papery skin catching warm kitchen light, a clean steel kitchen knife blade resting on top of it. The blade slowly sinks straight down into the onion. No hands. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "Your knife makes it.",
+   "media": "video",
+   "ref": "https://arxiv.org/html/2505.06016v1",
+   "prompt": "Veo 3.1 Lite. End of the beat 1 clip: the knife finishes the slice and the onion opens."
+  },
+  {
+   "text": "Inside each cell, an enzyme sits locked in a sac, the vacuole.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/w/index.php?search=onion+epidermis+cells&title=Special:MediaSearch&type=image",
+   "prompt": "Veo 3.1 Lite. Inside one onion layer: long brick-shaped see-through plant cells packed side by side with thin pale walls, the nearest cell cut open to show one very large clear violet water-filled sac that fills nearly the whole cell, with a thin pale rim of jelly around it holding small golden grains. Slow push-in toward the sac. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "VACUOLE@vacuole",
+   "point": [
+    0.52,
+    0.42
+   ]
+  },
+  {
+   "text": "The stuff it reacts with waits just outside.",
+   "media": "same",
+   "ref": "https://commons.wikimedia.org/w/index.php?search=onion+epidermis+cells&title=Special:MediaSearch&type=image"
+  },
+  {
+   "text": "The blade squeezes until cells burst, and the two mix.",
+   "media": "video",
+   "ref": "https://arxiv.org/html/2505.06016v1",
+   "prompt": "Veo 3.1 Lite. Cutaway of a thick juicy onion layer seen from the side: a steel blade edge presses down from above into the thin purple skin, the rows of see-through cells below bend and flatten under it, then the cells at the edge open and violet and golden juices swirl together. Slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "A second enzyme finishes the job. Now it stings.",
+   "media": "same",
+   "ref": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article"
+  },
+  {
+   "text": "Cornell filmed the spray: up to about ninety miles an hour.",
+   "media": "video",
+   "ref": "https://arxiv.org/html/2505.06016v1",
+   "prompt": "Veo 3.1 Lite. Slow motion macro of a steel blade breaking the glossy top skin of a cut onion layer, a fine fan of tiny clear droplets rising from the cut into dark air, lit from behind. Slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "It hits your eye, and nerves in the cornea call for tears.",
+   "media": "video",
+   "ref": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+   "prompt": "Veo 3.1 Lite. Clean cutaway model of the front of a human eye from the side, the clear dome of the cornea with very fine pale golden nerve threads running through it, the brown iris behind it, a thin film of tears thickening over the dome. Slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "CORNEA@cornea",
+   "point": [
+    0.23,
+    0.43
+   ]
+  },
+  {
+   "text": "A sharp knife, moved slowly, throws far fewer droplets.",
+   "media": "video",
+   "ref": "https://arxiv.org/html/2505.06016v1",
+   "prompt": "Veo 3.1 Lite. A very thin sharp steel blade glides slowly and cleanly down through a juicy onion half. No hands. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "The onion was probably just defending itself.",
+   "media": "image",
+   "ref": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "prompt": "Veo 3.1 Lite. The fresh cut face of an onion half, glistening concentric violet and white rings filling the frame. Slow push-in to the centre. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  }
+ ],
+ "caption_short": "An onion only makes its tear chemical after you've hurt it. Which other foods do you think fight back when we cut them?",
+ "caption": "You can hold a whole onion up to your face all day. What makes you cry doesn't exist yet.\n\nIts cells keep two things apart. An enzyme called alliinase is stored in a sac, the vacuole, and the sulfur compound it works on sits outside that sac. It's a bit like a glow stick: nothing happens until something breaks.\n\nThen comes the knife. Cells burst, the two meet, and a second enzyme turns the result into propanethial S-oxide, the molecule that stings.\n\nHow does it get up to your face? Researchers at Cornell filmed onions being cut at up to 20,000 frames a second. Pressure builds inside a layer until its skin gives way, and a mist shoots out at up to 40 meters a second, about 90 miles an hour. Blunter blades and faster cuts threw far more droplets.\n\nIn your eye, the chemical sets off nerves in the cornea, and tears come to rinse it away.\n\nScientists think it's the plant's protection against animals that would eat it. Newer work also finds some of the enzyme outside the vacuole, so the split isn't perfect. The colors inside the cells are added so you can tell the parts apart.\n\nWhy do you think spring onions hardly sting at all?",
+ "hashtags": [
+  "#Onion",
+  "#Cooking",
+  "#FoodScience",
+  "#Chemistry",
+  "#Science"
+ ],
+ "keywords": [
+  "why onions make you cry",
+  "cut onions without crying",
+  "cutting onions",
+  "onion cell",
+  "why do we cry"
+ ],
+ "sources": [
+  {
+   "name": "Royal Society of Chemistry, Propanethial-S-oxide",
+   "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "quote": "However, you may be confused to learn that onions contain no propanethial-S-oxide at all"
+  },
+  {
+   "name": "Royal Society of Chemistry, Propanethial-S-oxide",
+   "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "quote": "onions only produce propanethial-S-oxide when their cells are damaged, mixing together chemicals and triggering a reaction that produces the stinging substance."
+  },
+  {
+   "name": "Plant Physiology (2000), PMC58963",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC58963/",
+   "quote": "The ACSO substrates are located in the cytoplasm, while alliinase is compartmentalized in the vacuole until cell rupture"
+  },
+  {
+   "name": "Royal Society of Chemistry, Propanethial-S-oxide",
+   "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "quote": "One of them – 1-propenyl sulfenic acid – is then converted into nasty, stingy propanethial-S-oxide by another enzyme, lachrymatory-factor synthase."
+  },
+  {
+   "name": "Cornell Chronicle, 7 October 2025 (study in PNAS)",
+   "url": "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
+   "quote": "Each layer of the onion is encased in a top and bottom layer of skin, and when the knife penetrates the top skin, the pent-up pressure within the layer forces out a mist of tiny droplets at estimated rates of 5 to 40 meters per second."
+  },
+  {
+   "name": "Cornell Chronicle, 7 October 2025 (study in PNAS)",
+   "url": "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
+   "quote": "Onion mists can eject from the skin at speeds of up to 40 meters per second"
+  },
+  {
+   "name": "Wu et al., Droplet outbursts from onion cutting (preprint of the PNAS 2025 paper)",
+   "url": "https://arxiv.org/html/2505.06016v1",
+   "quote": "By systematically varying blade sharpness and cutting speed, we find that faster or blunter blades significantly increase both the number and energy of ejected droplets."
+  },
+  {
+   "name": "Wu et al., Droplet outbursts from onion cutting (preprint of the PNAS 2025 paper)",
+   "url": "https://arxiv.org/html/2505.06016v1",
+   "quote": "High-speed videos at 5,000 – 20,000 frames per second (fps) show that droplets are ejected from the fracture site immediately upon onion rupture"
+  },
+  {
+   "name": "Wu et al., Droplet outbursts from onion cutting (preprint of the PNAS 2025 paper)",
+   "url": "https://arxiv.org/html/2505.06016v1",
+   "quote": "When propanethial S-oxide reaches human eyes chemical activates the ciliary nerves in the cornea and cause tears"
+  },
+  {
+   "name": "Royal Society of Chemistry, Propanethial-S-oxide",
+   "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "quote": "Rather, propanethial-S-oxide is thought to be a natural defence against being eaten by animals."
+  },
+  {
+   "name": "Frontiers in Plant Science (2024), onion isoallicin study",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11668612/",
+   "quote": "However, our results suggest that onions have alliinases located in both the vacuole and the cytosol, allowing for continuous isoallicin production even without tissue injury."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b3.png"
+ }
+}

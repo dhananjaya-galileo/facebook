@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# generated media (rebuild with scripts/build_episode.py; finals live in releases/)
+public/
+releases/**/*.mp4
+episodes/**/images/
+episodes/**/voice/
+episodes/**/characters/

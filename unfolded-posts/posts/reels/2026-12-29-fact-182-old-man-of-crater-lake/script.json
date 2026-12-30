@@ -1,0 +1,139 @@
+{
+ "number": 182,
+ "title": "The Tree That Won't Sink",
+ "length": 38,
+ "series": "the unexplained",
+ "hook": "result",
+ "beats": [
+  {
+   "text": "This dead tree has stood upright in a lake since eighteen ninety-six.",
+   "media": "video",
+   "ref": "https://www.nps.gov/crla/learn/nature/theoldman.htm",
+   "prompt": "One continuous shot, already moving in the first instant: the camera glides low and smoothly over deep sapphire-blue lake water toward a thick old sun-bleached silvery-grey tree stump floating perfectly vertically, about waist-high above the water, its top worn and splintered, a thin ring of dark green moss at the waterline, no roots and no branches. The stump bobs very gently and stays upright. Its pale submerged trunk can be seen going straight down into the clear blue water. Steep grey-brown volcanic cliffs on the far shore, clear sky, crisp morning light. No people, no boats, no text, no speech."
+  },
+  {
+   "text": "Under it: up to nineteen hundred feet of water.",
+   "media": "image",
+   "sfx": "bubbles@water",
+   "ref": "https://commons.wikimedia.org/wiki/File:Old_man_of_crater_lake.jpg",
+   "prompt": "REAL PHOTO"
+  },
+  {
+   "text": "At Crater Lake, Oregon, they call him the Old Man.",
+   "media": "image",
+   "ref": "https://www.npca.org/articles/1016-the-old-man-of-the-lake",
+   "prompt": "Wide aerial view of Crater Lake, Oregon: a huge round intensely deep-blue lake filling a volcanic caldera, ringed by steep grey-brown cliffs with patches of snow and dark conifers, a small cone-shaped forested island near the left shore, golden evening light, no buildings, no boats."
+  },
+  {
+   "text": "In nineteen thirty-eight, rangers tracked him for sixty-two miles.",
+   "media": "image",
+   "ref": "https://commons.wikimedia.org/wiki/File:Man_atop_Old_Man_of_the_Lake,_1938.jpg",
+   "prompt": "REAL PHOTO"
+  },
+  {
+   "text": "He can even drift against the wind.",
+   "media": "image",
+   "sfx": "wind@wind",
+   "ref": "https://www.cbsnews.com/news/on-the-trail-the-old-man-of-crater-lake",
+   "prompt": "Seen from low at the water surface: a thick old sun-bleached silvery-grey tree stump floating perfectly vertically, about waist-high above the water, its top worn and splintered, a thin ring of dark green moss at the waterline, no roots and no branches, pushing a small V-shaped wake through choppy dark blue water, wind-blown spray and small whitecaps coming straight at it, bright cold side light, cliffs blurred far behind."
+  },
+  {
+   "text": "In nineteen eighty-eight, submarine scientists tied him up.",
+   "media": "image",
+   "ref": "https://www.nps.gov/crla/learn/nature/theoldman.htm",
+   "prompt": "Close view: a thick yellow rope tied tightly around a thick old sun-bleached silvery-grey tree stump floating perfectly vertically, about waist-high above the water, its top worn and splintered, a thin ring of dark green moss at the waterline, no roots and no branches, the rope running taut to a rocky dark lava shore, and in the blurred background a small white one-person research submersible with a round clear dome floating on blue water, 1980s, overcast light."
+  },
+  {
+   "text": "A storm blew in. Then it snowed. In August.",
+   "media": "video",
+   "sfx": "thunder@storm",
+   "ref": "https://www.nps.gov/crla/learn/nature/theoldman.htm",
+   "prompt": "One continuous slow push-in: a thick old sun-bleached silvery-grey tree stump floating perfectly vertically, about waist-high above the water, its top worn and splintered, a thin ring of dark green moss at the waterline, no roots and no branches, tied with one yellow rope, on a dark slate-grey mountain lake under heavy black storm clouds, big snowflakes blowing sideways across the frame, rough choppy waves around it. The stump rocks slightly but stays upright. No people, no lightning, no text, no speech."
+  },
+  {
+   "text": "They let him go, and the weather cleared.",
+   "media": "image",
+   "sfx": "sparkle@cleared",
+   "ref": "https://www.cbsnews.com/news/on-the-trail-the-old-man-of-crater-lake",
+   "prompt": "Dawn after a storm: warm golden sunbeams breaking through parting clouds over a perfectly calm mirror-like blue lake, a thick old sun-bleached silvery-grey tree stump floating perfectly vertically, about waist-high above the water, its top worn and splintered, a thin ring of dark green moss at the waterline, no roots and no branches, small and alone in the centre, a loose yellow rope end drifting beside it, fresh thin snow on the far cliffs."
+  },
+  {
+   "text": "Why hasn't he sunk? Maybe rocks once weighed down his roots.",
+   "media": "image",
+   "ref": "https://www.nps.gov/crla/learn/nature/theoldman.htm",
+   "prompt": "Underwater view in very clear deep blue water: one single long straight pale waterlogged tree trunk hanging vertically below the surface, at its lower end a tangle of old roots gripping several large dark rocks, sun rays from above, black-blue depth below."
+  },
+  {
+   "text": "Nobody's proved it. One park scientist's fine with not knowing.",
+   "media": "image",
+   "ref": "https://www.cbsnews.com/news/on-the-trail-the-old-man-of-crater-lake",
+   "prompt": "Wide, quiet shot at dusk: a thick old sun-bleached silvery-grey tree stump floating perfectly vertically, about waist-high above the water, its top worn and splintered, a thin ring of dark green moss at the waterline, no roots and no branches, a tiny dark upright silhouette on an immense glassy lake reflecting a deep orange and violet sky, black cliff outline on the horizon."
+  }
+ ],
+ "thumbnail": {
+  "kicker": "Since 1896, this",
+  "title": "OLD MAN",
+  "sub": "has refused to sink",
+  "prompt": "Close dramatic portrait of a thick old sun-bleached silvery-grey tree stump floating perfectly vertically, about waist-high above the water, its top worn and splintered, a thin ring of dark green moss at the waterline, no roots and no branches, standing alone in deep sapphire-blue lake water with its reflection, clear sharp edges against a dark blue background, far blurred cliffs, strong side light"
+ },
+ "caption": "There's a tree in Oregon that has been treading water for more than a century.\n\nGeologist Joseph Diller first noted it in 1896: a hemlock log, about 30 feet (9 m) long, floating bolt upright in Crater Lake with only its top showing. People call it the Old Man.\n\nPicture a pencil balancing on its point in a swimming pool, for 130 years.\n\nIt travels, too. In the summer of 1938 a study followed it for 62 miles (100 km), and on its best day it covered nearly four. Mark Buktenica, the park's aquatic ecologist, says it sometimes crosses the lake against the wind.\n\nThen there's 1988. A research team tied it up so their submarine wouldn't hit it. Storms arrived, then snow, in August. They slipped out one evening and untied it, and the skies cleared. A coincidence, surely, but park visitors still say the Old Man runs the weather.\n\nWhy does it float that way? Perhaps stones once held its roots down, or the soaked lower half became heavier. The Park Service says neither idea is proven.\n\nThe wood is over 450 years old, and it still hasn't decided to lie down.\n\nCrater Lake gets about 41 feet of snow a year. When did the lake itself last freeze over: 1949, 1985 or 2017?",
+ "caption_short": "If you tied up a floating log and it started snowing in August, would you let it go too? 🌲",
+ "hashtags": [
+  "#CraterLake",
+  "#OldManOfTheLake",
+  "#Oregon",
+  "#NationalParks",
+  "#NatureMystery"
+ ],
+ "keywords": [
+  "crater lake old man",
+  "crater lake",
+  "old man of the lake",
+  "deepest lake in the us",
+  "national park mysteries"
+ ],
+ "sources": [
+  {
+   "name": "National Park Service: hemlock, 1896, 30 feet, over 450 years, 1938 study, 3.8 miles",
+   "url": "https://www.nps.gov/crla/learn/nature/theoldman.htm",
+   "quote": "The Old Man is a 30-foot mountain hemlock log with three feet exposed above water. The old man's age is carbon dated beyond 450 years old. It was first sighted and tracked in 1896 by lake geologist, Joseph Diller... in 1938, Washington D.C commissioned a study of its travels. Between July and October, the Old Man traveled 62.1 miles, an average of .67 miles/day with his maximum daily distance of 3.8 miles achieved on August 6th."
+  },
+  {
+   "name": "National Park Service: 1988, storms, snow, released",
+   "url": "https://www.nps.gov/crla/learn/nature/theoldman.htm",
+   "quote": "In 1988 when the park brought in a submersible to explore the lake bottom, researchers concerned about running into Old Man, tied him up on the eastern shore of Wizard Island. Shortly thereafter storms blew in, making it impossible to launch the submersible at all. When this was quickly followed by snow in August, the scientists very quietly (and under cover of night) released the Old Man back into the Lake, thus restoring the weather"
+  },
+  {
+   "name": "National Park Service: the two unproven ideas",
+   "url": "https://www.nps.gov/crla/learn/nature/theoldman.htm",
+   "quote": "Theories abound about its uprightness and travels. Though not proven, one belief is that because the lower part of the tree stump has been in the cold water for over a hundred years, its density has increased... Others think it once held large rocks at its base which kept it from sinking."
+  },
+  {
+   "name": "CBS News: rangers, against the wind, weather cleared, fine with not knowing",
+   "url": "https://www.cbsnews.com/news/on-the-trail-the-old-man-of-crater-lake",
+   "quote": "\"but sometimes he'll move all the way across the lake against the wind.\" ... Rangers observed the Old Man move more than 60 miles in less than 3 months... the weather cleared up right afterwards! ... \"I'm okay with not knowing,\" he stated."
+  },
+  {
+   "name": "NPCA: upright over 100 years",
+   "url": "https://www.npca.org/articles/1016-the-old-man-of-the-lake",
+   "quote": "has been floating completely upright for more than 100 years."
+  },
+  {
+   "name": "National Park Service FAQ: depth, snowfall, quiz answer (1949)",
+   "url": "https://www.nps.gov/crla/faqs.htm",
+   "quote": "Crater Lake is 1,943 feet deep. It's the deepest lake in the United States... an average of 51 ft (15.5 m) in the 1930's to 41 ft (12.5 m) in 2021... Crater Lake has not frozen over since 1949."
+  }
+ ],
+ "image_credits": [
+  {
+   "credit": "NPS",
+   "license": "Public domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Man_atop_Old_Man_of_the_Lake%2C_1938.jpg"
+  },
+  {
+   "credit": "TCY / Wikimedia Commons",
+   "license": "CC BY-SA 2.5",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Old_man_of_crater_lake.jpg/1280px-Old_man_of_crater_lake.jpg"
+  }
+ ]
+}

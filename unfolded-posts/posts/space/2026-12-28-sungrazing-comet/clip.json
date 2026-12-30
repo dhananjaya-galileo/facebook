@@ -1,0 +1,39 @@
+{
+ "style": "impact",
+ "subject": "A sungrazing comet falls into the Sun's corona",
+ "scene": "a blue-white comet with a long tail hangs high above the huge boiling orange Sun, its tail thins and its head shrinks until it has boiled away and only black sky is left",
+ "ref": "https://www.esa.int/Science_Exploration/Space_Science/Sungrazer_comets",
+ "prompt": "Start frame: a small bright icy blue-white comet high above the enormous boiling golden-orange Sun, its long tail pointing straight up, away from the Sun. The camera travels alongside the comet, so the comet stays at exactly the same place in the frame, in the black sky, for the whole clip. Below it the Sun's surface slides slowly sideways from right to left, gently churning. The comet slowly gets smaller, dimmer and more transparent, its tail thins out, and by the last second it has gently faded away completely, leaving only black starry sky above the Sun. The comet never moves down and never touches the Sun. Nothing else happens. No smoke, no text, no speech.",
+ "caption": "No comet has ever been seen hitting the Sun's surface. Most of the ones that dive this close boil away before they get there.",
+ "hashtags": [
+  "#Comet",
+  "#Sungrazer",
+  "#TheSun",
+  "#SolarSystem",
+  "#SpaceArt"
+ ],
+ "keywords": [
+  "comet hits the sun",
+  "sungrazing comet",
+  "kreutz sungrazer",
+  "solar system",
+  "space animation"
+ ],
+ "sources": [
+  {
+   "name": "ESA: never seen to hit, evaporate",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Sungrazer_comets",
+   "quote": "As far as is known, no comets have ever actually been seen to hit the solar surface, or the photosphere... Most simply evaporate in the hot solar atmosphere."
+  },
+  {
+   "name": "ESA: break up, brighten",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Sungrazer_comets",
+   "quote": "These are comets which travel very close to the Sun, where they light up brightly and often break into smaller pieces."
+  },
+  {
+   "name": "NASA",
+   "url": "https://science.nasa.gov/science-research/heliophysics/esa-nasa-solar-observatory-discovers-its-5000th-comet/",
+   "quote": "by watching the comets plunge through our star's atmosphere like small solar probes."
+  }
+ ]
+}

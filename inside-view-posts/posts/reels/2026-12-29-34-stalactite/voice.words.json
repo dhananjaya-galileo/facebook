@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Stalactites",
+  "start": 0.0,
+  "end": 0.755
+ },
+ {
+  "word": "look",
+  "start": 0.801,
+  "end": 0.964
+ },
+ {
+  "word": "solid.",
+  "start": 1.033,
+  "end": 1.66
+ },
+ {
+  "word": "But",
+  "start": 1.904,
+  "end": 2.043
+ },
+ {
+  "word": "every",
+  "start": 2.09,
+  "end": 2.276
+ },
+ {
+  "word": "one",
+  "start": 2.322,
+  "end": 2.45
+ },
+ {
+  "word": "starts",
+  "start": 2.485,
+  "end": 2.775
+ },
+ {
+  "word": "out",
+  "start": 2.81,
+  "end": 2.937
+ },
+ {
+  "word": "hollow.",
+  "start": 2.995,
+  "end": 3.611
+ },
+ {
+  "word": "Go",
+  "start": 3.936,
+  "end": 4.087
+ },
+ {
+  "word": "up.",
+  "start": 4.203,
+  "end": 4.586
+ },
+ {
+  "word": "Rain's",
+  "start": 4.969,
+  "end": 5.283
+ },
+ {
+  "word": "soaking",
+  "start": 5.352,
+  "end": 5.689
+ },
+ {
+  "word": "through",
+  "start": 5.735,
+  "end": 5.933
+ },
+ {
+  "word": "the",
+  "start": 5.968,
+  "end": 6.037
+ },
+ {
+  "word": "soil,",
+  "start": 6.095,
+  "end": 6.455
+ },
+ {
+  "word": "picking",
+  "start": 6.49,
+  "end": 6.757
+ },
+ {
+  "word": "up",
+  "start": 6.803,
+  "end": 6.885
+ },
+ {
+  "word": "carbon",
+  "start": 6.943,
+  "end": 7.233
+ },
+ {
+  "word": "dioxide,",
+  "start": 7.279,
+  "end": 7.999
+ },
+ {
+  "word": "and",
+  "start": 8.022,
+  "end": 8.115
+ },
+ {
+  "word": "turning",
+  "start": 8.173,
+  "end": 8.498
+ },
+ {
+  "word": "slightly",
+  "start": 8.58,
+  "end": 8.986
+ },
+ {
+  "word": "acidic.",
+  "start": 9.044,
+  "end": 9.694
+ },
+ {
+  "word": "That",
+  "start": 10.077,
+  "end": 10.286
+ },
+ {
+  "word": "acid",
+  "start": 10.344,
+  "end": 10.693
+ },
+ {
+  "word": "eats",
+  "start": 10.739,
+  "end": 10.937
+ },
+ {
+  "word": "a",
+  "start": 10.971,
+  "end": 10.995
+ },
+ {
+  "word": "little",
+  "start": 11.041,
+  "end": 11.238
+ },
+ {
+  "word": "limestone",
+  "start": 11.273,
+  "end": 11.819
+ },
+ {
+  "word": "on",
+  "start": 11.854,
+  "end": 11.923
+ },
+ {
+  "word": "its",
+  "start": 11.97,
+  "end": 12.086
+ },
+ {
+  "word": "way",
+  "start": 12.132,
+  "end": 12.26
+ },
+ {
+  "word": "down.",
+  "start": 12.318,
+  "end": 12.829
+ },
+ {
+  "word": "Then",
+  "start": 13.073,
+  "end": 13.235
+ },
+ {
+  "word": "it",
+  "start": 13.282,
+  "end": 13.351
+ },
+ {
+  "word": "hangs",
+  "start": 13.41,
+  "end": 13.711
+ },
+ {
+  "word": "from",
+  "start": 13.746,
+  "end": 13.874
+ },
+ {
+  "word": "the",
+  "start": 13.92,
+  "end": 13.99
+ },
+ {
+  "word": "cave",
+  "start": 14.037,
+  "end": 14.35
+ },
+ {
+  "word": "ceiling,",
+  "start": 14.397,
+  "end": 14.942
+ },
+ {
+  "word": "one",
+  "start": 15.058,
+  "end": 15.302
+ },
+ {
+  "word": "drop.",
+  "start": 15.337,
+  "end": 15.848
+ },
+ {
+  "word": "Its",
+  "start": 16.173,
+  "end": 16.359
+ },
+ {
+  "word": "gas",
+  "start": 16.417,
+  "end": 16.707
+ },
+ {
+  "word": "slips",
+  "start": 16.765,
+  "end": 17.067
+ },
+ {
+  "word": "out,",
+  "start": 17.113,
+  "end": 17.369
+ },
+ {
+  "word": "like",
+  "start": 17.404,
+  "end": 17.566
+ },
+ {
+  "word": "soda",
+  "start": 17.624,
+  "end": 17.938
+ },
+ {
+  "word": "going",
+  "start": 17.996,
+  "end": 18.228
+ },
+ {
+  "word": "flat.",
+  "start": 18.298,
+  "end": 18.808
+ },
+ {
+  "word": "Without",
+  "start": 19.191,
+  "end": 19.575
+ },
+ {
+  "word": "it,",
+  "start": 19.621,
+  "end": 19.726
+ },
+ {
+  "word": "the",
+  "start": 19.749,
+  "end": 19.818
+ },
+ {
+  "word": "stone",
+  "start": 19.876,
+  "end": 20.236
+ },
+ {
+  "word": "can't",
+  "start": 20.283,
+  "end": 20.527
+ },
+ {
+  "word": "stay",
+  "start": 20.573,
+  "end": 20.77
+ },
+ {
+  "word": "dissolved.",
+  "start": 20.817,
+  "end": 21.513
+ },
+ {
+  "word": "A",
+  "start": 21.839,
+  "end": 21.92
+ },
+ {
+  "word": "thin",
+  "start": 22.013,
+  "end": 22.222
+ },
+ {
+  "word": "film",
+  "start": 22.315,
+  "end": 22.605
+ },
+ {
+  "word": "forms.",
+  "start": 22.721,
+  "end": 23.359
+ },
+ {
+  "word": "The",
+  "start": 23.476,
+  "end": 23.592
+ },
+ {
+  "word": "drop",
+  "start": 23.65,
+  "end": 23.986
+ },
+ {
+  "word": "falls.",
+  "start": 24.079,
+  "end": 24.729
+ },
+ {
+  "word": "A",
+  "start": 24.88,
+  "end": 24.973
+ },
+ {
+  "word": "ring",
+  "start": 25.089,
+  "end": 25.38
+ },
+ {
+  "word": "stays.",
+  "start": 25.496,
+  "end": 26.239
+ },
+ {
+  "word": "Ring",
+  "start": 26.517,
+  "end": 26.761
+ },
+ {
+  "word": "by",
+  "start": 26.842,
+  "end": 26.982
+ },
+ {
+  "word": "ring,",
+  "start": 27.098,
+  "end": 27.388
+ },
+ {
+  "word": "that",
+  "start": 27.411,
+  "end": 27.539
+ },
+ {
+  "word": "grows",
+  "start": 27.585,
+  "end": 27.887
+ },
+ {
+  "word": "a",
+  "start": 27.945,
+  "end": 27.969
+ },
+ {
+  "word": "straw,",
+  "start": 28.05,
+  "end": 28.538
+ },
+ {
+  "word": "maybe",
+  "start": 28.572,
+  "end": 28.816
+ },
+ {
+  "word": "an",
+  "start": 28.851,
+  "end": 28.909
+ },
+ {
+  "word": "inch",
+  "start": 28.979,
+  "end": 29.176
+ },
+ {
+  "word": "a",
+  "start": 29.211,
+  "end": 29.234
+ },
+ {
+  "word": "century.",
+  "start": 29.292,
+  "end": 29.977
+ },
+ {
+  "word": "When",
+  "start": 30.418,
+  "end": 30.581
+ },
+ {
+  "word": "it",
+  "start": 30.616,
+  "end": 30.685
+ },
+ {
+  "word": "clogs,",
+  "start": 30.732,
+  "end": 31.428
+ },
+ {
+  "word": "water",
+  "start": 31.603,
+  "end": 31.939
+ },
+ {
+  "word": "runs",
+  "start": 32.009,
+  "end": 32.253
+ },
+ {
+  "word": "down",
+  "start": 32.299,
+  "end": 32.45
+ },
+ {
+  "word": "the",
+  "start": 32.485,
+  "end": 32.555
+ },
+ {
+  "word": "outside,",
+  "start": 32.613,
+  "end": 33.344
+ },
+ {
+  "word": "and",
+  "start": 33.425,
+  "end": 33.565
+ },
+ {
+  "word": "it",
+  "start": 33.623,
+  "end": 33.692
+ },
+ {
+  "word": "fattens",
+  "start": 33.762,
+  "end": 34.168
+ },
+ {
+  "word": "up.",
+  "start": 34.25,
+  "end": 34.737
+ }
+]

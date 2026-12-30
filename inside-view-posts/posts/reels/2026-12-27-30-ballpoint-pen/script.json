@@ -1,0 +1,115 @@
+{
+ "number": 30,
+ "title": "Inside a Ballpoint Pen as It Writes",
+ "series": "inside view",
+ "topic": "everyday objects",
+ "hook": "question",
+ "beats": [
+  {
+   "text": "What keeps the ink inside your pen from drying out?",
+   "media": "video",
+   "ref": "https://www.mdpi.com/2504-5377/7/2/29",
+   "prompt": "Extreme close view of the tip of one ordinary clear plastic ballpoint pen touching white paper at a slant, a cone-shaped brass metal tip, a dark blue ink tube visible inside the clear barrel, one simple curved blue ink line behind it on the paper. The metal tip is in the upper middle of the frame. No hand, no writing, nothing is cut open."
+  },
+  {
+   "text": "Go in through the tip. It's a socket.",
+   "media": "video",
+   "ref": "https://www.mdpi.com/2504-5377/7/2/29",
+   "prompt": "Extreme macro of the very end of a cone-shaped brass ballpoint pen tip pointing down, filling the frame: a smooth round metal rim, and a small shiny silver steel ball held in it with less than half of the ball showing. The rim and ball are in the upper middle of the frame. No paper, nothing is cut open."
+  },
+  {
+   "text": "And sitting in it, a tiny metal ball, about a millimeter wide.",
+   "media": "video",
+   "ref": "https://www.mdpi.com/2504-5377/7/2/29",
+   "prompt": "Macro cutaway of a cone-shaped brass ballpoint pen tip pointing down, sliced lengthwise: one single shiny silver metal ball sits in a round cup-shaped socket at the lower end, the brass rim curls in around the ball just below its middle, a narrow straight channel filled with dark blue ink leads down to the top of the ball. The ball is large and in the upper middle of the frame. Only one ball, no spring.",
+   "label": "BALL@ball",
+   "point": [
+    0.51,
+    0.56
+   ]
+  },
+  {
+   "text": "It's gripped tight, but it can still spin.",
+   "media": "video",
+   "ref": "https://www.mdpi.com/2504-5377/7/2/29",
+   "prompt": "Extreme macro cutaway of the lower end of a brass ballpoint pen tip pointing down: one single shiny silver metal ball in its cup-shaped brass socket, the thin brass rim curled around it, a very thin even gap filled with dark blue ink between ball and brass. The ball is large in the upper middle of the frame. Only one ball."
+  },
+  {
+   "text": "Behind it sits thick ink, pulled down by gravity.",
+   "media": "video",
+   "ref": "https://blog.ubiquity.acm.org/ballpoint-pen-extraordinary-ordinary-things/",
+   "prompt": "Close cutaway of a ballpoint pen standing upright with its tip down, sliced lengthwise: a slim clear plastic tube filled with thick glossy dark blue ink in the upper two thirds, the ink running down into the narrow channel of a cone-shaped brass tip below, one small silver ball at the very end. No bubbles, no spring.",
+   "label": "INK@ink",
+   "point": [
+    0.5,
+    0.27
+   ]
+  },
+  {
+   "text": "Now write something.",
+   "media": "video",
+   "ref": "https://www.mdpi.com/2504-5377/7/2/29",
+   "prompt": "Extreme close low side view of a cone-shaped brass ballpoint pen tip touching white paper at a slant, a small silver ball at its end, one fresh glossy blue ink line trailing behind it across the paper, the rough paper surface visible. The tip is in the upper middle of the frame. No hand, no letters, nothing is cut open."
+  },
+  {
+   "text": "The ball rolls, picking up ink a few thousandths of a millimeter thick.",
+   "media": "video",
+   "ref": "https://www.mdpi.com/2504-5377/7/2/29",
+   "prompt": "Extreme macro cutaway side view of the lower end of a brass ballpoint pen tip pressed on white paper: one single silver metal ball in its brass socket, dark blue ink in the channel above it, the ball's surface covered in a thin glossy blue film of ink, a blue ink line on the paper to the left of the ball. The ball is large in the upper middle of the frame. Only one ball."
+  },
+  {
+   "text": "At the paper, that film breaks, and wets the fibers.",
+   "media": "video",
+   "ref": "https://www.mdpi.com/2504-5377/7/2/29",
+   "prompt": "Microscope-scale view of the surface of white paper: a tangled mat of flat pale cellulose fibers, the left part soaked in glossy dark blue ink, the ink creeping along the fibers toward the clean white fibers on the right, and the bottom of a huge blue-coated shiny metal ball just touching the fibers at the top of the frame. The wet edge is in the upper middle of the frame.",
+   "label": "PAPER FIBERS@paper",
+   "point": [
+    0.72,
+    0.52
+   ]
+  },
+  {
+   "text": "One test clocked it at almost five turns a second.",
+   "media": "video",
+   "ref": "https://www.mdpi.com/2504-5377/7/2/29",
+   "prompt": "Extreme macro low view along white paper: one shiny metal ball wet with blue ink in the round brass rim of a pen tip, rolling toward us over the rough paper fibers, a long glossy blue ink line stretching away behind it. The ball is large in the upper middle of the frame. Only one ball, no letters."
+  },
+  {
+   "text": "And when you stop? The ball's a stopper, keeping the air out.",
+   "media": "video",
+   "ref": "https://blog.ubiquity.acm.org/ballpoint-pen-extraordinary-ordinary-things/",
+   "prompt": "Macro cutaway of a cone-shaped brass ballpoint pen tip pointing down, lifted clear above white paper, sliced lengthwise: one single silver ball seated snugly in the end of the socket and closing it like a stopper, glossy dark blue ink resting above it in the channel, no ink dripping, warm soft light, a blue line on the blurred paper below. The ball is large in the upper middle of the frame. Only one ball."
+  }
+ ],
+ "caption_short": "Every line you've ever written with a ballpoint was rolled on, not drawn. How far do you think one pen could go before it runs dry?",
+ "caption": "You've probably used hundreds of these and never seen the part that does the work.\n\nLook closely at the tip and tilt it in the light. That bright speck is a metal ball, often about a millimeter (0.04 in) across, held in a socket so it can turn but not drop out.\n\nIt works like a paint roller. The top of the ball sits in ink, the bottom sits on your paper. As you write, it turns, carries a film of ink around and leaves it on the fibers. In a 2023 study, researchers watched this through a tiny fiber-optic lens and found the coating was only several micrometers thick. In one of their tests, a 1.6 mm ball turned 4.8 times a second.\n\nThe stranger detail is in the line itself. Under magnification it isn't solid. There's often a pale strip along the middle, where much less ink stays on the paper.\n\nAnd the same ball is the lid. It sits between the ink and the outside air, so the quick-drying ink doesn't set inside the tube.\n\nThe gap around the ball is drawn wider than it really is, so you can see the ink.\n\nWhy do you think an ordinary ballpoint gives up when you write upside down?",
+ "hashtags": [
+  "#BallpointPen",
+  "#Ink",
+  "#Engineering",
+  "#HowThingsWork",
+  "#Science"
+ ],
+ "keywords": [
+  "how ballpoint pens work",
+  "inside a pen",
+  "who invented the pen",
+  "ballpoint pen close up",
+  "pen ink"
+ ],
+ "thumbnail": {
+  "image": "img/b7.png"
+ },
+ "sources": [
+  {
+   "name": "Lee, Murad and Nikolov 2023, Ballpoint/Rollerball Pens: Writing Performance and Evaluation, Colloids and Interfaces 7(2):29",
+   "url": "https://www.mdpi.com/2504-5377/7/2/29",
+   "quote": "The ink flows from the ink tube to a tiny metal ball in a bearing socket. During writing, the ball in the socket rotates and is coated with ink. the ball surface is coated with several micrometer-thick ink film. The ink film on the ball surface in contact with the paper fibers becomes unstable, and then breaks, forming an ink streak. The ballpoint pen–ink writing process was performed using a one-millimeter metal ball placed in a bearing socket. The ballpoint pen writing test was conducted with a 1.6 mm ball size. Assuming no rotation slip, the estimated ball rotation frequency is 6.7 ± 0.5 Hz, and the ball rotation rate is 4.8 rev/s. the middle of the streak has a white stain domain, with a region with much less ink. the ink from the ball’s surface wets the paper’s fibers"
+  },
+  {
+   "name": "ACM Ubiquity: Ballpoint Pen, Extraordinary Ordinary Things",
+   "url": "https://blog.ubiquity.acm.org/ballpoint-pen-extraordinary-ordinary-things/",
+   "quote": "A cap that keeps the ink from drying inside the barrel of the pen. Although tightly fitted, the ball nevertheless has sufficient room to roll around. In disposable ballpoint pens, narrow plastic tubes contain the ink, which is compelled downward to the ball by gravity. the rotating ball delivers the ink to the writing surface while acting as a buffer between the ink in the reservoir and the air outside, preventing the quick-drying ink from drying inside the reservoir. viscous ink with a ball-socket mechanism"
+  }
+ ]
+}

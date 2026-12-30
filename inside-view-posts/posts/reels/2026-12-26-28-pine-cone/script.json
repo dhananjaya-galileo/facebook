@@ -1,0 +1,125 @@
+{
+ "number": 28,
+ "title": "Inside a Pine Cone as It Closes",
+ "series": "inside view",
+ "topic": "trees and plants",
+ "hook": "contradiction",
+ "beats": [
+  {
+   "text": "This pine cone is dead, but it can still move.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "Very close view of one large dry brown pine cone standing upright on a mossy fallen log in a pine forest, its woody scales spread wide open with deep dark gaps between them, soft grey light before rain. The cone fills the upper two thirds of the frame. Nothing is cut open."
+  },
+  {
+   "text": "Rain comes, and every scale folds shut.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "The same large brown pine cone standing upright on the same mossy fallen log from the same angle, now soaking wet in gentle rain, all its woody scales folded tightly shut against each other like roof tiles, no gaps, a smooth narrow egg shape, water drops shining on it. The cone fills the upper two thirds of the frame. Nothing is cut open."
+  },
+  {
+   "text": "Dry air, and they all swing open again.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "Extreme close side view of a dry brown pine cone in warm sunlight: about six thick woody scales, each spread wide outward from the center of the cone, deep shadowed gaps between them, rough tips with a small point, fine wood grain. The scales are in the upper middle of the frame. Nothing is cut open."
+  },
+  {
+   "text": "So what's pulling? There's no muscle, not one living cell.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "Microscope-scale view into dry dead plant tissue inside a pine cone scale: a honeycomb of empty hollow brown cells with thick woody walls, every cell completely empty, dry and golden brown, warm light shining through the walls. No liquid, no nucleus, no green."
+  },
+  {
+   "text": "Slice one scale open, and you'll see two layers.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "Macro cutaway of one single thick pine cone scale sliced lengthwise, lying across the frame and gently curved: a pale golden upper layer made of long straight fibers, and under it a thicker dark reddish brown lower layer made of tiny packed grains, a sharp clear border between the two. The scale is in the upper middle of the frame."
+  },
+  {
+   "text": "The top is stiff fibers. Water barely changes their length.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "Microscope-scale view of a bundle of long straight stiff pale golden plant fibers lying side by side, running straight across the frame, smooth and tight like a bundle of thin wooden rods, a few clear water droplets sitting on them. The fibers fill the upper two thirds of the frame.",
+   "label": "STIFF FIBERS@fibers",
+   "point": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "text": "Underneath, each cell is wrapped in threads, like a spool.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "Microscope-scale view of short thick hollow reddish brown plant cells standing packed side by side, like small barrels, each cell wall wound around and around with many fine parallel threads, like thread on a spool, the threads running around the barrel and not along it. One cell is large and sharp in the upper middle of the frame.",
+   "label": "CELLULOSE@threads",
+   "point": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "text": "Water makes them longer, so the scale curls up.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "Macro cutaway of one single wet pine cone scale sliced lengthwise, attached at its left end to the woody core of the cone and curling strongly upward at its free right end: a pale golden thin layer on the upper inner side of the curve, a thick dark wet swollen reddish brown layer on the lower outer side, water drops hanging on it. The scale is in the upper middle of the frame."
+  },
+  {
+   "text": "Shut tight, the cone protects its winged seeds.",
+   "media": "video",
+   "ref": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "prompt": "Macro cutaway of a closed brown pine cone sliced lengthwise from top to bottom: a woody core in the middle, tightly closed overlapping scales on both sides, and lying flat between the scales small dark oval seeds, each with one long thin papery pale tan wing. One winged seed is large and sharp in the upper middle of the frame, rain drops on the outside of the cone.",
+   "label": "WINGED SEED@seeds",
+   "point": [
+    0.42,
+    0.475
+   ]
+  },
+  {
+   "text": "Scientists wet fossil cones, over eleven million years old. They moved too.",
+   "media": "video",
+   "ref": "https://www.sciencedaily.com/releases/2017/01/170111093520.htm",
+   "prompt": "Very close view of one ancient fossil conifer cone, almost black like coal, slightly cracked and dull, its small scales half open, resting on a clean white laboratory dish, one clear drop of water shining on a scale, soft lab light. The cone fills the upper middle of the frame. Nothing is cut open."
+  }
+ ],
+ "caption_short": "A pine cone needs no nerves, no muscle and no energy of its own to react to rain. Would you call that movement, or just weather?",
+ "caption": "Pick up an open pine cone, leave it in a bowl of water for a while, and look again. It will have closed.\n\nNothing in it is alive. The scales of a ripe cone are made of dead cells, and still they answer the weather, over and over.\n\nThe trick is in how each scale is built. Along the top run stiff fibers that hardly get longer when they're wet. The cells below are different: tiny strands of cellulose wind around them, so when water soaks in, they can only grow lengthwise. One side gets longer, the other doesn't, and the whole scale has to bend. An old thermostat works much the same way, with two metals and heat instead of water.\n\nIt isn't quick. Cones take minutes to hours, so the rain and the motion here are sped up. The cells are simplified too, and newer research finds that more than two tissues help.\n\nWhy bother? Many pine seeds have a papery wing. Rain would spoil the flight, so the cone waits for dry, windy air.\n\nThe oldest ones still doing it are fossils, about 11.5 to 16.5 million years old, tested by biologists in Freiburg, Germany.\n\nWhat could we build that moves with the weather and needs no power?",
+ "hashtags": [
+  "#PineCone",
+  "#PineTree",
+  "#Botany",
+  "#PlantScience",
+  "#Nature"
+ ],
+ "keywords": [
+  "how pine cones open",
+  "how do pine cones work",
+  "pine cones in water",
+  "pine cone seeds",
+  "biomimicry"
+ ],
+ "thumbnail": {
+  "image": "img/b9.png"
+ },
+ "sources": [
+  {
+   "name": "Quan et al. 2021, Acta Biomaterialia 128 (Torrey pine cones)",
+   "url": "https://www2.lbl.gov/ritchie/Library/PDF/2021_Quan_pine_cone.pdf",
+   "quote": "The pine cone in dry season opens the scales for releasing seeds and closes them in the wet state, protecting seeds. The bright upper layer is composed of sclerenchyma fibers and the dark lower region primally consists of sclereids. small MFA between cellulose microfibrils and long cell axis of sclerenchyma fibers serve to negate any increase in the length of the fibers with hydration. in the sclereid layer, the microfibrils are wound around the cell with high microfibril angle, allowing the swelling of the matrix tissue along the long axis, which then leads to the increase in length of the wood cell. The mechanism is akin to that of a bi-layer thermostat. In rainy days, the weather is not favorable for seed dispersal and so the cones are closed to protect them. Some of the pine cones have samaras, i.e., propeller-shaped seeds"
+  },
+  {
+   "name": "Frontiers in Plant Science 2025: Hygroscopic movements of cone scale of white fir",
+   "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1603330/full",
+   "quote": "Seed cones in gymnosperms consist of scales composed of dead cells at maturity. This process is driven by the hygroscopic movements of the scales, which result from the reversible and uneven deformation of dead tissues in response to changes in water content."
+  },
+  {
+   "name": "University of Freiburg via ScienceDaily 2017 (Poppinga et al., Scientific Reports 7:40302)",
+   "url": "https://www.sciencedaily.com/releases/2017/01/170111093520.htm",
+   "quote": "Fossil cones from the Eemian interglacial period, about 126,000 to 113,000 years ago, as well as the middle Miocene, about 16.5 to 11.5 million years ago, still react to changes in moisture by moving their scales."
+  },
+  {
+   "name": "Frontiers in Plant Science 2022: The cracking of Scots pine cones",
+   "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.982756/full",
+   "quote": "the hygroscopic opening and closing of pine cones (Pinus spp.), is known from the existing literature to be relatively slow and to take place in the minutes or even hours regimes. an interplay of four tissue types (sclereids, sclerenchyma, \"brown tissue\", and epidermises) with different swelling behaviour"
+  }
+ ]
+}

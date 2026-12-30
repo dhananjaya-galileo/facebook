@@ -1,0 +1,457 @@
+[
+ {
+  "word": "Why",
+  "start": 0.0,
+  "end": 0.221
+ },
+ {
+  "word": "does",
+  "start": 0.279,
+  "end": 0.418
+ },
+ {
+  "word": "this",
+  "start": 0.453,
+  "end": 0.592
+ },
+ {
+  "word": "wave",
+  "start": 0.673,
+  "end": 0.94
+ },
+ {
+  "word": "light",
+  "start": 0.998,
+  "end": 1.184
+ },
+ {
+  "word": "up",
+  "start": 1.231,
+  "end": 1.335
+ },
+ {
+  "word": "only",
+  "start": 1.428,
+  "end": 1.695
+ },
+ {
+  "word": "when",
+  "start": 1.741,
+  "end": 1.858
+ },
+ {
+  "word": "it",
+  "start": 1.892,
+  "end": 1.95
+ },
+ {
+  "word": "breaks?",
+  "start": 1.997,
+  "end": 2.67
+ },
+ {
+  "word": "Every",
+  "start": 3.111,
+  "end": 3.402
+ },
+ {
+  "word": "spark",
+  "start": 3.471,
+  "end": 3.831
+ },
+ {
+  "word": "is",
+  "start": 3.901,
+  "end": 3.994
+ },
+ {
+  "word": "one",
+  "start": 4.075,
+  "end": 4.296
+ },
+ {
+  "word": "living",
+  "start": 4.354,
+  "end": 4.632
+ },
+ {
+  "word": "cell,",
+  "start": 4.714,
+  "end": 5.259
+ },
+ {
+  "word": "called",
+  "start": 5.352,
+  "end": 5.619
+ },
+ {
+  "word": "a",
+  "start": 5.666,
+  "end": 5.689
+ },
+ {
+  "word": "dinoflagellate.",
+  "start": 5.805,
+  "end": 7.152
+ },
+ {
+  "word": "Inside",
+  "start": 7.535,
+  "end": 8.127
+ },
+ {
+  "word": "are",
+  "start": 8.162,
+  "end": 8.29
+ },
+ {
+  "word": "tiny",
+  "start": 8.324,
+  "end": 8.661
+ },
+ {
+  "word": "packets,",
+  "start": 8.731,
+  "end": 9.451
+ },
+ {
+  "word": "holding",
+  "start": 9.567,
+  "end": 9.868
+ },
+ {
+  "word": "light's",
+  "start": 9.938,
+  "end": 10.217
+ },
+ {
+  "word": "fuel",
+  "start": 10.298,
+  "end": 10.67
+ },
+ {
+  "word": "and",
+  "start": 10.739,
+  "end": 10.832
+ },
+ {
+  "word": "its",
+  "start": 10.89,
+  "end": 11.006
+ },
+ {
+  "word": "enzyme.",
+  "start": 11.064,
+  "end": 11.784
+ },
+ {
+  "word": "But",
+  "start": 11.993,
+  "end": 12.144
+ },
+ {
+  "word": "nothing",
+  "start": 12.19,
+  "end": 12.446
+ },
+ {
+  "word": "happens.",
+  "start": 12.516,
+  "end": 13.212
+ },
+ {
+  "word": "They're",
+  "start": 13.421,
+  "end": 13.63
+ },
+ {
+  "word": "missing",
+  "start": 13.653,
+  "end": 13.944
+ },
+ {
+  "word": "acid.",
+  "start": 14.013,
+  "end": 14.687
+ },
+ {
+  "word": "And",
+  "start": 14.965,
+  "end": 15.081
+ },
+ {
+  "word": "there's",
+  "start": 15.116,
+  "end": 15.302
+ },
+ {
+  "word": "a",
+  "start": 15.325,
+  "end": 15.36
+ },
+ {
+  "word": "whole",
+  "start": 15.406,
+  "end": 15.615
+ },
+ {
+  "word": "sac",
+  "start": 15.673,
+  "end": 15.975
+ },
+ {
+  "word": "of",
+  "start": 16.033,
+  "end": 16.091
+ },
+ {
+  "word": "it",
+  "start": 16.138,
+  "end": 16.207
+ },
+ {
+  "word": "right",
+  "start": 16.254,
+  "end": 16.416
+ },
+ {
+  "word": "next",
+  "start": 16.463,
+  "end": 16.66
+ },
+ {
+  "word": "door.",
+  "start": 16.695,
+  "end": 17.194
+ },
+ {
+  "word": "Then",
+  "start": 17.635,
+  "end": 17.821
+ },
+ {
+  "word": "the",
+  "start": 17.868,
+  "end": 17.937
+ },
+ {
+  "word": "wave",
+  "start": 17.984,
+  "end": 18.274
+ },
+ {
+  "word": "breaks,",
+  "start": 18.32,
+  "end": 18.924
+ },
+ {
+  "word": "and",
+  "start": 19.075,
+  "end": 19.226
+ },
+ {
+  "word": "moving",
+  "start": 19.296,
+  "end": 19.586
+ },
+ {
+  "word": "water",
+  "start": 19.656,
+  "end": 19.946
+ },
+ {
+  "word": "strains",
+  "start": 20.039,
+  "end": 20.445
+ },
+ {
+  "word": "the",
+  "start": 20.503,
+  "end": 20.573
+ },
+ {
+  "word": "cell.",
+  "start": 20.619,
+  "end": 21.153
+ },
+ {
+  "word": "An",
+  "start": 21.594,
+  "end": 21.722
+ },
+ {
+  "word": "electrical",
+  "start": 21.78,
+  "end": 22.268
+ },
+ {
+  "word": "signal",
+  "start": 22.337,
+  "end": 22.674
+ },
+ {
+  "word": "sweeps",
+  "start": 22.79,
+  "end": 23.173
+ },
+ {
+  "word": "across",
+  "start": 23.208,
+  "end": 23.556
+ },
+ {
+  "word": "the",
+  "start": 23.603,
+  "end": 23.673
+ },
+ {
+  "word": "sac.",
+  "start": 23.719,
+  "end": 24.253
+ },
+ {
+  "word": "Gates",
+  "start": 24.636,
+  "end": 24.973
+ },
+ {
+  "word": "open.",
+  "start": 25.043,
+  "end": 25.553
+ },
+ {
+  "word": "Acid",
+  "start": 25.797,
+  "end": 26.227
+ },
+ {
+  "word": "floods",
+  "start": 26.296,
+  "end": 26.645
+ },
+ {
+  "word": "the",
+  "start": 26.691,
+  "end": 26.761
+ },
+ {
+  "word": "packets.",
+  "start": 26.807,
+  "end": 27.457
+ },
+ {
+  "word": "Flash.",
+  "start": 27.632,
+  "end": 28.398
+ },
+ {
+  "word": "All",
+  "start": 28.572,
+  "end": 28.781
+ },
+ {
+  "word": "that",
+  "start": 28.839,
+  "end": 28.99
+ },
+ {
+  "word": "in",
+  "start": 29.048,
+  "end": 29.106
+ },
+ {
+  "word": "less",
+  "start": 29.164,
+  "end": 29.338
+ },
+ {
+  "word": "than",
+  "start": 29.361,
+  "end": 29.466
+ },
+ {
+  "word": "a",
+  "start": 29.501,
+  "end": 29.524
+ },
+ {
+  "word": "fiftieth",
+  "start": 29.594,
+  "end": 30.0
+ },
+ {
+  "word": "of",
+  "start": 30.035,
+  "end": 30.081
+ },
+ {
+  "word": "a",
+  "start": 30.116,
+  "end": 30.139
+ },
+ {
+  "word": "second.",
+  "start": 30.197,
+  "end": 30.743
+ },
+ {
+  "word": "That",
+  "start": 31.022,
+  "end": 31.265
+ },
+ {
+  "word": "flash",
+  "start": 31.347,
+  "end": 31.811
+ },
+ {
+  "word": "startles",
+  "start": 31.985,
+  "end": 32.484
+ },
+ {
+  "word": "whatever's",
+  "start": 32.519,
+  "end": 32.856
+ },
+ {
+  "word": "eating",
+  "start": 32.914,
+  "end": 33.158
+ },
+ {
+  "word": "it.",
+  "start": 33.216,
+  "end": 33.46
+ },
+ {
+  "word": "The",
+  "start": 33.785,
+  "end": 33.901
+ },
+ {
+  "word": "wave",
+  "start": 33.959,
+  "end": 34.203
+ },
+ {
+  "word": "just",
+  "start": 34.249,
+  "end": 34.435
+ },
+ {
+  "word": "tripped",
+  "start": 34.505,
+  "end": 34.888
+ },
+ {
+  "word": "the",
+  "start": 34.923,
+  "end": 35.004
+ },
+ {
+  "word": "alarm.",
+  "start": 35.05,
+  "end": 35.851
+ }
+]

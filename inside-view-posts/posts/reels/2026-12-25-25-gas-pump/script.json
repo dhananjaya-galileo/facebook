@@ -1,0 +1,130 @@
+{
+ "number": 25,
+ "title": "Inside a Gas Pump as It Clicks Off",
+ "series": "inside view",
+ "trend": "whats open today",
+ "hook": "result",
+ "beats": [
+  {
+   "text": "The gas pump stops because it runs out of air.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "Very close view on a snowy winter morning: a gloved hand holds a gas station fuel nozzle, its bare silver metal spout pointing toward the camera and about to go into the open fuel filler of a red car, light snow on the car, soft morning light. The spout tip is large, in the upper middle of the frame. Nothing is cut open, no liquid."
+  },
+  {
+   "text": "See that tiny hole near the tip?",
+   "media": "video",
+   "ref": "https://abcnews.go.com/Technology/story?id=119483",
+   "prompt": "Extreme macro of the end of a bare silver metal fuel nozzle spout, a smooth round tube with an open end: in the side wall of the tube, just behind the open end, is one single small round drilled hole, sharp and clear in the upper middle of the frame, brushed metal texture, a few cold water droplets, blurred red car paint behind. Only one hole.",
+   "label": "SENSING HOLE@hole",
+   "point": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "text": "A thin tube runs from it, up into the handle.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "Cutaway of a curved silver metal fuel nozzle spout sliced open along its length: inside the wide empty spout one single thin copper-colored tube runs along the wall, its lower end joined to one small round hole in the spout wall near the open tip, its upper end disappearing up toward the handle. The thin tube crosses the upper middle of the frame. No liquid.",
+   "label": "AIR TUBE@tube",
+   "point": [
+    0.475,
+    0.45
+   ]
+  },
+  {
+   "text": "There, gasoline squeezes through a narrow throat, the venturi.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "Cutaway inside the metal body of a fuel nozzle: a wide round channel narrows smoothly into a short tight throat and widens again, like an hourglass lying on its side, filled with clear amber gasoline rushing from right to left, fastest in the throat, thin streaks of motion in the liquid, machined aluminum walls. The narrow throat is in the upper middle of the frame.",
+   "label": "VENTURI@venturi",
+   "point": [
+    0.52,
+    0.5
+   ]
+  },
+  {
+   "text": "That makes suction, which sips air up the tube.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "The same hourglass-shaped metal throat inside a fuel nozzle, much closer: clear amber gasoline rushes through the narrowest part from right to left, and one thin copper-colored tube opens into the throat from above, a stream of small pale blue glowing specks of air coming down out of the tube and being pulled into the amber liquid as tiny bubbles. The tube opening is in the upper middle of the frame."
+  },
+  {
+   "text": "While air keeps coming, nothing happens. You stand there, shivering.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "Cutaway of a car's dark fuel filler pipe with a silver nozzle spout inside it, pointing down: clear amber gasoline pours out of the open end of the spout in a smooth stream, and small pale blue glowing specks of air drift into the one small round hole in the side of the spout just above its end. The small hole is in the upper middle of the frame, the pipe below is still empty."
+  },
+  {
+   "text": "Then the tank fills, and gasoline covers the hole.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "The same cutaway of a car's dark fuel filler pipe with the silver nozzle spout inside it, pointing down: now clear amber gasoline has risen in the pipe and the end of the spout and its one small round side hole are completely under the calm amber surface, the liquid surface line just above the hole in the upper middle of the frame."
+  },
+  {
+   "text": "No more air. The suction pulls on a thin diaphragm instead.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "Cutaway of a small round metal chamber inside a fuel nozzle handle: across its middle stretches one thin flexible black rubber disc, its edge clamped between the metal cap and body, its center bulging upward, a small steel coil spring standing on the center of the disc under the metal cap, one steel pin hanging down from the center below. The rubber disc is in the upper middle of the frame. Dry, no liquid.",
+   "label": "DIAPHRAGM@diaphragm",
+   "point": [
+    0.36,
+    0.455
+   ]
+  },
+  {
+   "text": "It lifts, a latch lets go, and a spring shuts the valve.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "Cutaway inside a fuel nozzle body: one large strong steel coil spring stands upright under a metal cap and presses a round flat brass valve disc down toward a round metal seat, the disc still raised a little, clear amber gasoline flowing through the gap under it. The spring and the disc are in the upper middle of the frame."
+  },
+  {
+   "text": "Click. One little hole just saved your shoes.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US4098306A/en",
+   "prompt": "Close view on a snowy winter morning: a gas station fuel nozzle resting in the open fuel filler of a red car, the silver spout inside the car, the black handle and its lever hanging relaxed, nobody holding it, one clean drop of gasoline at the rim, soft morning light, light snow on the car. The nozzle is in the upper middle of the frame. Nothing is cut open."
+  }
+ ],
+ "caption_short": "The pump never measures how full your tank is. It only notices when a tiny hole stops breathing. What else around you works that way?",
+ "caption": "That click at the gas pump feels like something electronic. In a standard nozzle, it's plumbing.\n\nTake a look at the spout next time. Close to the open end there's a small hole, about 1.6 mm (1/16 in) wide in one patented design. It leads to a slim tube that runs back to the handle.\n\nWhile fuel is moving, a narrow passage called a venturi creates suction, and that suction draws air in through the hole. Once the fuel rises over it, the air is cut off. Think of sipping through a straw and then putting a finger over the end: suddenly the pull has nowhere to go.\n\nSo it pulls on a flexible disc instead. The disc rises, the handle comes unlatched, and a spring closes the main valve.\n\nThe odd detail is the latch. In that same design, what holds everything in place is a handful of little balls. When the disc lifts, they roll inward and the handle drops.\n\nOnce it clicks, stop there. The EPA advises against topping off: it can waste your money and foul the vapor system.\n\nNozzles differ, and the parts, colors and blue air specks here are simplified.\n\nWhy do you think some pumps click off too early?",
+ "hashtags": [
+  "#GasPump",
+  "#GasStation",
+  "#Engineering",
+  "#HowThingsWork",
+  "#Science"
+ ],
+ "keywords": [
+  "how gas pumps work",
+  "how gas pump nozzle works",
+  "gas pump nozzle",
+  "venturi effect",
+  "gas stations open on christmas"
+ ],
+ "thumbnail": {
+  "image": "img/b7.png"
+ },
+ "sources": [
+  {
+   "name": "US Patent 4,098,306: Automatic shut-off liquid dispensing nozzle",
+   "url": "https://patents.google.com/patent/US4098306A/en",
+   "quote": "Such devices normally comprise an orifice situated in the nozzle spout and a venturi within the nozzle housing, both of which lead by suitable passageways to the same portion of a chamber divided by a diaphragm. Until the receiving vessel is filled, air is simply drawn through the orifice and aspirated into the gasoline flowing through the venturi. But when the receiving vessel is filled, the orifice becomes flooded with gasoline and air can no longer be aspirated in this manner. Hence, the flow of gasoline through the venturi creates a suction which forces the diaphragm to move a sufficient distance to activate a trigger mechanism for releasing the spring-to-close main valve within the nozzle housing. balls 43 will roll radially inwardly and contact the depending stem of said locking plunger 42, thereby releasing plunger 44 for downward movement. a preferred diameter for both orifices is 1/16 inch"
+  },
+  {
+   "name": "US Patent 3,085,600: dispensing nozzle",
+   "url": "https://patents.google.com/patent/US3085600A/en",
+   "quote": "The suction is normally relieved by an in-flow of air through a small tube having an outlet near the end of the spout. When fluid in the tank reaches the outlet of the tube, a resistance to in-flow through the tube is created, the diaphragm operates to unlock the plunger, and the main valve is permitted to close by movement of the plunger."
+  },
+  {
+   "name": "ABC News, Answer Geek: How Gas Pumps Sense Full Tank",
+   "url": "https://abcnews.go.com/Technology/story?id=119483",
+   "quote": "When gasoline flows through the nozzle, it passes through something called a venturi, which is a tube with a narrow throat that changes the speed and pressure of the liquid passing through, creating a vacuum. The nozzle also contains a very small tube that begins just above the open end of the spout. That tube runs back up into the fuel pump handle"
+  },
+  {
+   "name": "US EPA: Want to Save at the Pump? Don't Top Off!",
+   "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/95efa29176fe1e1a852570d60070fa5c.html",
+   "quote": "First, you lose money when you top off because you pay for gasoline that you don't get."
+  }
+ ]
+}

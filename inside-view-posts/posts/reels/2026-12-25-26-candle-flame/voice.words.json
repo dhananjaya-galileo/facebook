@@ -1,0 +1,467 @@
+[
+ {
+  "word": "Right",
+  "start": 0.0,
+  "end": 0.244
+ },
+ {
+  "word": "now,",
+  "start": 0.29,
+  "end": 0.72
+ },
+ {
+  "word": "that",
+  "start": 0.801,
+  "end": 0.964
+ },
+ {
+  "word": "candle",
+  "start": 1.022,
+  "end": 1.37
+ },
+ {
+  "word": "flame",
+  "start": 1.405,
+  "end": 1.672
+ },
+ {
+  "word": "is",
+  "start": 1.707,
+  "end": 1.776
+ },
+ {
+  "word": "making",
+  "start": 1.834,
+  "end": 2.09
+ },
+ {
+  "word": "diamonds.",
+  "start": 2.183,
+  "end": 2.844
+ },
+ {
+  "word": "The",
+  "start": 3.17,
+  "end": 3.286
+ },
+ {
+  "word": "heat",
+  "start": 3.355,
+  "end": 3.599
+ },
+ {
+  "word": "melts",
+  "start": 3.715,
+  "end": 4.017
+ },
+ {
+  "word": "a",
+  "start": 4.063,
+  "end": 4.087
+ },
+ {
+  "word": "little",
+  "start": 4.133,
+  "end": 4.331
+ },
+ {
+  "word": "pool",
+  "start": 4.354,
+  "end": 4.609
+ },
+ {
+  "word": "of",
+  "start": 4.656,
+  "end": 4.714
+ },
+ {
+  "word": "wax.",
+  "start": 4.795,
+  "end": 5.399
+ },
+ {
+  "word": "The",
+  "start": 5.608,
+  "end": 5.724
+ },
+ {
+  "word": "wick",
+  "start": 5.782,
+  "end": 6.014
+ },
+ {
+  "word": "drinks",
+  "start": 6.13,
+  "end": 6.432
+ },
+ {
+  "word": "it",
+  "start": 6.478,
+  "end": 6.548
+ },
+ {
+  "word": "up,",
+  "start": 6.606,
+  "end": 7.001
+ },
+ {
+  "word": "like",
+  "start": 7.117,
+  "end": 7.268
+ },
+ {
+  "word": "a",
+  "start": 7.291,
+  "end": 7.314
+ },
+ {
+  "word": "paper",
+  "start": 7.372,
+  "end": 7.651
+ },
+ {
+  "word": "towel.",
+  "start": 7.709,
+  "end": 8.348
+ },
+ {
+  "word": "At",
+  "start": 8.522,
+  "end": 8.649
+ },
+ {
+  "word": "the",
+  "start": 8.684,
+  "end": 8.754
+ },
+ {
+  "word": "top",
+  "start": 8.812,
+  "end": 9.125
+ },
+ {
+  "word": "it",
+  "start": 9.195,
+  "end": 9.265
+ },
+ {
+  "word": "becomes",
+  "start": 9.3,
+  "end": 9.625
+ },
+ {
+  "word": "vapor.",
+  "start": 9.706,
+  "end": 10.31
+ },
+ {
+  "word": "That's",
+  "start": 10.519,
+  "end": 10.797
+ },
+ {
+  "word": "what",
+  "start": 10.82,
+  "end": 10.948
+ },
+ {
+  "word": "actually",
+  "start": 10.995,
+  "end": 11.505
+ },
+ {
+  "word": "burns.",
+  "start": 11.587,
+  "end": 12.272
+ },
+ {
+  "word": "Low",
+  "start": 12.55,
+  "end": 12.771
+ },
+ {
+  "word": "down,",
+  "start": 12.864,
+  "end": 13.235
+ },
+ {
+  "word": "it",
+  "start": 13.27,
+  "end": 13.34
+ },
+ {
+  "word": "burns",
+  "start": 13.386,
+  "end": 13.677
+ },
+ {
+  "word": "completely,",
+  "start": 13.735,
+  "end": 14.512
+ },
+ {
+  "word": "clean",
+  "start": 14.605,
+  "end": 15.07
+ },
+ {
+  "word": "and",
+  "start": 15.151,
+  "end": 15.255
+ },
+ {
+  "word": "blue.",
+  "start": 15.325,
+  "end": 15.975
+ },
+ {
+  "word": "Higher",
+  "start": 16.126,
+  "end": 16.451
+ },
+ {
+  "word": "up,",
+  "start": 16.521,
+  "end": 16.846
+ },
+ {
+  "word": "oxygen",
+  "start": 16.997,
+  "end": 17.473
+ },
+ {
+  "word": "runs",
+  "start": 17.531,
+  "end": 17.763
+ },
+ {
+  "word": "short,",
+  "start": 17.821,
+  "end": 18.17
+ },
+ {
+  "word": "and",
+  "start": 18.193,
+  "end": 18.274
+ },
+ {
+  "word": "carbon",
+  "start": 18.344,
+  "end": 18.657
+ },
+ {
+  "word": "clumps",
+  "start": 18.727,
+  "end": 19.029
+ },
+ {
+  "word": "into",
+  "start": 19.075,
+  "end": 19.214
+ },
+ {
+  "word": "soot.",
+  "start": 19.296,
+  "end": 19.76
+ },
+ {
+  "word": "The",
+  "start": 20.004,
+  "end": 20.12
+ },
+ {
+  "word": "soot",
+  "start": 20.201,
+  "end": 20.492
+ },
+ {
+  "word": "glows.",
+  "start": 20.584,
+  "end": 21.293
+ },
+ {
+  "word": "That's",
+  "start": 21.502,
+  "end": 21.722
+ },
+ {
+  "word": "your",
+  "start": 21.757,
+  "end": 21.873
+ },
+ {
+  "word": "yellow",
+  "start": 21.92,
+  "end": 22.152
+ },
+ {
+  "word": "light.",
+  "start": 22.21,
+  "end": 22.651
+ },
+ {
+  "word": "Then",
+  "start": 22.93,
+  "end": 23.104
+ },
+ {
+  "word": "a",
+  "start": 23.139,
+  "end": 23.162
+ },
+ {
+  "word": "chemist",
+  "start": 23.208,
+  "end": 23.545
+ },
+ {
+  "word": "pulled",
+  "start": 23.591,
+  "end": 23.8
+ },
+ {
+  "word": "particles",
+  "start": 23.847,
+  "end": 24.3
+ },
+ {
+  "word": "from",
+  "start": 24.346,
+  "end": 24.485
+ },
+ {
+  "word": "the",
+  "start": 24.52,
+  "end": 24.59
+ },
+ {
+  "word": "middle",
+  "start": 24.636,
+  "end": 24.857
+ },
+ {
+  "word": "of",
+  "start": 24.892,
+  "end": 24.938
+ },
+ {
+  "word": "the",
+  "start": 24.985,
+  "end": 25.054
+ },
+ {
+  "word": "flame.",
+  "start": 25.101,
+  "end": 25.646
+ },
+ {
+  "word": "Some",
+  "start": 25.89,
+  "end": 26.088
+ },
+ {
+  "word": "were",
+  "start": 26.111,
+  "end": 26.25
+ },
+ {
+  "word": "diamonds,",
+  "start": 26.308,
+  "end": 26.947
+ },
+ {
+  "word": "far",
+  "start": 26.993,
+  "end": 27.179
+ },
+ {
+  "word": "too",
+  "start": 27.237,
+  "end": 27.365
+ },
+ {
+  "word": "small",
+  "start": 27.423,
+  "end": 27.667
+ },
+ {
+  "word": "to",
+  "start": 27.725,
+  "end": 27.771
+ },
+ {
+  "word": "see.",
+  "start": 27.841,
+  "end": 28.293
+ },
+ {
+  "word": "About",
+  "start": 28.502,
+  "end": 28.758
+ },
+ {
+  "word": "one",
+  "start": 28.816,
+  "end": 28.944
+ },
+ {
+  "word": "and",
+  "start": 28.978,
+  "end": 29.048
+ },
+ {
+  "word": "a",
+  "start": 29.083,
+  "end": 29.106
+ },
+ {
+  "word": "half",
+  "start": 29.164,
+  "end": 29.338
+ },
+ {
+  "word": "million",
+  "start": 29.42,
+  "end": 29.745
+ },
+ {
+  "word": "a",
+  "start": 29.78,
+  "end": 29.814
+ },
+ {
+  "word": "second.",
+  "start": 29.872,
+  "end": 30.476
+ },
+ {
+  "word": "Then",
+  "start": 30.685,
+  "end": 30.859
+ },
+ {
+  "word": "the",
+  "start": 30.906,
+  "end": 30.975
+ },
+ {
+  "word": "flame",
+  "start": 31.033,
+  "end": 31.358
+ },
+ {
+  "word": "burns",
+  "start": 31.405,
+  "end": 31.684
+ },
+ {
+  "word": "them",
+  "start": 31.73,
+  "end": 31.858
+ },
+ {
+  "word": "up.",
+  "start": 31.916,
+  "end": 32.415
+ }
+]

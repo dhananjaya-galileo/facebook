@@ -1,0 +1,120 @@
+{
+ "number": 22,
+ "title": "Inside a Knuckle as It Cracks",
+ "series": "inside view",
+ "topic": "human body",
+ "hook": "warning",
+ "beats": [
+  {
+   "text": "That crack isn't your bones. It's a bubble.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/",
+   "prompt": "Very close view of two adult hands, the right hand gently holding and pulling one straight finger of the left hand, the big knuckle at the base of that finger large in the upper middle of the frame, the skin there softly see-through like a clean glass model so the bones of that one joint glow faintly inside, dark background. Skin whole."
+  },
+  {
+   "text": "Between your finger bones is a thin film of fluid.",
+   "media": "video",
+   "ref": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+   "prompt": "Cutaway of a finger knuckle joint: two smooth ivory finger bones end to end, the left one with a rounded ball-shaped end and the right one with a shallow cup-shaped end, both ends capped with glossy bluish-white cartilage, almost touching, a very thin layer of clear pale golden slippery fluid filling the narrow gap between them, a thin pink capsule of tissue closing the joint above and below. The gap is in the upper middle of the frame.",
+   "label": "SYNOVIAL FLUID@bones",
+   "point": [
+    0.53,
+    0.35
+   ]
+  },
+  {
+   "text": "It has gas dissolved in it, like soda.",
+   "media": "video",
+   "ref": "https://health.clevelandclinic.org/why-do-my-joints-make-noise-clicking-and-popping",
+   "prompt": "Extreme macro inside clear pale golden slippery fluid between two glossy bluish-white cartilage surfaces, above and below: countless extremely tiny pale specks spread evenly through the still fluid, no bubbles at all, soft golden light."
+  },
+  {
+   "text": "Pull, and the fluid holds the bones together. At first.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/",
+   "prompt": "Cutaway of a finger knuckle joint under tension: two smooth ivory finger bones end to end, the left one with a rounded ball-shaped end and the right one with a shallow cup-shaped end, both ends capped with glossy bluish-white cartilage, very close together, the clear golden fluid between them stretched and clinging to both surfaces, the thin pink capsule around the joint pulled slightly inward."
+  },
+  {
+   "text": "Then they jump apart. The pressure inside drops.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/",
+   "prompt": "Cutaway of a finger knuckle joint: two smooth ivory finger bones end to end, the left one with a rounded ball-shaped end and the right one with a shallow cup-shaped end, both ends capped with glossy bluish-white cartilage, now clearly further apart, the wider gap between them filled with clear golden fluid swirling inward from the edges, no bubble yet."
+  },
+  {
+   "text": "And a pocket of gas opens, right in the gap.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/",
+   "prompt": "Cutaway of a finger knuckle joint: two smooth ivory finger bones end to end, the left one with a rounded ball-shaped end and the right one with a shallow cup-shaped end, both ends capped with glossy bluish-white cartilage, clearly apart, and in the middle of the clear golden fluid between them one single large smooth shining see-through gas bubble, flattened between the two surfaces, bright highlights on its edge, large in the upper middle of the frame.",
+   "label": "GAS CAVITY@gas",
+   "point": [
+    0.51,
+    0.46
+   ]
+  },
+  {
+   "text": "On an MRI, it took under a third of a second.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/",
+   "prompt": "Black and white MRI scan picture of one human finger seen from the side, filling the frame top to bottom: grey bones with bright marrow, the dark outline of the big knuckle joint, and one small very dark spot in the gap between the two bones, in the upper middle of the frame."
+  },
+  {
+   "text": "Is the pop that bubble opening, or partly collapsing? Scientists still argue.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876406/",
+   "prompt": "Extreme macro of one single large smooth shining see-through gas bubble in clear pale golden fluid between two glossy bluish-white cartilage surfaces, its skin wobbling and dented on one side, fine round ripples spreading out through the fluid around it."
+  },
+  {
+   "text": "Now the joint won't crack again for about twenty minutes.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/",
+   "prompt": "Cutaway of a finger knuckle joint at rest: two smooth ivory finger bones end to end, the left one with a rounded ball-shaped end and the right one with a shallow cup-shaped end, both ends capped with glossy bluish-white cartilage, close together again, clear pale golden fluid between them with only a few extremely tiny bubbles left, the thin pink capsule relaxed around it, calm warm light."
+  },
+  {
+   "text": "And no, it probably won't give you arthritis.",
+   "media": "video",
+   "ref": "https://www.health.harvard.edu/bone-and-muscle-health/does-cracking-knuckles-cause-arthritis",
+   "prompt": "Very close view of one relaxed adult hand, open, held up against a dark background, the skin whole and softly see-through like a clean glass model, all the ivory finger bones and knuckle joints glowing warmly inside, the big knuckles in the upper middle of the frame."
+  }
+ ],
+ "caption_short": "Scientists have studied the knuckle pop for over sixty years and still argue about the exact moment it makes the noise. Which side sounds right to you?",
+ "caption": "Bone on bone. That's what a knuckle crack sounds like. It isn't.\n\nYour knuckles are sealed joints with a little slippery fluid inside, and that fluid holds dissolved gas. Pull on the finger and the two surfaces cling to each other, like two wet panes of glass. Pull a bit more and they let go all at once. The pressure drops, and gas comes out of the liquid, a bit like opening a soda.\n\nIn 2015, a Canadian team watched it happen in an MRI scanner, using one volunteer's fingers. The gap opened, and a dark pocket of gas showed up within a single frame of the film.\n\nSo is the pop the bubble forming? That team says yes. A 2018 mathematical model says a partial collapse fits the sound better. Nobody has settled it.\n\nAs for arthritis, several studies compared people who crack their knuckles with people who don't, and found it probably makes no difference to the risk.\n\nPainless noise is usually nothing to worry about. If a joint is also painful or swollen, see a healthcare provider.\n\nThe joint here is simplified and not to scale.\n\nWhy do you think it takes about twenty minutes before the same knuckle can crack again?",
+ "hashtags": [
+  "#Knuckles",
+  "#JointHealth",
+  "#Anatomy",
+  "#HumanBody",
+  "#Science"
+ ],
+ "keywords": [
+  "knuckle cracking",
+  "why do knuckles crack",
+  "does cracking knuckles cause arthritis",
+  "joint popping",
+  "synovial fluid"
+ ],
+ "thumbnail": {
+  "image": "img/b1.png"
+ },
+ "sources": [
+  {
+   "name": "Kawchuk et al. 2015, PLoS ONE (real-time MRI, one volunteer)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/",
+   "quote": "As traction forces increased, real-time cine magnetic resonance imaging demonstrated rapid cavity inception at the time of joint separation and sound production after which the resulting cavity remained visible. ... viscous adhesion or tension between the surfaces resist their separation. The resulting drop in synovial pressure allows dissolved gas to come out of solution. ... its duration was less than the duration of single frame (i.e. 310 ms). ... no further cracking can occur until time has passed (approximately 20 minutes)."
+  },
+  {
+   "name": "Chandran Suja & Barakat 2018, Scientific Reports",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876406/",
+   "quote": "Despite over sixty years of research, the source of the knuckle cracking sound continues to be debated ... only a partial collapse of the bubble is needed to replicate the experimentally observed acoustic spectra"
+  },
+  {
+   "name": "Cleveland Clinic: Popping Joints",
+   "url": "https://health.clevelandclinic.org/why-do-my-joints-make-noise-clicking-and-popping",
+   "quote": "Synovial fluid lubricates your joints and contains gases like nitrogen and oxygen. Changes in joint pressure can cause gas pockets to form or shift. ... two main scenarios where a popping joint requires a trip to a healthcare provider: You experience pain or swelling in a joint."
+  },
+  {
+   "name": "Harvard Health Publishing: Does cracking knuckles cause arthritis?",
+   "url": "https://www.health.harvard.edu/bone-and-muscle-health/does-cracking-knuckles-cause-arthritis",
+   "quote": "it probably won't raise your risk for arthritis. That's the conclusion of several studies that compared rates of hand arthritis among habitual knuckle-crackers and people who didn't crack their knuckles."
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "number": 19,
+ "title": "Inside an Ocarina as It Plays",
+ "series": "inside view",
+ "trend": "legend of zelda movie",
+ "hook": "result",
+ "beats": [
+  {
+   "text": "There's a spring inside an ocarina. It's made of air.",
+   "media": "video",
+   "ref": "https://courses.physics.illinois.edu/phys406/sp2017/Student_Projects/Spring12/Gregory_Francis_P406_Project_Report_Sp12.pdf",
+   "prompt": "Extreme close view of a rounded sweet-potato-shaped ocarina of warm unglazed terracotta clay, smooth plain surface, short flat mouthpiece spout sticking out from its side, a row of small round finger holes along the top, lying on dark wood, warm low side light. Whole and uncut."
+  },
+  {
+   "text": "You may know it from Zelda. Inside, it's just hollow clay.",
+   "media": "video",
+   "ref": "https://courses.physics.illinois.edu/phys406/sp2017/Student_Projects/Spring12/Gregory_Francis_P406_Project_Report_Sp12.pdf",
+   "prompt": "The same kind of instrument, a rounded sweet-potato-shaped ocarina of warm unglazed terracotta clay, sliced lengthwise so the front half is gone: one single smooth empty egg-shaped chamber with thick rough clay walls, round finger holes piercing the top wall, completely empty inside, no pipes and no parts. Chamber in the upper half of the frame."
+  },
+  {
+   "text": "Your breath squeezes through a slot and becomes a jet.",
+   "media": "video",
+   "ref": "https://newt.phys.unsw.edu.au/jw/fluteacoustics.html",
+   "prompt": "Cutaway of a clay ocarina mouthpiece: a narrow flat straight slot running through thick terracotta clay, a thin smooth ribbon of pale blue glowing air sliding through it from left to right and coming out as a thin flat jet into an open window in the clay.",
+   "label": "WINDWAY@slot",
+   "point": [
+    0.33,
+    0.49
+   ]
+  },
+  {
+   "text": "The jet hits a sharp edge, and some dips inside.",
+   "media": "video",
+   "ref": "https://newt.phys.unsw.edu.au/jw/fluteacoustics.html",
+   "prompt": "Extreme macro: a thin flat ribbon of pale blue glowing air comes from a slot on the left, crosses a small open gap and hits the thin sharp wedge-shaped edge of terracotta clay on the right, part of the ribbon curving down below the edge into a dark hollow chamber.",
+   "label": "LABIUM@edge",
+   "point": [
+    0.46,
+    0.5
+   ]
+  },
+  {
+   "text": "The air in there gets squashed, so it pushes back.",
+   "media": "video",
+   "ref": "https://newt.phys.unsw.edu.au/jw/Helmholtz.html",
+   "prompt": "Inside the closed egg-shaped hollow of a terracotta clay chamber: the air is shown as thousands of tiny pale blue glowing specks, crowded tightly together and filling the whole chamber evenly, warm rough clay walls all around.",
+   "label": "TRAPPED AIR@air",
+   "point": [
+    0.5,
+    0.47
+   ]
+  },
+  {
+   "text": "Out swings the jet. Then in again.",
+   "media": "video",
+   "ref": "https://newt.phys.unsw.edu.au/jw/Helmholtz.html",
+   "prompt": "Extreme macro: a thin flat ribbon of pale blue glowing air comes from a slot on the left, crosses a small open gap to the thin sharp wedge-shaped edge of terracotta clay on the right, and bends up over the edge to the outside, above the clay, none of it going below."
+  },
+  {
+   "text": "On one small ocarina: eight hundred eighty times a second.",
+   "media": "video",
+   "ref": "https://arxiv.org/pdf/0911.3567",
+   "prompt": "Lengthwise cutaway of a rounded sweet-potato-shaped ocarina of warm unglazed terracotta clay, its single egg-shaped hollow filled with softly glowing pale blue specks of air, a thin blue ribbon of air at the mouthpiece window on the side, dark background close behind, the clay filling the frame."
+  },
+  {
+   "text": "That's the note. Open more holes, and it climbs.",
+   "media": "video",
+   "ref": "https://newt.phys.unsw.edu.au/jw/fluteacoustics.html",
+   "prompt": "View from inside the hollow terracotta chamber looking up at the curved clay ceiling: five round finger holes in a row, warm daylight streaming in through them, a small short plug of pale blue glowing air hovering in each hole."
+  },
+  {
+   "text": "It's a spring, not a long pipe. That's how something so small sings so low.",
+   "media": "video",
+   "ref": "https://newt.phys.unsw.edu.au/jw/fluteacoustics.html",
+   "prompt": "A rounded sweet-potato-shaped ocarina of warm unglazed terracotta clay, small, resting on an open adult palm, the front of the clay cut away to show the one hollow chamber filled with glowing pale blue air, bright and beautiful, warm soft light."
+  }
+ ],
+ "caption_short": "A tiny ocarina can play lower than its size should allow, because its air works like a spring. What else around you is secretly a spring?",
+ "caption": "The first Legend of Zelda movie trailer is out, and plenty of people are thinking about one little clay instrument again.\n\nCut an ocarina open and there's almost nothing to see. No reed, no strings, no long tube. Just a hollow with a slot and a few holes.\n\nIf you've ever blown across the top of a bottle, you already know the trick. A thin stream of air meets a sharp edge and dips inside. The air in the hollow gets squeezed, shoves back, and the stream swings out. In, out, in, out. Physicists call it a Helmholtz resonator, and the trapped air really does act like a spring.\n\nResearchers who simulated a small ocarina got 880 swings a second, the same as the lowest note of the real one they copied.\n\nThe stranger part is the holes. In a flute, opening them shortens the pipe. Here, what mostly counts is how much hole is open in total. More opening, higher note.\n\nReal air is invisible, so the blue is added. The shapes are simplified too.\n\nSo here's one to think about: if you made the hollow twice as big, which way would the note go?",
+ "hashtags": [
+  "#Ocarina",
+  "#LegendOfZelda",
+  "#Physics",
+  "#MusicScience",
+  "#Science"
+ ],
+ "keywords": [
+  "ocarina of time",
+  "legend of zelda movie",
+  "how does an ocarina work",
+  "helmholtz resonance",
+  "wind instruments"
+ ],
+ "thumbnail": {
+  "image": "img/b9.png"
+ },
+ "sources": [
+  {
+   "name": "UNSW Sydney, Music Acoustics: Flute acoustics",
+   "url": "https://newt.phys.unsw.edu.au/jw/fluteacoustics.html",
+   "quote": "The ocarina (e) uses a Helmholtz resonator to drive the jet, instead of a resonant duct. This allows it to play much lower notes than one would expect for its size: there is no simple relation between the wavelength and the length of the instrument. Here, the air inside acts as a spring, and the tiny masses of air in open tone holes act, in parallel, as vibrating masses on that spring: roughly speaking, a greater area of open tone holes gives a higher pitch."
+  },
+  {
+   "name": "UNSW Sydney, Music Acoustics: Helmholtz resonance",
+   "url": "https://newt.phys.unsw.edu.au/jw/Helmholtz.html",
+   "quote": "can force this lump of air a little way down the neck, thereby compressing the air inside. That slight excess pressure of the air in the bottle now acts to drive the lump of air out ... The jet of air from your lips is capable of deflecting alternately into the bottle and outside, and that provides the power to keep the oscillation going."
+  },
+  {
+   "name": "Wolfe, The Acoustics of Woodwind Musical Instruments, Acoustics Today 2018",
+   "url": "https://www.phys.unsw.edu.au/jw/reprints/Wolfe_AT2018.pdf",
+   "quote": "In the recorder and ocarina, a tiny duct called a windway guides the jet to the labium, making it easier to sound a note."
+  },
+  {
+   "name": "3D Calculation with Compressible LES for Sound Vibration of Ocarina (arXiv 0911.3567)",
+   "url": "https://arxiv.org/pdf/0911.3567",
+   "quote": "'A5' (higher la) is the lowest note of this small instrument, i.e., the note when all the tone holes are closed. The frequency value of A5 is assigned as 880 Hz in a usual musical scale. This is just the frequency observed."
+  },
+  {
+   "name": "Francis, Fabrication and Analysis of Two Ocarinas, University of Illinois Physics 406",
+   "url": "https://courses.physics.illinois.edu/phys406/sp2017/Student_Projects/Spring12/Gregory_Francis_P406_Project_Report_Sp12.pdf",
+   "quote": "the entire cavity resonates and the more surface area of open holes, the higher the pitch."
+  },
+  {
+   "name": "Wikipedia: Ocarina (only for the game link)",
+   "url": "https://en.wikipedia.org/wiki/Ocarina",
+   "quote": "The ocarina is featured in the 1998 Nintendo 64 game The Legend of Zelda: Ocarina of Time"
+  }
+ ]
+}

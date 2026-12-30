@@ -1,0 +1,17 @@
+That click at the gas pump feels like something electronic. In a standard nozzle, it's plumbing.
+
+Take a look at the spout next time. Close to the open end there's a small hole, about 1.6 mm (1/16 in) wide in one patented design. It leads to a slim tube that runs back to the handle.
+
+While fuel is moving, a narrow passage called a venturi creates suction, and that suction draws air in through the hole. Once the fuel rises over it, the air is cut off. Think of sipping through a straw and then putting a finger over the end: suddenly the pull has nowhere to go.
+
+So it pulls on a flexible disc instead. The disc rises, the handle comes unlatched, and a spring closes the main valve.
+
+The odd detail is the latch. In that same design, what holds everything in place is a handful of little balls. When the disc lifts, they roll inward and the handle drops.
+
+Once it clicks, stop there. The EPA advises against topping off: it can waste your money and foul the vapor system.
+
+Nozzles differ, and the parts, colors and blue air specks here are simplified.
+
+Why do you think some pumps click off too early?
+
+#GasPump #GasStation #Engineering #HowThingsWork #Science

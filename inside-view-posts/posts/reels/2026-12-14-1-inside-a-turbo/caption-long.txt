@@ -1,0 +1,15 @@
+Nissan has just shown its new Skyline, with a twin-turbo V6. So here's what goes on inside a turbo.
+
+A turbo has no motor of its own. Exhaust that would otherwise leave through the tailpipe pushes against a bladed wheel. That wheel shares a shaft with a second one, which pulls in outside air and presses it together. Think of two pinwheels on one stick: blow on the first, and the other turns too.
+
+The speeds are hard to picture. Garrett, a company that builds turbos, says its wheels can reach 350,000 turns a minute. Larger ones turn more slowly.
+
+Now the strange part. At full load, the oil between the shaft and its bearing may be just 7 microns thick, about the width of one red blood cell. That sliver of liquid holds the metal apart, which is why dirty oil is so hard on a turbo.
+
+The squeezed air is cooled before it reaches the cylinders, because cooler air is denser.
+
+The pictures are simplified and not to scale, and they show a typical turbo, not Nissan's own parts.
+
+Why do you think a small turbo can spin faster than a big one?
+
+#Turbocharger #NissanSkyline #CarEngine #Engineering #HowItWorks

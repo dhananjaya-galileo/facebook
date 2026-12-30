@@ -1,0 +1,155 @@
+{
+ "number": 1,
+ "title": "Inside a Turbo at Full Speed",
+ "series": "inside view",
+ "trend": "new nissan skyline sedan",
+ "hook": "result",
+ "beats": [
+  {
+   "text": "This little wheel can spin over five thousand times a second.",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "prompt": "Extreme close-up, front view into the round metal inlet of a car turbocharger. One small silver machined wheel with about eleven thin curved blades and a smooth hub nut at its centre fills the upper half of the frame, and it starts turning, then spins faster and faster until the blades blur into a shining disc. Fine machining marks, a thin film of oil mist on the dark cast metal around it. Slow push in. One continuous shot, no speech."
+  },
+  {
+   "text": "It's in a turbo. The new Nissan Skyline has two.",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "prompt": "Close view of a V6 car engine seen at an angle from the front with parts of its metal casing cut away, two snail-shaped turbochargers mounted low, one on the left side and one on the right side of the engine block, joined to it by thick rust-brown exhaust pipes. Oily rough cast aluminium and steel, warm workshop light from the upper left. No badges."
+  },
+  {
+   "text": "No motor turns it. Your exhaust does.",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "prompt": "Very close cutaway of a cast-iron exhaust manifold on the side of a car engine: three short curved pipes coming from the engine wall on the left join into one wider pipe that bends down toward the lower right. The pipes are cut open lengthwise, and glowing orange-grey hot gas streams through all three and merges in the wide pipe. No valves visible. Rough sooty iron walls, heat shimmer, warm orange light."
+  },
+  {
+   "text": "It rushes out of the engine and slams into these blades.",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "label": "TURBINE WHEEL@slams",
+   "point": [
+    0.42,
+    0.42
+   ],
+   "prompt": "Cutaway of a turbocharger's rough brown cast-iron turbine housing shaped like a snail shell, cut open so the inside is visible. A dark heat-stained turbine wheel with about ten curved blades sits in the centre of the upper half. Glowing orange exhaust gas rushes round the narrowing spiral channel and hits the edges of the blades, and the wheel spins hard. Steady camera, very close. One continuous shot, no speech."
+  },
+  {
+   "text": "A shaft carries the spin to a second wheel,",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "label": "SHAFT@shaft",
+   "point": [
+    0.5,
+    0.5
+   ],
+   "prompt": "Side view of a turbocharger cut exactly in half lengthwise: on the left a dark heat-stained turbine wheel inside a brown cast-iron housing glowing faintly orange, on the right a bright silver aluminium compressor wheel inside a clean silver housing, and one straight polished steel shaft running horizontally between them through the middle housing, across the upper half of the frame. Real machined metal, oil sheen."
+  },
+  {
+   "text": "which sucks in fresh air and squeezes it.",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "label": "COMPRESSOR WHEEL@sucks",
+   "point": [
+    0.35,
+    0.33
+   ],
+   "prompt": "Very close cutaway of the cold side of a turbocharger: a bright silver aluminium compressor wheel with tall thin swept blades in the centre of the upper half, pale blue streams of air drawn in from the front and flung outward into the widening spiral silver housing around it, the air growing denser and bluer in the channel. Cool bluish light, machined metal."
+  },
+  {
+   "text": "Why doesn't that shaft grind itself apart?",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/knowledge-center-category/turbo-replacement/turbocharger-bearing-systems/",
+   "prompt": "Very close cutaway into the middle housing of a turbocharger: a polished steel shaft passing through a bronze ring-shaped sleeve bearing with small round oil holes, the bearing sitting in a rough cast-iron housing cut open to show it. The shaft and bronze ring fill the upper half. Warm low light, a few streaks of amber oil."
+  },
+  {
+   "text": "Oil. Its film can be as thin as a red blood cell.",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/knowledge-center-category/turbo-replacement/turbocharger-bearing-systems/",
+   "label": "OIL FILM@film",
+   "point": [
+    0.5,
+    0.475
+   ],
+   "prompt": "Microscopic macro view of a narrow gap between two metal surfaces: a curved polished steel shaft surface below and a scratched bronze bearing surface above, and between them, running across the frame at about forty percent from the top, a thin continuous layer of glowing clear amber oil that fills the gap completely and keeps the metals apart. Liquid highlights, golden light passing through the oil."
+  },
+  {
+   "text": "Once it's cooled, that air helps the engine make more power,",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "prompt": "Cutaway of a car engine cylinder from the side: two angled valves at the top, a pale blue stream of dense cool air pouring in past the open left valve into the chamber, and a bright metal piston with rings lower down in the cylinder. Right valve closed. Oily machined metal walls, cool blue light on the left and warm light on the right."
+  },
+  {
+   "text": "and its next breath out spins the wheel again.",
+   "media": "video",
+   "ref": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "prompt": "Dramatic very close view straight onto a turbocharger turbine wheel in its cut-open snail-shaped cast-iron housing, the wheel blurred by fast spinning, glowing orange exhaust gas curling in a full spiral around it, the hub at the exact centre of the frame, tiny sparks of light on the blade edges. Strong symmetrical image, dark metal and orange glow."
+  }
+ ],
+ "caption_short": "The waste gas from one breath of the engine helps push in the next. How many other machines do you know that run partly on their own leftovers?",
+ "caption": "Nissan has just shown its new Skyline, with a twin-turbo V6. So here's what goes on inside a turbo.\n\nA turbo has no motor of its own. Exhaust that would otherwise leave through the tailpipe pushes against a bladed wheel. That wheel shares a shaft with a second one, which pulls in outside air and presses it together. Think of two pinwheels on one stick: blow on the first, and the other turns too.\n\nThe speeds are hard to picture. Garrett, a company that builds turbos, says its wheels can reach 350,000 turns a minute. Larger ones turn more slowly.\n\nNow the strange part. At full load, the oil between the shaft and its bearing may be just 7 microns thick, about the width of one red blood cell. That sliver of liquid holds the metal apart, which is why dirty oil is so hard on a turbo.\n\nThe squeezed air is cooled before it reaches the cylinders, because cooler air is denser.\n\nThe pictures are simplified and not to scale, and they show a typical turbo, not Nissan's own parts.\n\nWhy do you think a small turbo can spin faster than a big one?",
+ "hashtags": [
+  "#Turbocharger",
+  "#NissanSkyline",
+  "#CarEngine",
+  "#Engineering",
+  "#HowItWorks"
+ ],
+ "keywords": [
+  "new nissan skyline",
+  "how does a turbo work",
+  "turbocharger",
+  "twin turbo v6",
+  "turbo engine"
+ ],
+ "sources": [
+  {
+   "name": "Garrett Motion (turbocharger maker), What Is a Turbo and How Does It Work?",
+   "url": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "quote": "It uses an engine’s exhaust gas to drive the turbine wheel up to 350,000 RPM."
+  },
+  {
+   "name": "Garrett Motion (turbocharger maker), What Is a Turbo and How Does It Work?",
+   "url": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "quote": "Turbos utilize exhaust gases to power a turbine wheel, which is connected via a shaft to a compressor wheel. As the two wheels turn, large amounts of ambient air are sucked in and compressed. This air is passed through a charge-air cooler to further increase its density before it enters the engine."
+  },
+  {
+   "name": "Garrett Motion (turbocharger maker), What Is a Turbo and How Does It Work?",
+   "url": "https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/",
+   "quote": "The compressor wheel provides compressed air to the engine, and this compressed-air makes the fuel burn more efficiently for greater power and fuel economy."
+  },
+  {
+   "name": "Garrett Motion, Installer Connect turbo course notes, level 2",
+   "url": "https://www.garrettmotion.com/wp-content/uploads/2021/08/Garrett-Motion_Installer_Connect_Course_Notes_Level-2.pdf",
+   "quote": "When running at full load, the clearance between the shaft and the bearing are filled by an oil film which may be as thin as 7 microns which is why clean oil is critically important to the operation and life of the turbo."
+  },
+  {
+   "name": "Garrett Motion, Installer Connect turbo course notes, level 2",
+   "url": "https://www.garrettmotion.com/wp-content/uploads/2021/08/Garrett-Motion_Installer_Connect_Course_Notes_Level-2.pdf",
+   "quote": "This high-pressure oil film prevents the parts from coming into contact and controls the motion of the rotor assembly, avoiding any wheel to housing contact."
+  },
+  {
+   "name": "Garrett Motion, Installer Connect turbo course notes, level 2",
+   "url": "https://www.garrettmotion.com/wp-content/uploads/2021/08/Garrett-Motion_Installer_Connect_Course_Notes_Level-2.pdf",
+   "quote": "This design is preferred for our smaller, higher speed turbos, which may rotate at over 300,000rpm."
+  },
+  {
+   "name": "OpenStax, Anatomy and Physiology 2e, 18.3 Erythrocytes",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "quote": "they are quite small cells, with a mean diameter of only about 7–8 micrometers"
+  },
+  {
+   "name": "MIT OpenCourseWare 2.61, Lecture 20 Turbocharging",
+   "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/6b7b9273297b0993ffad47a4f463b641_MIT2_61S17_lec20.pdf",
+   "quote": "Typically operate at ~ 60K to 120K RPM"
+  },
+  {
+   "name": "Nissan Motor Co. newsroom, 14 December 2026",
+   "url": "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline",
+   "quote": "The new Nissan Skyline features a 3.0-liter V6 twin-turbo engine paired with rear-wheel drive."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b10.png"
+ }
+}

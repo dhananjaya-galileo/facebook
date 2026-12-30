@@ -1,0 +1,477 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.151
+ },
+ {
+  "word": "gas",
+  "start": 0.209,
+  "end": 0.453
+ },
+ {
+  "word": "pump",
+  "start": 0.522,
+  "end": 0.731
+ },
+ {
+  "word": "stops",
+  "start": 0.789,
+  "end": 1.184
+ },
+ {
+  "word": "because",
+  "start": 1.265,
+  "end": 1.533
+ },
+ {
+  "word": "it",
+  "start": 1.567,
+  "end": 1.625
+ },
+ {
+  "word": "runs",
+  "start": 1.683,
+  "end": 1.927
+ },
+ {
+  "word": "out",
+  "start": 1.974,
+  "end": 2.09
+ },
+ {
+  "word": "of",
+  "start": 2.125,
+  "end": 2.171
+ },
+ {
+  "word": "air.",
+  "start": 2.241,
+  "end": 2.659
+ },
+ {
+  "word": "See",
+  "start": 3.262,
+  "end": 3.46
+ },
+ {
+  "word": "that",
+  "start": 3.495,
+  "end": 3.646
+ },
+ {
+  "word": "tiny",
+  "start": 3.704,
+  "end": 4.029
+ },
+ {
+  "word": "hole",
+  "start": 4.098,
+  "end": 4.354
+ },
+ {
+  "word": "near",
+  "start": 4.389,
+  "end": 4.528
+ },
+ {
+  "word": "the",
+  "start": 4.563,
+  "end": 4.632
+ },
+ {
+  "word": "tip?",
+  "start": 4.679,
+  "end": 5.132
+ },
+ {
+  "word": "A",
+  "start": 5.573,
+  "end": 5.666
+ },
+ {
+  "word": "thin",
+  "start": 5.759,
+  "end": 5.968
+ },
+ {
+  "word": "tube",
+  "start": 6.037,
+  "end": 6.316
+ },
+ {
+  "word": "runs",
+  "start": 6.351,
+  "end": 6.56
+ },
+ {
+  "word": "from",
+  "start": 6.606,
+  "end": 6.757
+ },
+ {
+  "word": "it,",
+  "start": 6.803,
+  "end": 7.024
+ },
+ {
+  "word": "up",
+  "start": 7.175,
+  "end": 7.314
+ },
+ {
+  "word": "into",
+  "start": 7.361,
+  "end": 7.5
+ },
+ {
+  "word": "the",
+  "start": 7.558,
+  "end": 7.628
+ },
+ {
+  "word": "handle.",
+  "start": 7.674,
+  "end": 8.185
+ },
+ {
+  "word": "There,",
+  "start": 8.789,
+  "end": 9.276
+ },
+ {
+  "word": "gasoline",
+  "start": 9.485,
+  "end": 10.031
+ },
+ {
+  "word": "squeezes",
+  "start": 10.054,
+  "end": 10.484
+ },
+ {
+  "word": "through",
+  "start": 10.542,
+  "end": 10.786
+ },
+ {
+  "word": "a",
+  "start": 10.832,
+  "end": 10.855
+ },
+ {
+  "word": "narrow",
+  "start": 10.925,
+  "end": 11.18
+ },
+ {
+  "word": "throat,",
+  "start": 11.227,
+  "end": 11.738
+ },
+ {
+  "word": "the",
+  "start": 11.947,
+  "end": 12.04
+ },
+ {
+  "word": "venturi.",
+  "start": 12.098,
+  "end": 12.794
+ },
+ {
+  "word": "That",
+  "start": 13.398,
+  "end": 13.607
+ },
+ {
+  "word": "makes",
+  "start": 13.665,
+  "end": 13.874
+ },
+ {
+  "word": "suction,",
+  "start": 13.909,
+  "end": 14.536
+ },
+ {
+  "word": "which",
+  "start": 14.861,
+  "end": 15.07
+ },
+ {
+  "word": "sips",
+  "start": 15.128,
+  "end": 15.418
+ },
+ {
+  "word": "air",
+  "start": 15.488,
+  "end": 15.72
+ },
+ {
+  "word": "up",
+  "start": 15.778,
+  "end": 15.859
+ },
+ {
+  "word": "the",
+  "start": 15.906,
+  "end": 15.976
+ },
+ {
+  "word": "tube.",
+  "start": 16.022,
+  "end": 16.533
+ },
+ {
+  "word": "While",
+  "start": 17.137,
+  "end": 17.392
+ },
+ {
+  "word": "air",
+  "start": 17.438,
+  "end": 17.613
+ },
+ {
+  "word": "keeps",
+  "start": 17.682,
+  "end": 17.914
+ },
+ {
+  "word": "coming,",
+  "start": 17.972,
+  "end": 18.46
+ },
+ {
+  "word": "nothing",
+  "start": 18.634,
+  "end": 18.924
+ },
+ {
+  "word": "happens.",
+  "start": 18.983,
+  "end": 19.633
+ },
+ {
+  "word": "You",
+  "start": 20.074,
+  "end": 20.202
+ },
+ {
+  "word": "stand",
+  "start": 20.271,
+  "end": 20.55
+ },
+ {
+  "word": "there,",
+  "start": 20.608,
+  "end": 20.829
+ },
+ {
+  "word": "shivering.",
+  "start": 20.863,
+  "end": 21.49
+ },
+ {
+  "word": "Then",
+  "start": 22.187,
+  "end": 22.361
+ },
+ {
+  "word": "the",
+  "start": 22.396,
+  "end": 22.466
+ },
+ {
+  "word": "tank",
+  "start": 22.512,
+  "end": 22.744
+ },
+ {
+  "word": "fills,",
+  "start": 22.802,
+  "end": 23.29
+ },
+ {
+  "word": "and",
+  "start": 23.441,
+  "end": 23.592
+ },
+ {
+  "word": "gasoline",
+  "start": 23.65,
+  "end": 24.137
+ },
+ {
+  "word": "covers",
+  "start": 24.184,
+  "end": 24.486
+ },
+ {
+  "word": "the",
+  "start": 24.532,
+  "end": 24.602
+ },
+ {
+  "word": "hole.",
+  "start": 24.66,
+  "end": 25.136
+ },
+ {
+  "word": "No",
+  "start": 25.832,
+  "end": 25.972
+ },
+ {
+  "word": "more",
+  "start": 26.041,
+  "end": 26.239
+ },
+ {
+  "word": "air.",
+  "start": 26.285,
+  "end": 26.738
+ },
+ {
+  "word": "The",
+  "start": 27.179,
+  "end": 27.295
+ },
+ {
+  "word": "suction",
+  "start": 27.353,
+  "end": 27.76
+ },
+ {
+  "word": "pulls",
+  "start": 27.829,
+  "end": 28.12
+ },
+ {
+  "word": "on",
+  "start": 28.189,
+  "end": 28.294
+ },
+ {
+  "word": "a",
+  "start": 28.34,
+  "end": 28.363
+ },
+ {
+  "word": "thin",
+  "start": 28.433,
+  "end": 28.63
+ },
+ {
+  "word": "diaphragm",
+  "start": 28.7,
+  "end": 29.199
+ },
+ {
+  "word": "instead.",
+  "start": 29.257,
+  "end": 29.919
+ },
+ {
+  "word": "It",
+  "start": 30.523,
+  "end": 30.674
+ },
+ {
+  "word": "lifts,",
+  "start": 30.732,
+  "end": 31.254
+ },
+ {
+  "word": "a",
+  "start": 31.37,
+  "end": 31.452
+ },
+ {
+  "word": "latch",
+  "start": 31.545,
+  "end": 31.8
+ },
+ {
+  "word": "lets",
+  "start": 31.858,
+  "end": 32.044
+ },
+ {
+  "word": "go,",
+  "start": 32.102,
+  "end": 32.531
+ },
+ {
+  "word": "and",
+  "start": 32.856,
+  "end": 33.019
+ },
+ {
+  "word": "a",
+  "start": 33.077,
+  "end": 33.1
+ },
+ {
+  "word": "spring",
+  "start": 33.147,
+  "end": 33.472
+ },
+ {
+  "word": "shuts",
+  "start": 33.553,
+  "end": 33.82
+ },
+ {
+  "word": "the",
+  "start": 33.878,
+  "end": 33.948
+ },
+ {
+  "word": "valve.",
+  "start": 33.994,
+  "end": 34.563
+ },
+ {
+  "word": "Click.",
+  "start": 35.376,
+  "end": 35.887
+ },
+ {
+  "word": "One",
+  "start": 36.49,
+  "end": 36.723
+ },
+ {
+  "word": "little",
+  "start": 36.757,
+  "end": 36.966
+ },
+ {
+  "word": "hole",
+  "start": 37.001,
+  "end": 37.21
+ },
+ {
+  "word": "just",
+  "start": 37.257,
+  "end": 37.431
+ },
+ {
+  "word": "saved",
+  "start": 37.466,
+  "end": 37.733
+ },
+ {
+  "word": "your",
+  "start": 37.767,
+  "end": 37.884
+ },
+ {
+  "word": "shoes.",
+  "start": 37.93,
+  "end": 38.685
+ }
+]

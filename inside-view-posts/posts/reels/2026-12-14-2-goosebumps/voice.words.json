@@ -1,0 +1,472 @@
+[
+ {
+  "word": "Your",
+  "start": 0.0,
+  "end": 0.209
+ },
+ {
+  "word": "goosebumps",
+  "start": 0.267,
+  "end": 0.801
+ },
+ {
+  "word": "are",
+  "start": 0.836,
+  "end": 0.94
+ },
+ {
+  "word": "trying",
+  "start": 0.975,
+  "end": 1.242
+ },
+ {
+  "word": "to",
+  "start": 1.289,
+  "end": 1.335
+ },
+ {
+  "word": "fluff",
+  "start": 1.428,
+  "end": 1.73
+ },
+ {
+  "word": "up",
+  "start": 1.788,
+  "end": 1.892
+ },
+ {
+  "word": "fur",
+  "start": 1.974,
+  "end": 2.229
+ },
+ {
+  "word": "you",
+  "start": 2.31,
+  "end": 2.392
+ },
+ {
+  "word": "don't",
+  "start": 2.45,
+  "end": 2.635
+ },
+ {
+  "word": "have.",
+  "start": 2.682,
+  "end": 3.216
+ },
+ {
+  "word": "Each",
+  "start": 3.541,
+  "end": 3.773
+ },
+ {
+  "word": "bump",
+  "start": 3.855,
+  "end": 4.11
+ },
+ {
+  "word": "has",
+  "start": 4.168,
+  "end": 4.307
+ },
+ {
+  "word": "a",
+  "start": 4.365,
+  "end": 4.389
+ },
+ {
+  "word": "hair",
+  "start": 4.481,
+  "end": 4.725
+ },
+ {
+  "word": "rooted",
+  "start": 4.795,
+  "end": 5.097
+ },
+ {
+  "word": "deep",
+  "start": 5.166,
+  "end": 5.387
+ },
+ {
+  "word": "below.",
+  "start": 5.457,
+  "end": 6.095
+ },
+ {
+  "word": "Tied",
+  "start": 6.304,
+  "end": 6.699
+ },
+ {
+  "word": "to",
+  "start": 6.734,
+  "end": 6.792
+ },
+ {
+  "word": "that",
+  "start": 6.85,
+  "end": 6.989
+ },
+ {
+  "word": "root",
+  "start": 7.082,
+  "end": 7.396
+ },
+ {
+  "word": "is",
+  "start": 7.454,
+  "end": 7.546
+ },
+ {
+  "word": "a",
+  "start": 7.593,
+  "end": 7.628
+ },
+ {
+  "word": "tiny",
+  "start": 7.697,
+  "end": 8.034
+ },
+ {
+  "word": "muscle.",
+  "start": 8.104,
+  "end": 8.719
+ },
+ {
+  "word": "Cold",
+  "start": 8.928,
+  "end": 9.311
+ },
+ {
+  "word": "fires",
+  "start": 9.381,
+  "end": 9.764
+ },
+ {
+  "word": "a",
+  "start": 9.799,
+  "end": 9.834
+ },
+ {
+  "word": "nerve,",
+  "start": 9.903,
+  "end": 10.403
+ },
+ {
+  "word": "the",
+  "start": 10.519,
+  "end": 10.612
+ },
+ {
+  "word": "muscle",
+  "start": 10.681,
+  "end": 11.018
+ },
+ {
+  "word": "pulls,",
+  "start": 11.053,
+  "end": 11.68
+ },
+ {
+  "word": "the",
+  "start": 11.773,
+  "end": 11.877
+ },
+ {
+  "word": "hair",
+  "start": 11.958,
+  "end": 12.202
+ },
+ {
+  "word": "stands",
+  "start": 12.283,
+  "end": 12.701
+ },
+ {
+  "word": "up.",
+  "start": 12.771,
+  "end": 13.131
+ },
+ {
+  "word": "On",
+  "start": 13.514,
+  "end": 13.688
+ },
+ {
+  "word": "a",
+  "start": 13.723,
+  "end": 13.746
+ },
+ {
+  "word": "cat,",
+  "start": 13.816,
+  "end": 14.211
+ },
+ {
+  "word": "that",
+  "start": 14.234,
+  "end": 14.385
+ },
+ {
+  "word": "traps",
+  "start": 14.42,
+  "end": 14.721
+ },
+ {
+  "word": "a",
+  "start": 14.756,
+  "end": 14.779
+ },
+ {
+  "word": "blanket",
+  "start": 14.838,
+  "end": 15.186
+ },
+ {
+  "word": "of",
+  "start": 15.221,
+  "end": 15.267
+ },
+ {
+  "word": "air.",
+  "start": 15.337,
+  "end": 15.813
+ },
+ {
+  "word": "On",
+  "start": 15.964,
+  "end": 16.15
+ },
+ {
+  "word": "you,",
+  "start": 16.243,
+  "end": 16.545
+ },
+ {
+  "word": "it",
+  "start": 16.579,
+  "end": 16.684
+ },
+ {
+  "word": "barely",
+  "start": 16.754,
+  "end": 17.183
+ },
+ {
+  "word": "helps.",
+  "start": 17.264,
+  "end": 17.856
+ },
+ {
+  "word": "But",
+  "start": 18.135,
+  "end": 18.286
+ },
+ {
+  "word": "in",
+  "start": 18.321,
+  "end": 18.391
+ },
+ {
+  "word": "mice,",
+  "start": 18.472,
+  "end": 18.994
+ },
+ {
+  "word": "Harvard",
+  "start": 19.145,
+  "end": 19.505
+ },
+ {
+  "word": "scientists",
+  "start": 19.552,
+  "end": 20.167
+ },
+ {
+  "word": "found",
+  "start": 20.213,
+  "end": 20.411
+ },
+ {
+  "word": "something",
+  "start": 20.469,
+  "end": 20.771
+ },
+ {
+  "word": "odd.",
+  "start": 20.852,
+  "end": 21.363
+ },
+ {
+  "word": "That",
+  "start": 21.641,
+  "end": 21.827
+ },
+ {
+  "word": "same",
+  "start": 21.897,
+  "end": 22.141
+ },
+ {
+  "word": "nerve",
+  "start": 22.199,
+  "end": 22.442
+ },
+ {
+  "word": "also",
+  "start": 22.489,
+  "end": 22.814
+ },
+ {
+  "word": "wraps",
+  "start": 22.884,
+  "end": 23.174
+ },
+ {
+  "word": "around",
+  "start": 23.209,
+  "end": 23.418
+ },
+ {
+  "word": "the",
+  "start": 23.452,
+  "end": 23.522
+ },
+ {
+  "word": "stem",
+  "start": 23.58,
+  "end": 23.847
+ },
+ {
+  "word": "cells",
+  "start": 23.928,
+  "end": 24.219
+ },
+ {
+  "word": "that",
+  "start": 24.265,
+  "end": 24.381
+ },
+ {
+  "word": "regrow",
+  "start": 24.451,
+  "end": 24.904
+ },
+ {
+  "word": "hair.",
+  "start": 24.985,
+  "end": 25.473
+ },
+ {
+  "word": "If",
+  "start": 25.751,
+  "end": 25.879
+ },
+ {
+  "word": "the",
+  "start": 25.925,
+  "end": 25.995
+ },
+ {
+  "word": "cold",
+  "start": 26.053,
+  "end": 26.332
+ },
+ {
+  "word": "lasts,",
+  "start": 26.401,
+  "end": 27.028
+ },
+ {
+  "word": "it",
+  "start": 27.075,
+  "end": 27.202
+ },
+ {
+  "word": "wakes",
+  "start": 27.261,
+  "end": 27.562
+ },
+ {
+  "word": "them,",
+  "start": 27.609,
+  "end": 27.946
+ },
+ {
+  "word": "and",
+  "start": 28.038,
+  "end": 28.189
+ },
+ {
+  "word": "new",
+  "start": 28.259,
+  "end": 28.398
+ },
+ {
+  "word": "hair",
+  "start": 28.456,
+  "end": 28.619
+ },
+ {
+  "word": "grows.",
+  "start": 28.677,
+  "end": 29.304
+ },
+ {
+  "word": "Goosebumps",
+  "start": 29.629,
+  "end": 30.14
+ },
+ {
+  "word": "now,",
+  "start": 30.186,
+  "end": 30.476
+ },
+ {
+  "word": "new",
+  "start": 30.535,
+  "end": 30.685
+ },
+ {
+  "word": "fur",
+  "start": 30.744,
+  "end": 30.906
+ },
+ {
+  "word": "later.",
+  "start": 30.976,
+  "end": 31.463
+ },
+ {
+  "word": "At",
+  "start": 31.672,
+  "end": 31.788
+ },
+ {
+  "word": "least",
+  "start": 31.823,
+  "end": 32.009
+ },
+ {
+  "word": "if",
+  "start": 32.055,
+  "end": 32.114
+ },
+ {
+  "word": "you're",
+  "start": 32.148,
+  "end": 32.334
+ },
+ {
+  "word": "a",
+  "start": 32.357,
+  "end": 32.392
+ },
+ {
+  "word": "mouse.",
+  "start": 32.462,
+  "end": 33.158
+ }
+]

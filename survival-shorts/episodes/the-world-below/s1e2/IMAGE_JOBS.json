@@ -1,0 +1,867 @@
+[
+ {
+  "file": "sheetRuth.png",
+  "kind": "sheet",
+  "refs": [
+   "sheetA.png"
+  ],
+  "prompt": "Create a professional character reference sheet for an ORIGINAL cartoon character in premium flat-colour editorial illustration (modern graphic-novel style): ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, on a clean matte dark charcoal-grey background with faint grid lines, landscape 16:9. Match the drawing style of the attached hero sheet exactly. RUTH: a stylized cartoon woman in her seventies, a retired tunnel engineer, calm and tough. Big smooth round head with warm off-white skin, no nose, small ears, white hair pulled back in a neat bun, small round wire glasses. Two dark oval eyes with tiny white catchlights behind the glasses, thin expressive eyebrows, a firm patient mouth. Long dark-green wool coat buttoned up, grey knitted scarf, dark trousers, sturdy black boots. She holds an old wind-up emergency radio with a folding crank handle. Show the SAME character three times in a row, full body, same scale: LEFT front view, CENTRE strict side profile facing right, RIGHT large head-and-shoulders close-up with a clear expression. Small grey labels FRONT, SIDE, FACE; no other text.",
+  "done": false
+ },
+ {
+  "file": "S001.png",
+  "kind": "shot",
+  "line": "L01",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up: the hero squinting into a blinding white torch beam pointed straight at him, one hand raised against the glare, orange cap, eyes narrowed. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: TOTAL DARKNESS. The only light comes from one harsh white torch beam pointed straight at the viewer, and candles far behind; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S002.png",
+  "kind": "shot",
+  "line": "L01",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Behind the blinding torch beam: only the silhouette of an old woman with her hair in a bun, small round glasses glinting, candles glowing far behind her. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: TOTAL DARKNESS. The only light comes from one harsh white torch beam pointed straight at the viewer, and candles far behind; everything else falls into deep blue-black shadow. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S003.png",
+  "kind": "shot",
+  "line": "L02",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Extreme close-up: Ruth's round glasses reflecting the torch, her calm mouth half in shadow. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: TOTAL DARKNESS. The only light comes from one harsh white torch beam pointed straight at the viewer, and candles far behind; everything else falls into deep blue-black shadow. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S004.png",
+  "kind": "shot",
+  "line": "L03",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. From behind the hero: he stands at the end of a candle-lit arched tunnel facing a crowd of silent silhouettes on iron bunks. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S005.png",
+  "kind": "shot",
+  "line": "L03",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up of the hero's face, grim, a drop of sweat, candlelight on one side. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S006.png",
+  "kind": "shot",
+  "line": "L04",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png",
+   "sheetMara.png",
+   "sheetTeo.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero, Mara and Teo standing together in the old brick passage, cobwebs everywhere, Mara's headlamp lighting the bricks. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. TEO (exactly as in his reference sheet): eight-year-old boy, messy light-brown hair, yellow jacket over a red-and-white striped t-shirt, jeans, GREEN backpack. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S007.png",
+  "kind": "shot",
+  "line": "L04",
+  "refs": [],
+  "prompt": "Wide view along the old brick passage: thick dust on the floor, cobwebs, untouched for decades, a headlamp beam cutting through. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S009.png",
+  "kind": "shot",
+  "line": "L05",
+  "refs": [],
+  "prompt": "The ruined city above: broken buildings leaning, a huge sinkhole swallowing a street, dust drifting, no people. Setting: the ruined city above ground: broken buildings, a huge sinkhole, dust in the air, dusk. Lighting: cold dusk light, dust in the air. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S011.png",
+  "kind": "shot",
+  "line": "L06",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Mara's headlamp beam landing on a heavy rusted iron gate at the far end of the passage. Setting: the far end of the old brick passage: a heavy rusted iron gate with a chain, and behind its bars a narrow iron spiral staircase descending into darkness. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S012.png",
+  "kind": "shot",
+  "line": "L06",
+  "refs": [],
+  "prompt": "Through the bars of the gate: a narrow iron spiral staircase disappearing down into blackness. Setting: the far end of the old brick passage: a heavy rusted iron gate with a chain, and behind its bars a narrow iron spiral staircase descending into darkness. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S013.png",
+  "kind": "shot",
+  "line": "L07",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Mara crouching at the gate, her headlamp aimed at the lock and chain. Setting: the far end of the old brick passage: a heavy rusted iron gate with a chain, and behind its bars a narrow iron spiral staircase descending into darkness. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S014.png",
+  "kind": "shot",
+  "line": "L07",
+  "refs": [],
+  "prompt": "Extreme close-up: an old rusted chain wrapped around the gate bars, locked with a shiny brand-new brass padlock gleaming in the headlamp beam. Setting: the far end of the old brick passage: a heavy rusted iron gate with a chain, and behind its bars a narrow iron spiral staircase descending into darkness. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S015.png",
+  "kind": "shot",
+  "line": "L08",
+  "refs": [],
+  "prompt": "Looking down the spiral staircase: one fresh muddy footprint on a dusty iron step, the steps winding away into darkness. Setting: a narrow iron spiral staircase winding down a round brick shaft, old rivets, damp walls. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S016.png",
+  "kind": "shot",
+  "line": "L09",
+  "refs": [],
+  "prompt": "The dark platform: people slumped against the tiles, panting, sweating, rubbing their heads, lit by a few phones. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S017.png",
+  "kind": "shot",
+  "line": "L09",
+  "refs": [],
+  "prompt": "Close-up: an exhausted man breathing hard through his mouth, sweat on his forehead, phone light from below. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S018.png",
+  "kind": "shot",
+  "line": "L10",
+  "refs": [
+   "sheetMara.png",
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. At the broken doorway: Mara holding a lit lighter; the flame bent almost flat, pointing into the passage toward the shaft; the hero watching. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from the small flame of a lighter and the glowing teal face of the hero's watch; everything else falls into deep blue-black shadow. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S019.png",
+  "kind": "shot",
+  "line": "L11",
+  "refs": [],
+  "prompt": "Cross-section diagram: the platform, the doorway, the passage and the tall vertical shaft; warm orange arrows of air rising up the shaft, cool blue arrows of fresh air coming in through cracks in the rubble. Setting: a clean explanatory illustration in the same art style, like a page from a survival manual. Lighting: clear diagram lighting. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S020.png",
+  "kind": "shot",
+  "line": "L11",
+  "refs": [],
+  "prompt": "Looking up the shaft from the bottom: dust motes streaming upward through the headlamp beam like smoke up a chimney. Setting: inside a narrow vertical brick ventilation shaft with an iron ladder bolted to the wall. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S021.png",
+  "kind": "shot",
+  "line": "L12",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero and two other men swinging a metal bar, knocking the last bricks out of the doorway, dust flying. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S022.png",
+  "kind": "shot",
+  "line": "L13",
+  "refs": [],
+  "prompt": "On the dark platform people are sitting up, breathing easier; a mother smiles at her child; a few phones light their faces. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S023.png",
+  "kind": "shot",
+  "line": "L13",
+  "refs": [],
+  "prompt": "Close-up of an old man laughing, tears in his eyes, a phone lighting his face. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S024.png",
+  "kind": "shot",
+  "line": "L14",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. From below: Mara starting to climb the wet iron ladder, headlamp on, tool belt, looking up. Setting: inside a narrow vertical brick ventilation shaft with an iron ladder bolted to the wall. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S025.png",
+  "kind": "shot",
+  "line": "L14",
+  "refs": [],
+  "prompt": "Looking straight up the black shaft: a tiny star of headlamp light very far above. Setting: inside a narrow vertical brick ventilation shaft with an iron ladder bolted to the wall. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S026.png",
+  "kind": "shot",
+  "line": "L15",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Near the top of the shaft: Mara gripping the rungs, looking up, her face lit by her headlamp and a sliver of grey daylight. Setting: inside a narrow vertical brick ventilation shaft with an iron ladder bolted to the wall. Lighting: a thin crack of cold grey daylight from above, and the white beam of a headlamp; everything else very dark. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S027.png",
+  "kind": "shot",
+  "line": "L15",
+  "refs": [],
+  "prompt": "Point of view looking up: a rusted steel grate, and above it broken concrete slabs with a thin crack of grey daylight. Setting: the top of the ventilation shaft: a rusted steel grate, and above it slabs of broken concrete from a collapsed building with a thin crack of grey daylight. Lighting: a thin crack of cold grey daylight from above, and the white beam of a headlamp; everything else very dark. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S028.png",
+  "kind": "shot",
+  "line": "L15",
+  "refs": [],
+  "prompt": "Cross-section: a collapsed building lying across the top of a narrow vertical shaft that drops deep underground. Setting: a clean explanatory illustration in the same art style, like a page from a survival manual. Lighting: clear diagram lighting. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S029.png",
+  "kind": "shot",
+  "line": "L16",
+  "refs": [],
+  "prompt": "Extreme close-up: a thin stream of dust trickling through the crack in the concrete, falling through the headlamp beam. Setting: the top of the ventilation shaft: a rusted steel grate, and above it slabs of broken concrete from a collapsed building with a thin crack of grey daylight. Lighting: a thin crack of cold grey daylight from above, and the white beam of a headlamp; everything else very dark. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S030.png",
+  "kind": "shot",
+  "line": "L16",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up of Mara frozen on the ladder, dust falling on her cap and headlamp, eyes wide. Setting: the top of the ventilation shaft: a rusted steel grate, and above it slabs of broken concrete from a collapsed building with a thin crack of grey daylight. Lighting: a thin crack of cold grey daylight from above, and the white beam of a headlamp; everything else very dark. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S031.png",
+  "kind": "shot",
+  "line": "L17",
+  "refs": [
+   "sheetMara.png",
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Mara sitting at the foot of the ladder, staring at nothing; the hero kneeling beside her. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S032.png",
+  "kind": "shot",
+  "line": "L18",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up of Mara speaking gravely, her headlamp switched off, faint light from below. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S033.png",
+  "kind": "shot",
+  "line": "L19",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero tipping an empty water container over a cup; not a single drop comes out; phone light. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S034.png",
+  "kind": "shot",
+  "line": "L19",
+  "refs": [],
+  "prompt": "Close-up: the bottom of an empty, dry water tank lit by a phone torch. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S035.png",
+  "kind": "shot",
+  "line": "L20",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero standing on a wooden bench in the dark, addressing the crowd, phone lights pointed at him. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S036.png",
+  "kind": "shot",
+  "line": "L21",
+  "refs": [
+   "sheetSup.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The Supervisor answering calmly with his palms open, his high-vis vest reflecting the phone lights. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S037.png",
+  "kind": "shot",
+  "line": "L22",
+  "refs": [],
+  "prompt": "The crowd divided: a few people booing, more people nodding, faces lit from below. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S038.png",
+  "kind": "shot",
+  "line": "L22",
+  "refs": [
+   "sheetSup.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The Supervisor in the middle of the crowd, people looking at him with trust. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S039.png",
+  "kind": "shot",
+  "line": "L23",
+  "refs": [
+   "sheetSup.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up: the Supervisor turning away from the crowd with a small secret smile. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S040.png",
+  "kind": "shot",
+  "line": "L24",
+  "refs": [],
+  "prompt": "The rusty pipe in the dark passage vibrating, small sound rings drawn around it. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from faint teal watch light; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S041.png",
+  "kind": "shot",
+  "line": "L24",
+  "refs": [],
+  "prompt": "Sound rings travelling along a metal pipe in a pattern of short and long pulses, shown as small dots and dashes of light along the pipe (no letters). Setting: a clean explanatory illustration in the same art style, like a page from a survival manual. Lighting: clear diagram lighting. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S042.png",
+  "kind": "shot",
+  "line": "L25",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Mara counting on her fingers in her own headlamp light, her face going pale. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S043.png",
+  "kind": "shot",
+  "line": "L26",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up of Mara whispering, shaken, eyes wide. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S044.png",
+  "kind": "shot",
+  "line": "L27",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png",
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero and Mara staring down at the black hole in the floor where the pipe disappears. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S045.png",
+  "kind": "shot",
+  "line": "L28",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero lying awake on the platform floor in the dark, eyes open, his watch glowing teal. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from the glowing teal face of the hero's watch and one phone screen; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S046.png",
+  "kind": "shot",
+  "line": "L28",
+  "refs": [
+   "sheetSup.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The Supervisor creeping between sleeping people, carrying a heavy bag full of water bottles. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a dim phone screen held low; everything else falls into deep blue-black shadow. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S047.png",
+  "kind": "shot",
+  "line": "L29",
+  "refs": [
+   "sheetSup.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The Supervisor unlocking the shiny brass padlock with a key, glancing over his shoulder. Setting: the far end of the old brick passage: a heavy rusted iron gate with a chain, and behind its bars a narrow iron spiral staircase descending into darkness. Lighting: TOTAL DARKNESS. The only light comes from one small torch held in the Supervisor's mouth; everything else falls into deep blue-black shadow. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S050.png",
+  "kind": "shot",
+  "line": "L30",
+  "refs": [
+   "sheetSup.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up: the Supervisor's big hand pressing flat on the dusty bricks, fitting exactly into one of the handprints. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from a small torch; everything else falls into deep blue-black shadow. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S051.png",
+  "kind": "shot",
+  "line": "L31",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png",
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero and Mara hiding behind the gate frame, watching a torchlight disappear down the spiral stairs. Setting: the far end of the old brick passage: a heavy rusted iron gate with a chain, and behind its bars a narrow iron spiral staircase descending into darkness. Lighting: TOTAL DARKNESS. The only light comes from a faint torchlight disappearing down the stairs; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S052.png",
+  "kind": "shot",
+  "line": "L32",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png",
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Looking down the spiral staircase from above: the hero and Mara descending, headlamp beam on the iron steps. Setting: a narrow iron spiral staircase winding down a round brick shaft, old rivets, damp walls. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S053.png",
+  "kind": "shot",
+  "line": "L32",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up: the hero's breath fogging in the cold air on the stairs. Setting: a narrow iron spiral staircase winding down a round brick shaft, old rivets, damp walls. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S054.png",
+  "kind": "shot",
+  "line": "L33",
+  "refs": [],
+  "prompt": "At the bottom of the stairs: old black stencilled paint on a concrete wall, faded shapes, lit by the headlamp. Setting: a narrow iron spiral staircase winding down a round brick shaft, old rivets, damp walls. Lighting: TOTAL DARKNESS. The only light comes from the white beam of Mara's headlamp; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S055.png",
+  "kind": "shot",
+  "line": "L33",
+  "refs": [],
+  "prompt": "A dark arched tunnel entrance at the bottom of the stairs, with a faint warm candle glow far inside. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: TOTAL DARKNESS. The only light comes from a warm glow of candles far down a tunnel; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S056.png",
+  "kind": "shot",
+  "line": "L34",
+  "refs": [],
+  "prompt": "1940s families sleeping in rows of bunk beds in a deep arched shelter, people in wartime clothes, a child holding a teddy bear. Setting: a flashback illustration in the same art style with a warm faded sepia tint. Lighting: dim bulbs in a 1940s shelter. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S057.png",
+  "kind": "shot",
+  "line": "L34",
+  "refs": [],
+  "prompt": "1940s workmen bricking up the entrance of a deep shelter. Setting: a flashback illustration in the same art style with a warm faded sepia tint. Lighting: grey daylight. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S058.png",
+  "kind": "shot",
+  "line": "L34",
+  "refs": [],
+  "prompt": "The arched shelter tunnel today: rows of old iron bunks lit by candles, warm and eerie. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S059.png",
+  "kind": "shot",
+  "line": "L35",
+  "refs": [],
+  "prompt": "Rows of iron bunks with about forty people sitting up and turning to look toward the viewer, candle-lit faces. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S060.png",
+  "kind": "shot",
+  "line": "L35",
+  "refs": [],
+  "prompt": "Close-up: dozens of burning candles crowded on a shelf and on crates. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S061.png",
+  "kind": "shot",
+  "line": "L36",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up of Mara's eyes in the candlelight, counting the flames. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S062.png",
+  "kind": "shot",
+  "line": "L36",
+  "refs": [],
+  "prompt": "Diagram: a burning candle beside a resting person; both have small arrows of oxygen going in and equal arrows of carbon dioxide coming out. Setting: a clean explanatory illustration in the same art style, like a page from a survival manual. Lighting: clear diagram lighting. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S063.png",
+  "kind": "shot",
+  "line": "L36",
+  "refs": [],
+  "prompt": "Wide shelter view: candle flames everywhere and a thin grey haze hanging under the arched ceiling. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S064.png",
+  "kind": "shot",
+  "line": "L37",
+  "refs": [
+   "sheetSup.png",
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The Supervisor handing the bag of water bottles to Ruth, who sits on a bunk with a wind-up radio on her knees. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S065.png",
+  "kind": "shot",
+  "line": "L38",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Medium shot of Ruth on her bunk, calm and composed, radio on her knees, candles behind her. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S066.png",
+  "kind": "shot",
+  "line": "L38",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Ruth leading a line of people down an old ladder in a narrow brick street shaft, torches in hand, dust falling from above. Setting: inside a narrow vertical brick ventilation shaft with an iron ladder bolted to the wall. Lighting: TOTAL DARKNESS. The only light comes from several torches; everything else falls into deep blue-black shadow. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S067.png",
+  "kind": "shot",
+  "line": "L38",
+  "refs": [],
+  "prompt": "Rocks and rubble crashing down a narrow vertical shaft, a cloud of dust. Setting: inside a narrow vertical brick ventilation shaft with an iron ladder bolted to the wall. Lighting: TOTAL DARKNESS. The only light comes from dust-filled torchlight; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S068.png",
+  "kind": "shot",
+  "line": "L39",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up of Ruth speaking calmly, candlelight in her round glasses. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S069.png",
+  "kind": "shot",
+  "line": "L40",
+  "refs": [
+   "sheetMara.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Mara stepping forward, sharp and angry. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S070.png",
+  "kind": "shot",
+  "line": "L41",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Ruth turning her head to look at someone off-frame, eyebrows raised. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S071.png",
+  "kind": "shot",
+  "line": "L41",
+  "refs": [
+   "sheetSup.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The Supervisor looking down at the floor, ashamed, avoiding everyone's eyes. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S072.png",
+  "kind": "shot",
+  "line": "L41",
+  "refs": [],
+  "prompt": "Close-up: one empty iron bunk with a neatly folded blanket and a yellow high-vis vest laid on top of it. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S074.png",
+  "kind": "shot",
+  "line": "L43",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Ruth holding the torch steady, her glasses glinting, face calm and serious. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: TOTAL DARKNESS. The only light comes from one harsh white torch beam pointed straight at the viewer, and candles far behind; everything else falls into deep blue-black shadow. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S075.png",
+  "kind": "shot",
+  "line": "L44",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero answering, grim, candlelight on his face. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S076.png",
+  "kind": "shot",
+  "line": "L44",
+  "refs": [],
+  "prompt": "Wide: everyone in the shelter frozen and silent, the candle flames perfectly still. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S077.png",
+  "kind": "shot",
+  "line": "L45",
+  "refs": [],
+  "prompt": "A packed row of bunks: people squeezed together, a thin haze in the air. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S078.png",
+  "kind": "shot",
+  "line": "L46",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up of Ruth lifting the old wind-up radio onto her lap. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S079.png",
+  "kind": "shot",
+  "line": "L46",
+  "refs": [
+   "sheetRuth.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Extreme close-up: Ruth's hand turning the folding crank of the radio; a faint glow from its dial. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S080.png",
+  "kind": "shot",
+  "line": "L47",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png",
+   "sheetMara.png",
+   "sheetRuth.png",
+   "sheetSup.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero, Mara, Ruth and the Supervisor gathered around the radio in candlelight with shelter people leaning in. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. MARA (exactly as in her reference sheet): grey work cap with a black headlamp, short dark-grey hair, dark teal work jacket with silver reflective stripes, tool belt. RUTH (exactly as in her reference sheet): elderly woman, white hair in a bun, small round wire glasses, long dark-green wool coat, grey scarf, wind-up radio. THE SUPERVISOR (exactly as in his reference sheet): big man, slicked-back black hair, thick black moustache, bright yellow high-vis vest over white shirt and dark tie, keys on his belt. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S081.png",
+  "kind": "shot",
+  "line": "L47",
+  "refs": [],
+  "prompt": "Extreme close-up: the small speaker grille of the radio with a faint dial glow. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S082.png",
+  "kind": "shot",
+  "line": "L48",
+  "refs": [],
+  "prompt": "Rescue workers with helmets and floodlights digging through a collapsed street at night. Setting: the ruined city above ground: broken buildings, a huge sinkhole, dust in the air, dusk. Lighting: night, floodlights. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S083.png",
+  "kind": "shot",
+  "line": "L48",
+  "refs": [],
+  "prompt": "An excavator and rescuers working on a collapsed square at night under bright work lights. Setting: the ruined city above ground: broken buildings, a huge sinkhole, dust in the air, dusk. Lighting: night, floodlights. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S084.png",
+  "kind": "shot",
+  "line": "L48",
+  "refs": [],
+  "prompt": "A collapsed metro station entrance buried in rubble, barrier tape across it, no rescuers, empty and dark in the rain. Setting: the ruined city above ground: broken buildings, a huge sinkhole, dust in the air, dusk. Lighting: cold rain at night, no floodlights. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S085.png",
+  "kind": "shot",
+  "line": "L49",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up of the hero's face, stunned, not moving. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S086.png",
+  "kind": "shot",
+  "line": "L49",
+  "refs": [],
+  "prompt": "Rescuers packing up equipment and walking away from the buried station entrance. Setting: the ruined city above ground: broken buildings, a huge sinkhole, dust in the air, dusk. Lighting: grey dawn, rain. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S087.png",
+  "kind": "shot",
+  "line": "L49",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Extreme close-up of the hero's eyes, wet, devastated. Setting: a 1941 deep air-raid shelter: a long arched tunnel of curved concrete segments, two rows of old iron bunk beds along both walls, blankets, crates, dozens of candles on shelves and bunks. Lighting: warm flickering light from dozens of candles; deep shadows in the arches; a faint grey haze under the ceiling. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S088.png",
+  "kind": "shot",
+  "line": "L50",
+  "refs": [
+   "sheetA.png",
+   "sheetB.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. The hero running up the spiral iron staircase, his watch glowing, breathing hard. Setting: a narrow iron spiral staircase winding down a round brick shaft, old rivets, damp walls. Lighting: TOTAL DARKNESS. The only light comes from the glowing teal face of the hero's watch and one phone screen; everything else falls into deep blue-black shadow. THE HERO (exactly as in his reference sheets): orange baseball cap, short messy dark-brown hair, off-white round face with dark oval eyes, navy zip-up work jacket over a grey t-shirt, charcoal cargo trousers, brown boots, black watch with a glowing teal face on his LEFT wrist. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Only the hero wears an orange cap; the brightest accent is his orange cap.",
+  "done": false
+ },
+ {
+  "file": "S089.png",
+  "kind": "shot",
+  "line": "L50",
+  "refs": [],
+  "prompt": "On the platform: people crying and arguing in the dark, phone lights waving. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S090.png",
+  "kind": "shot",
+  "line": "L51",
+  "refs": [],
+  "prompt": "A man shouting at an empty wooden bench. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S091.png",
+  "kind": "shot",
+  "line": "L51",
+  "refs": [],
+  "prompt": "An empty bench with a small folded blanket on it, lit by one phone. Setting: a deep underground metro platform after a collapse: curved vault of aged cream tiles, both tunnels blocked by fallen rock, wooden benches, people with bags sitting and lying on the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S092.png",
+  "kind": "shot",
+  "line": "L52",
+  "refs": [],
+  "prompt": "A small green backpack lying alone on the floor at the foot of the iron ladder. Setting: a narrow old brick passage behind a broken bricked-up doorway: cobwebs, damp bricks, an iron ladder climbing up into a black ventilation shaft, a rusty pipe running down into a hole in the floor. Lighting: TOTAL DARKNESS. The only light comes from a few phone screens glowing blue-white; everything else falls into deep blue-black shadow. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S093.png",
+  "kind": "shot",
+  "line": "L52",
+  "refs": [
+   "sheetTeo.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Looking straight up the black shaft: a tiny figure of a boy climbing far above, toward a faint grey crack of light. Setting: inside a narrow vertical brick ventilation shaft with an iron ladder bolted to the wall. Lighting: a thin crack of cold grey daylight from above, and the white beam of a headlamp; everything else very dark. TEO (exactly as in his reference sheet): eight-year-old boy, messy light-brown hair, yellow jacket over a red-and-white striped t-shirt, jeans, GREEN backpack. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S094.png",
+  "kind": "shot",
+  "line": "L53",
+  "refs": [
+   "sheetTeo.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Close-up: Teo's small hands gripping a wet iron rung, dust falling past them. Setting: inside a narrow vertical brick ventilation shaft with an iron ladder bolted to the wall. Lighting: TOTAL DARKNESS. The only light comes from a faint grey light from far above; everything else falls into deep blue-black shadow. TEO (exactly as in his reference sheet): eight-year-old boy, messy light-brown hair, yellow jacket over a red-and-white striped t-shirt, jeans, GREEN backpack. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S095.png",
+  "kind": "shot",
+  "line": "L53",
+  "refs": [
+   "sheetTeo.png"
+  ],
+  "prompt": "Use the attached character reference sheets as exact references for the characters. Teo far below the steel grate at the top of the shaft, dust trickling through the crack above him. Setting: the top of the ventilation shaft: a rusted steel grate, and above it slabs of broken concrete from a collapsed building with a thin crack of grey daylight. Lighting: a thin crack of cold grey daylight from above, and the white beam of a headlamp; everything else very dark. TEO (exactly as in his reference sheet): eight-year-old boy, messy light-brown hair, yellow jacket over a red-and-white striped t-shirt, jeans, GREEN backpack. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ },
+ {
+  "file": "S096.png",
+  "kind": "shot",
+  "line": "L53",
+  "refs": [],
+  "prompt": "Cross-section: the collapsed building lying across the top of the shaft begins to shift; new cracks spread; dust pours down into the shaft. Setting: a clean explanatory illustration in the same art style, like a page from a survival manual. Lighting: clear diagram lighting. STYLE: premium flat-colour editorial illustration, modern graphic-novel look, ink-black outlines with variable stroke weight, flat colours with one soft cel-shadow tone, subtle paper grain, soft drop shadows grounding every character. DARK moody palette: deep slate-blue and charcoal shadows; the brightest accents are the light sources. 2D illustration, NOT 3D, NOT photoreal, NOT anime. Landscape 16:9. FACES: everyone has simple cartoon faces in the same style as the character sheets: smooth round off-white faces, small dark oval eyes with a tiny white catchlight, thin eyebrows, simple mouths, no nose detail, no realistic features. RULES: correct hands with five fingers; each hand holds at most one object, firmly; nothing floats, appears or vanishes; nobody overlaps or passes through another person, a wall or any object; feet planted on the ground; light comes only from the light sources described; no readable text, letters, numbers, logos or subtitles anywhere. Nobody in this image wears an orange cap or any orange hat.",
+  "done": false
+ }
+]

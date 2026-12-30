@@ -1,0 +1,147 @@
+{
+ "number": 5,
+ "title": "How a Sand Dune Walks",
+ "series": "inside view",
+ "hook": "result",
+ "trend": "dune 3 rotten tomatoes",
+ "beats": [
+  {
+   "text": "Some desert dunes travel up to a hundred meters a year.",
+   "media": "video",
+   "ref": "https://www.britannica.com/science/sand-dune",
+   "prompt": "Veo 3.1 Lite. A tall golden desert sand dune seen from low on its gentle side: the sharp knife-edge crest runs across the upper half of the frame against a deep blue sky, a thin plume of sand streams off the crest in strong wind, fine wind ripples cover the sand in the foreground. Slow steady push-in toward the crest while the sand plume keeps flowing to the right. One continuous shot, nothing breaks or appears, no speech."
+  },
+  {
+   "text": "Over three hundred feet, without lifting off the ground.",
+   "media": "same",
+   "ref": "https://www.britannica.com/science/sand-dune"
+  },
+  {
+   "text": "Up close, the wind isn't pushing sand, it's bouncing it.",
+   "media": "video",
+   "ref": "https://www.britannica.com/science/sand-dune",
+   "label": "SALTATION@wind",
+   "prompt": "Veo 3.1 Lite. Extreme macro at ground level on rippled golden desert sand filling the frame: hundreds of tiny rounded frosted sand grains leap in low arcs, land and bounce up again, all travelling from left to right, while a few larger grains roll slowly along the surface where the jumping grains hit them. Low warm sunlight from the side, shallow depth of field, the camera glides slowly forward with the grains. One continuous shot, nothing breaks or appears, no speech.",
+   "point": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "text": "Grains hop up the gentle side.",
+   "media": "same",
+   "ref": "https://www.britannica.com/science/sand-dune"
+  },
+  {
+   "text": "At the top, the wind can't follow the drop.",
+   "media": "video",
+   "ref": "https://www.britannica.com/science/sand-dune",
+   "prompt": "Veo 3.1 Lite. Close side view of the sharp crest of a large golden sand dune in the upper half of the frame: a gentle sunlit slope rises from the left, a steep shaded face drops away on the right, and wind carries a thin stream of grains over the crest that falls onto the top of the steep face and piles up there. Warm sunlight, deep blue sky, slow steady camera drift to the right. One continuous shot, nothing breaks or appears, no speech."
+  },
+  {
+   "text": "Sand piles up until the slope hits about thirty-two degrees.",
+   "media": "same",
+   "ref": "https://www.britannica.com/science/sand-dune"
+  },
+  {
+   "text": "Then it slides, a tiny avalanche down the slip face.",
+   "media": "video",
+   "ref": "https://www.britannica.com/science/sand-dune",
+   "label": "SLIP FACE@slides",
+   "prompt": "Veo 3.1 Lite. Close view of the steep shaded face of a golden sand dune filling the frame: a tongue of dry sand breaks loose just below the crest and slides down the slope in a small smooth avalanche, the fine sand flowing like liquid, then more little slides follow beside it. Warm side light from the left, crest at the top of the frame. Slow tilt down following the slide. One continuous shot, nothing breaks or appears, no speech.",
+   "point": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "text": "The back wears away, the front grows: the dune moves.",
+   "media": "video",
+   "ref": "https://www.britannica.com/science/sand-dune",
+   "prompt": "Cut from a second clip: the steep shaded slip face with a gentle trickle of sand sliding down."
+  },
+  {
+   "text": "Inside, it's all slanted layers, tilted the way the wind blew.",
+   "media": "video",
+   "ref": "https://www.nps.gov/zion/learn/nature/navajo.htm",
+   "label": "CROSS-BEDDING@layers",
+   "prompt": "Veo 3.1 Lite. A clean vertical cut through the inside of a sand dune filling the frame like a wall of packed golden sand: many thin parallel layers in slightly different tan and gold shades, all tilted diagonally downward toward the right, stacked in sets one above another. The camera slowly pulls back as the sand layers turn into solid red and cream sandstone with the same diagonal layers, becoming a towering cliff like the Navajo Sandstone of Zion National Park under a blue sky. One continuous shot, no speech.",
+   "point": [
+    0.42,
+    0.45
+   ]
+  },
+  {
+   "text": "In Zion, they're cliffs: dunes turned to stone.",
+   "media": "video",
+   "ref": "https://www.nps.gov/zion/learn/nature/navajo.htm",
+   "prompt": "Cut from the layers clip: a towering red and cream sandstone cliff with diagonal cross-bedded layers under a blue sky (Navajo Sandstone)."
+  }
+ ],
+ "caption_short": "A dune moves by taking sand off its back and dropping it on its front. In a sense, it's never the same dune two days running.",
+ "caption": "A sand dune can travel. Measurements in southern Egypt have put some dunes at 20 to 100 meters a year, roughly 65 to 330 feet, and the small ones are the fastest.\n\nWatch the surface on a windy day and you'll see the sand isn't sliding or rolling much. Most grains jump. Each one hops a short way, lands, and knocks other grains forward, a bit like a crowd of tiny bouncing balls. Geologists call it saltation.\n\nThe grains climb the gentle side of the dune. At the top, the far side is so steep that the wind can't follow it down, and the sand drops into the still air there. Once that slope reaches about 32 degrees, any extra sand slides down in small avalanches. That steep side is the slip face. The back of the dune wears away while the front keeps growing, so the whole shape creeps downwind.\n\nIf you could cut a dune open, you'd find it built of slanted layers that lean the way the wind blew. Some ancient deserts kept them. The tall cliffs of Zion National Park are about 180-million-year-old dunes turned to sandstone, still crossed with those diagonal lines.\n\nWhy do you think small dunes move faster than big ones?",
+ "hashtags": [
+  "#SandDunes",
+  "#Desert",
+  "#Geology",
+  "#EarthScience",
+  "#Science"
+ ],
+ "keywords": [
+  "how sand dunes form",
+  "how do sand dunes move",
+  "slip face",
+  "cross bedding",
+  "desert"
+ ],
+ "sources": [
+  {
+   "name": "Britannica, Sand dune",
+   "url": "https://www.britannica.com/science/sand-dune",
+   "quote": "in Al-Khārijah Oasis (the Kharga Depression) in southern Egypt dunes have been reported to move 20 to 100 metres per year, depending on dune size (in general, small dunes move faster than large dunes because their smaller cross-sectional area requires less sand to be transported to reconstitute their form one dune-length downwind)."
+  },
+  {
+   "name": "Britannica, Sand dune",
+   "url": "https://www.britannica.com/science/sand-dune",
+   "quote": "Most of the sand carried by the wind moves as a mass of jumping (saltating) grains; coarser particles move slowly along the surface as creep and are kept in motion partly by the bombardment of the saltating grains."
+  },
+  {
+   "name": "Britannica, Sand dune",
+   "url": "https://www.britannica.com/science/sand-dune",
+   "quote": "As the dune grows, the smooth leeward slope steepens until the wind cannot be deflected down sharply enough to follow it. The wind then separates from the surface leaving a “dead zone” in the lee into which falls the sand brought up the windward slope."
+  },
+  {
+   "name": "Britannica, Sand dune",
+   "url": "https://www.britannica.com/science/sand-dune",
+   "quote": "When this depositional slope is steepened to the angle of repose of dry sand (about 32°), this angle is maintained and the added sand slips down the slope or slip face. When this happens, the dune form is in equilibrium, and the dune moves forward as a whole, sand being eroded from the windward side and deposited on the lee."
+  },
+  {
+   "name": "National Park Service, Zion National Park, Navajo Sandstone",
+   "url": "https://www.nps.gov/zion/learn/nature/navajo.htm",
+   "quote": "The Navajo Sandstone consists of thick layers of cross-bedded sandstone formed by windblown sand dunes in a vast ancient desert."
+  },
+  {
+   "name": "National Park Service, Zion National Park, Navajo Sandstone",
+   "url": "https://www.nps.gov/zion/learn/nature/navajo.htm",
+   "quote": "Diagonal patterns in the Navajo Sandstone are called cross-bedding. Cross-beds are found in modern active sand dunes, but the Navajo Sandstone preserves the history of ancient wind patterns and migrating sand dunes in this vast desert."
+  },
+  {
+   "name": "National Park Service, Zion National Park, Navajo Sandstone",
+   "url": "https://www.nps.gov/zion/learn/nature/navajo.htm",
+   "quote": "Cross-beds dip downward in the direction the winds were blowing"
+  },
+  {
+   "name": "National Park Service, Zion National Park, Navajo Sandstone",
+   "url": "https://www.nps.gov/zion/learn/nature/navajo.htm",
+   "quote": "Early Jurassic ~185-180 million years ago"
+  },
+  {
+   "name": "National Park Service, Zion National Park, Navajo Sandstone",
+   "url": "https://www.nps.gov/zion/learn/nature/navajo.htm",
+   "quote": "In Zion, the Navajo reaches its greatest thickness of over 2,000 feet, and makes up the tall cliffs and slickrock found throughout the park."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b3.png"
+ }
+}

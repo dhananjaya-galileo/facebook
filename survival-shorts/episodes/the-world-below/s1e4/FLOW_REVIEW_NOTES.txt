@@ -1,0 +1,8 @@
+S001 Ruth lookalike in crowd
+S011 Mara wears hero watch
+S028 1940s man looks like hero with teal watch; check S024 S025
+S042 wrapper shows semi-readable word: check
+S066 diagram has text-like squiggles; S072 S073 S075 made without sheets: check
+REDO S072 S073 Mara jacket off-model
+S079 extra man with hero: check
+REDO S074 text NO; REDO S066 scribble text

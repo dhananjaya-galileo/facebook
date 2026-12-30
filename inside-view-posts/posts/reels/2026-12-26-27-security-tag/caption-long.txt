@@ -1,0 +1,17 @@
+That gate by the shop door isn't looking for you. It's waiting for a sliver of metal to answer.
+
+Stores use several kinds of tags. This is a common one: a white plastic strip about as long as a paper clip. In one patented version, the ribbon inside is about 38 mm (1.5 in) long and only about 25 millionths of a meter thick.
+
+The ribbon is made of a metal that changes length very slightly in a magnetic field. The gate sends short magnetic bursts at 58 kHz, exactly the ribbon's own note. Think of pushing a swing at just the right moment.
+
+After each burst the gate stops sending and listens. Ordinary metal has nothing to say. The ribbon keeps vibrating for a moment, and that gives it away.
+
+The stranger part is the second strip, a weak magnet that sets the ribbon's note. The checkout pad demagnetizes it. The ribbon is still in there afterward, just tuned to a note the gate ignores.
+
+You couldn't hear any of it: people hear up to roughly 20 kHz.
+
+The movement, the colors and the glowing waves are exaggerated here so you can see them.
+
+Which everyday object do you think has the purest natural note?
+
+#SecurityTag #Magnetism #Physics #HowThingsWork #Science

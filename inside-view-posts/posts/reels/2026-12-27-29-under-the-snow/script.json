@@ -1,0 +1,131 @@
+{
+ "number": 29,
+ "title": "Inside the Snow During a Winter Storm",
+ "series": "inside view",
+ "trend": "winter storm warnings snow gusts",
+ "hook": "right now",
+ "beats": [
+  {
+   "text": "Right now, something is wide awake under this snowstorm.",
+   "media": "video",
+   "ref": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+   "prompt": "Low close view across the surface of deep fresh snow in a meadow at dusk during a winter storm, snowflakes blowing sideways in the wind, a few dry grass stems sticking out of the snow, dark blurred pine trees behind. The snow surface with the grass stems is in the upper middle of the frame. No animals, no people, no buildings. Nothing is cut open."
+  },
+  {
+   "text": "Look inside the snow. It's mostly air.",
+   "media": "video",
+   "ref": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+   "prompt": "Close cutaway straight down through deep fresh snow, like a clean vertical slice: the windy snow surface at the very top of the frame, below it soft white layers of loose fluffy snow full of tiny dark air gaps, pale blue light coming through. No animals, no ground visible."
+  },
+  {
+   "text": "Tiny ice grains, with air in between.",
+   "media": "video",
+   "ref": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+   "prompt": "Microscope-scale view inside a snow layer: many small clear rounded ice grains and broken snow crystal pieces touching only at small points, wide open empty dark blue air spaces between them, cold blue light. One clear ice grain is large and sharp in the upper middle of the frame. No water drops.",
+   "label": "TRAPPED AIR@grains",
+   "point": [
+    0.4,
+    0.49
+   ]
+  },
+  {
+   "text": "That slows the heat leaking out of the ground.",
+   "media": "video",
+   "ref": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+   "prompt": "Close vertical cutaway of the bottom of a deep snow layer lying over the ground: thick white grainy snow in the upper two thirds, dark brown soil with fine roots and flattened dry yellow grass in the lower third, a soft faint warm amber glow rising from the soil into the lowest snow. No animals, no flames."
+  },
+  {
+   "text": "So the bottom stays around thirty-two degrees. And there's a gap.",
+   "media": "video",
+   "ref": "https://dnr.illinois.gov/education/atoz/winterinillinois/subniveanzone.html",
+   "prompt": "Very low view inside the narrow hidden space between the ground and the bottom of a deep snow layer: a low rough ceiling of sparkling white snow crystals, dry yellow grass stems and small twigs holding the snow up, a floor of flattened brown grass and leaves, soft blue light shining through the snow. An empty low tunnel leads into the distance in the upper middle of the frame. No animals.",
+   "label": "SUBNIVEAN ZONE@bottom",
+   "point": [
+    0.5,
+    0.535
+   ]
+  },
+  {
+   "text": "In that gap, a vole is running its tunnels.",
+   "media": "video",
+   "ref": "https://dnr.illinois.gov/education/atoz/winterinillinois/subniveanzone.html",
+   "prompt": "Very low close view inside a narrow tunnel under deep snow: one small brown meadow vole with a blunt rounded nose, small dark eyes, tiny ears almost hidden in its fur and a short tail, walking toward us on a floor of flattened dry grass, a low ceiling of white snow crystals just above its back, soft blue light through the snow. The vole is in the upper middle of the frame, whole and healthy."
+  },
+  {
+   "text": "They lead to its stored food, and home.",
+   "media": "video",
+   "ref": "https://dnr.illinois.gov/education/atoz/winterinillinois/subniveanzone.html",
+   "prompt": "Very low close view inside a small round chamber under deep snow: one small brown meadow vole with a blunt nose, tiny ears and short tail sitting in a round ball-shaped nest of woven dry yellow grass, a small pile of cut green and yellow grass stems beside it, a ceiling of white snow crystals above, soft blue light. The vole is in the upper middle of the frame, whole and healthy."
+  },
+  {
+   "text": "But snow can't hide the digging.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9682441/",
+   "prompt": "Close vertical cutaway through deep snow: at the lower middle one small brown meadow vole in a narrow tunnel digging with its front paws at the snow, loose snow crystals around its paws, thick white snow above it, and soft faint pale curved ripples rising up through the snow above it toward the surface at the top. The vole is whole and healthy."
+  },
+  {
+   "text": "Above, a great gray owl hovers, listening with its whole face.",
+   "media": "video",
+   "ref": "https://news.ucr.edu/articles/2022/11/30/how-giant-faced-owls-snag-voles-hidden-snow",
+   "prompt": "Close front view of one great gray owl hovering in the air in light snowfall, wings spread wide, looking straight down at the snow: a very large round flat grey face with fine dark rings around two small yellow eyes, a yellow bill, a white bow tie mark under the bill, mottled grey feathers. The round face is in the upper middle of the frame. Nothing is cut open, whole healthy bird, two wings only.",
+   "label": "FACIAL DISC@listening",
+   "point": [
+    0.5,
+    0.39
+   ]
+  },
+  {
+   "text": "Then it drops, through up to two feet of snow.",
+   "media": "video",
+   "ref": "https://news.ucr.edu/articles/2022/11/30/how-giant-faced-owls-snag-voles-hidden-snow",
+   "prompt": "Close side view of one great gray owl dropping straight down into deep fresh snow, wings raised high, feathered legs stretched down and just entering the snow, a spray of white powder snow around it. The owl is in the upper middle of the frame. No other animal, no blood, nothing is cut open, whole healthy bird, two wings and two legs only."
+  },
+  {
+   "text": "The vole's not the only one awake.",
+   "media": "video",
+   "ref": "https://news.ucr.edu/articles/2022/11/30/how-giant-faced-owls-snag-voles-hidden-snow",
+   "prompt": "Close front view of one great gray owl sitting chest-deep in a soft crater of fresh snow, wings half folded, its very large round grey face with fine dark rings and two yellow eyes looking straight at us, snow powder on its feathers, snowfall behind. The face is in the upper middle of the frame. No other animal, no blood, nothing is cut open, whole healthy bird."
+  }
+ ],
+ "caption_short": "A great gray owl can find a vole it can't see, under snow it can't see through. What do you think that sounds like?",
+ "caption": "A winter storm looks like the end of everything outdoors. A few inches down, somebody's going about their evening.\n\nIf you could shrink and slip under the snow, you'd find a low, dim space at ground level, roofed with crystals and held up by grass and twigs. It has a name: the subnivean zone.\n\nIt works like the insulation in a ceiling. Snow is mostly air, and all that still air slows the warmth escaping from the soil. So while the wind howls, the floor stays right around 32°F (0°C).\n\nVoles and mice build tunnels down there, between their nests and the food they've put away. After the thaw, you can sometimes see the trails on the grass.\n\nThe stranger part is the owl. Snow bends sound, so the noise of a digging vole can seem to come from the wrong spot. Researchers at UC Riverside call it an acoustic mirage. A great gray owl gets around it by hovering right overhead, where the bending is smallest, before it drops through as much as two feet (60 cm) of snow.\n\nThe glow and the ripples are drawn in so you can see heat and sound.\n\nWhich animal tracks have you found in the snow where you live?",
+ "hashtags": [
+  "#Subnivean",
+  "#GreatGrayOwl",
+  "#Wildlife",
+  "#Snow",
+  "#Science"
+ ],
+ "keywords": [
+  "winter storm warning",
+  "snow tunnels",
+  "subnivean zone",
+  "vole tunnels in snow",
+  "animals in winter"
+ ],
+ "thumbnail": {
+  "image": "img/b7.png"
+ },
+ "sources": [
+  {
+   "name": "Illinois Department of Natural Resources: The Subnivean Zone",
+   "url": "https://dnr.illinois.gov/education/atoz/winterinillinois/subniveanzone.html",
+   "quote": "This insulated space between the bottom of the snow layer and the top of the frozen ground provides a safe space for small mammals. Leaves and small branches near the ground may hold up the snow, or the snow is warmed by the ground, which creates these small spaces. Heat released from the earth is trapped by the snow, creating a stable temperature right around 32⁰F. Mice, voles and other rodents build tunnels in the subnivean to move around to places where they have cached food and their home. When the snow is gone, you can see the trails they created."
+  },
+  {
+   "name": "National Snow and Ice Data Center: Science of Snow",
+   "url": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+   "quote": "A layer of snow is made up of many tiny ice grains surrounded by air. In addition, snow is a good insulator, similar to the insulation in the ceiling of a house, and thus slows the flow of heat from the warm ground to the cold air above. most of the total volume of a snow layer is made up of air."
+  },
+  {
+   "name": "UC Riverside News: How giant-faced owls snag voles hidden in snow",
+   "url": "https://news.ucr.edu/articles/2022/11/30/how-giant-faced-owls-snag-voles-hidden-snow",
+   "quote": "Hovering over a target helps giant-faced Great Gray owls pinpoint prey hidden beneath as much as two feet of snow. this species hovers just above a target area before dropping straight down and punching through the snow with its talons. A key finding relates to the owls’ broad disc-like face, which they use like radar to find food. snow bends the voles’ sounds, creating an “acoustic mirage,” which could lead owls astray."
+  },
+  {
+   "name": "Clark, Duncan and Dougherty 2022, Proceedings of the Royal Society B",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9682441/",
+   "quote": "As snow is a visual barrier, the owls locate voles by ear alone. Their hunting strategy defeats this mirage because they hover directly over prey, which is the listening position with least refraction and least attenuation. A vole digging under 15 cm of snow produced broadband, pulsed sounds"
+  }
+ ]
+}

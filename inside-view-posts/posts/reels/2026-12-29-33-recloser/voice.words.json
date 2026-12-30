@@ -1,0 +1,472 @@
+[
+ {
+  "word": "Why",
+  "start": 0.0,
+  "end": 0.209
+ },
+ {
+  "word": "do",
+  "start": 0.255,
+  "end": 0.313
+ },
+ {
+  "word": "your",
+  "start": 0.36,
+  "end": 0.464
+ },
+ {
+  "word": "lights",
+  "start": 0.511,
+  "end": 0.755
+ },
+ {
+  "word": "blink",
+  "start": 0.813,
+  "end": 1.08
+ },
+ {
+  "word": "before",
+  "start": 1.161,
+  "end": 1.428
+ },
+ {
+  "word": "the",
+  "start": 1.463,
+  "end": 1.533
+ },
+ {
+  "word": "power",
+  "start": 1.567,
+  "end": 1.823
+ },
+ {
+  "word": "goes",
+  "start": 1.869,
+  "end": 2.043
+ },
+ {
+  "word": "out?",
+  "start": 2.101,
+  "end": 2.531
+ },
+ {
+  "word": "Look",
+  "start": 3.228,
+  "end": 3.437
+ },
+ {
+  "word": "up.",
+  "start": 3.506,
+  "end": 3.831
+ },
+ {
+  "word": "A",
+  "start": 4.11,
+  "end": 4.191
+ },
+ {
+  "word": "branch",
+  "start": 4.272,
+  "end": 4.609
+ },
+ {
+  "word": "just",
+  "start": 4.667,
+  "end": 4.853
+ },
+ {
+  "word": "hit",
+  "start": 4.899,
+  "end": 5.039
+ },
+ {
+  "word": "the",
+  "start": 5.074,
+  "end": 5.143
+ },
+ {
+  "word": "wire.",
+  "start": 5.19,
+  "end": 5.666
+ },
+ {
+  "word": "On",
+  "start": 6.107,
+  "end": 6.246
+ },
+ {
+  "word": "the",
+  "start": 6.281,
+  "end": 6.351
+ },
+ {
+  "word": "pole,",
+  "start": 6.385,
+  "end": 6.861
+ },
+ {
+  "word": "a",
+  "start": 6.954,
+  "end": 7.012
+ },
+ {
+  "word": "switch",
+  "start": 7.105,
+  "end": 7.407
+ },
+ {
+  "word": "called",
+  "start": 7.454,
+  "end": 7.686
+ },
+ {
+  "word": "a",
+  "start": 7.709,
+  "end": 7.732
+ },
+ {
+  "word": "recloser",
+  "start": 7.802,
+  "end": 8.278
+ },
+ {
+  "word": "feels",
+  "start": 8.336,
+  "end": 8.58
+ },
+ {
+  "word": "it.",
+  "start": 8.638,
+  "end": 8.94
+ },
+ {
+  "word": "Inside,",
+  "start": 9.543,
+  "end": 10.252
+ },
+ {
+  "word": "two",
+  "start": 10.461,
+  "end": 10.646
+ },
+ {
+  "word": "metal",
+  "start": 10.728,
+  "end": 10.96
+ },
+ {
+  "word": "contacts",
+  "start": 11.018,
+  "end": 11.552
+ },
+ {
+  "word": "press",
+  "start": 11.622,
+  "end": 11.854
+ },
+ {
+  "word": "together",
+  "start": 11.912,
+  "end": 12.249
+ },
+ {
+  "word": "in",
+  "start": 12.33,
+  "end": 12.411
+ },
+ {
+  "word": "a",
+  "start": 12.446,
+  "end": 12.469
+ },
+ {
+  "word": "vacuum.",
+  "start": 12.516,
+  "end": 13.166
+ },
+ {
+  "word": "They",
+  "start": 13.769,
+  "end": 13.932
+ },
+ {
+  "word": "snap",
+  "start": 13.978,
+  "end": 14.257
+ },
+ {
+  "word": "apart,",
+  "start": 14.315,
+  "end": 14.849
+ },
+ {
+  "word": "but",
+  "start": 14.965,
+  "end": 15.116
+ },
+ {
+  "word": "the",
+  "start": 15.139,
+  "end": 15.209
+ },
+ {
+  "word": "current",
+  "start": 15.255,
+  "end": 15.557
+ },
+ {
+  "word": "won't",
+  "start": 15.603,
+  "end": 15.778
+ },
+ {
+  "word": "let",
+  "start": 15.812,
+  "end": 15.94
+ },
+ {
+  "word": "go.",
+  "start": 15.998,
+  "end": 16.463
+ },
+ {
+  "word": "It",
+  "start": 16.904,
+  "end": 17.043
+ },
+ {
+  "word": "boils",
+  "start": 17.101,
+  "end": 17.426
+ },
+ {
+  "word": "metal",
+  "start": 17.507,
+  "end": 17.74
+ },
+ {
+  "word": "off",
+  "start": 17.798,
+  "end": 17.937
+ },
+ {
+  "word": "them,",
+  "start": 17.983,
+  "end": 18.285
+ },
+ {
+  "word": "and",
+  "start": 18.401,
+  "end": 18.564
+ },
+ {
+  "word": "burns",
+  "start": 18.645,
+  "end": 18.959
+ },
+ {
+  "word": "on",
+  "start": 19.028,
+  "end": 19.168
+ },
+ {
+  "word": "through",
+  "start": 19.203,
+  "end": 19.388
+ },
+ {
+  "word": "the",
+  "start": 19.412,
+  "end": 19.481
+ },
+ {
+  "word": "vapor.",
+  "start": 19.516,
+  "end": 20.073
+ },
+ {
+  "word": "That's",
+  "start": 20.77,
+  "end": 21.025
+ },
+ {
+  "word": "an",
+  "start": 21.06,
+  "end": 21.13
+ },
+ {
+  "word": "arc.",
+  "start": 21.199,
+  "end": 21.71
+ },
+ {
+  "word": "It",
+  "start": 22.151,
+  "end": 22.302
+ },
+ {
+  "word": "dies",
+  "start": 22.36,
+  "end": 22.697
+ },
+ {
+  "word": "when",
+  "start": 22.732,
+  "end": 22.86
+ },
+ {
+  "word": "the",
+  "start": 22.883,
+  "end": 22.953
+ },
+ {
+  "word": "current",
+  "start": 22.987,
+  "end": 23.289
+ },
+ {
+  "word": "next",
+  "start": 23.336,
+  "end": 23.556
+ },
+ {
+  "word": "hits",
+  "start": 23.603,
+  "end": 23.8
+ },
+ {
+  "word": "zero.",
+  "start": 23.835,
+  "end": 24.357
+ },
+ {
+  "word": "Dark",
+  "start": 24.961,
+  "end": 25.251
+ },
+ {
+  "word": "house.",
+  "start": 25.309,
+  "end": 25.89
+ },
+ {
+  "word": "That's",
+  "start": 26.273,
+  "end": 26.54
+ },
+ {
+  "word": "your",
+  "start": 26.575,
+  "end": 26.691
+ },
+ {
+  "word": "blink.",
+  "start": 26.726,
+  "end": 27.213
+ },
+ {
+  "word": "Then",
+  "start": 27.655,
+  "end": 27.829
+ },
+ {
+  "word": "it",
+  "start": 27.875,
+  "end": 27.933
+ },
+ {
+  "word": "closes",
+  "start": 27.968,
+  "end": 28.305
+ },
+ {
+  "word": "again,",
+  "start": 28.34,
+  "end": 28.804
+ },
+ {
+  "word": "to",
+  "start": 28.978,
+  "end": 29.083
+ },
+ {
+  "word": "see",
+  "start": 29.141,
+  "end": 29.28
+ },
+ {
+  "word": "if",
+  "start": 29.315,
+  "end": 29.373
+ },
+ {
+  "word": "the",
+  "start": 29.419,
+  "end": 29.489
+ },
+ {
+  "word": "branch",
+  "start": 29.524,
+  "end": 29.814
+ },
+ {
+  "word": "fell.",
+  "start": 29.86,
+  "end": 30.313
+ },
+ {
+  "word": "If",
+  "start": 30.824,
+  "end": 30.975
+ },
+ {
+  "word": "not,",
+  "start": 31.045,
+  "end": 31.451
+ },
+ {
+  "word": "a",
+  "start": 31.579,
+  "end": 31.637
+ },
+ {
+  "word": "few",
+  "start": 31.73,
+  "end": 31.892
+ },
+ {
+  "word": "tries",
+  "start": 31.95,
+  "end": 32.229
+ },
+ {
+  "word": "later,",
+  "start": 32.287,
+  "end": 32.763
+ },
+ {
+  "word": "it",
+  "start": 33.204,
+  "end": 33.332
+ },
+ {
+  "word": "gives",
+  "start": 33.378,
+  "end": 33.599
+ },
+ {
+  "word": "up.",
+  "start": 33.669,
+  "end": 34.005
+ },
+ {
+  "word": "Flashlight",
+  "start": 34.516,
+  "end": 35.05
+ },
+ {
+  "word": "time.",
+  "start": 35.085,
+  "end": 35.712
+ }
+]

@@ -1,0 +1,136 @@
+{
+ "number": 183,
+ "title": "The Telegraph That Ran on the Sun",
+ "length": 38,
+ "series": "science or fiction",
+ "rotation": true,
+ "topic": "space",
+ "space": true,
+ "hook": "question",
+ "beats": [
+  {
+   "text": "How did a telegraph run with its batteries unplugged?",
+   "media": "video",
+   "sfx": "zap@batteries",
+   "ref": "https://en.wikipedia.org/wiki/Carrington_Event",
+   "prompt": "One continuous slow push-in, already moving in the first instant: extreme close-up of a brass 1850s Morse telegraph key and sounder on a dark worn wooden desk, its small brass lever tapping up and down quickly by itself, a tiny blue-white spark at the contact with each tap. Beside it lie two loose cloth-covered copper wires, disconnected. Through a dark window behind, a deep red glow in the night sky. Nobody in the room. No text, no speech."
+  },
+  {
+   "text": "In eighteen fifty-nine, Boston talked to Portland for two hours.",
+   "media": "image",
+   "ref": "https://en.wikipedia.org/wiki/Carrington_Event",
+   "prompt": "A telegraph operator in 1859, a man in a waistcoat, white shirt and sleeve garters, seen from the side, leaning in amazement over a brass Morse telegraph key by the light of one oil lamp, deep red light from the night sky falling through a tall window on his face, natural hands."
+  },
+  {
+   "text": "Science or fiction?",
+   "media": "image",
+   "ref": "https://en.wikipedia.org/wiki/Telegraphy",
+   "prompt": "A row of 1850s glass telegraph battery jars with copper and zinc plates in blue liquid on a dusty wooden shelf, their cloth-covered copper wires unhooked and hanging loose, dim deep red light from a window, dark room, no people."
+  },
+  {
+   "text": "Science. The night glowed so bright, gold miners got up for breakfast.",
+   "media": "image",
+   "ref": "https://sciencehistory.org/stories/magazine/that-time-demons-possessed-the-telegraph",
+   "prompt": "1859 Rocky Mountains gold miners' camp at night: a few bearded miners in wool shirts and braces crouch around a campfire with a coffee pot and an iron pan, white canvas tents behind them, the whole sky above blazing with vivid crimson and green northern lights, so bright that the mountains and faces are lit."
+  },
+  {
+   "text": "Northern lights reached Cuba.",
+   "media": "image",
+   "sfx": "sparkle@lights",
+   "ref": "https://science.nasa.gov/science-news/science-at-nasa/2014/23jul_superstorm/",
+   "prompt": "Tropical Caribbean beach at night with tall leaning palm trees as black silhouettes, calm sea, the entire sky glowing with deep blood-red aurora with faint vertical rays, reflected in the water, no buildings, no people."
+  },
+  {
+   "text": "Telegraph lines threw sparks, and some offices caught fire.",
+   "media": "image",
+   "ref": "https://science.nasa.gov/science-news/science-at-nasa/2014/23jul_superstorm/",
+   "prompt": "A row of simple 1850s wooden telegraph poles with a single wire each on glass insulators, crossing a dark prairie at night, bright orange sparks showering from one pole's insulator, a small wooden telegraph office behind with orange flames in its window, dark red sky."
+  },
+  {
+   "text": "The power was coming from ninety-three million miles away.",
+   "media": "image",
+   "ref": "https://science.nasa.gov/sun/facts/",
+   "prompt": "The Sun alone in black space seen from very far away, a small brilliant white-gold disk with a soft glow, and in the foreground the dark curved edge of the night side of Earth with a thin blue atmosphere line and a crimson aurora ring, vast empty darkness between them."
+  },
+  {
+   "text": "A giant eruption on the Sun had shaken Earth's magnetic field.",
+   "media": "video",
+   "sfx": "explosion@eruption",
+   "ref": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001953",
+   "prompt": "One continuous shot: the edge of the huge boiling orange-red Sun fills the lower half of the frame against black space, and an enormous glowing arch of orange plasma rises smoothly and swiftly from its edge and streams outward into the darkness, bright and detailed like NASA solar observatory footage. The camera pulls back slowly. No planets, no smoke, no text, no speech."
+  },
+  {
+   "text": "That pushed electricity through the ground, into the wires.",
+   "media": "image",
+   "ref": "https://sciencehistory.org/stories/magazine/that-time-demons-possessed-the-telegraph",
+   "prompt": "Low close-up at ground level at night: a thick bare copper grounding wire running from a wooden telegraph pole down into dark wet earth, delicate blue-white electric filaments glowing along the wire and spreading like thin roots through the soil in a cutaway view, red aurora sky behind."
+  },
+  {
+   "text": "In twenty twelve, the Sun did it again.",
+   "media": "image",
+   "sfx": "impact@again",
+   "ref": "https://science.nasa.gov/science-news/science-at-nasa/2014/23jul_superstorm/",
+   "prompt": "A small NASA STEREO-like spacecraft, a compact gold box body with two flat blue rectangular solar panels, tiny in black space, facing an immense approaching wall of glowing orange and pink solar plasma cloud that fills the background."
+  },
+  {
+   "text": "It missed us by about a week.",
+   "media": "image",
+   "ref": "https://science.nasa.gov/science-news/science-at-nasa/2014/23jul_superstorm/",
+   "prompt": "Earth from space at night with golden city lights of North America sparkling, calm and small in black space, while far off to the right side a huge faint orange cloud of solar plasma sweeps past without touching it."
+  }
+ ],
+ "thumbnail": {
+  "kicker": "In 1859 they pulled the",
+  "title": "PLUG",
+  "sub": "and the telegraph kept talking",
+  "prompt": "Dramatic close-up of a brass 1850s Morse telegraph key and sounder on a dark worn wooden desk, polished brass gleaming, a small bright blue spark at its contact, clear sharp edges, dark background with a deep crimson aurora glow"
+ },
+ "caption": "\"Mine is disconnected,\" the Boston operator tapped out. The man in Portland, Maine, read every word.\n\nIt was September 1859. With no batteries on the line, the two of them carried on for about two hours, and Portland said it worked better that way.\n\nThe day before, English astronomer Richard Carrington had been sketching sunspots when a patch of the Sun flared brilliant white. Within a day, a blast of solar material was hammering Earth's magnetic field.\n\nMove a magnet near a wire and you get electricity. Now make the magnet a planet, and the wire long enough to join two cities. That's what fed the telegraphs, and at some stations it set the place alight.\n\nMeanwhile the sky put on a show. In Boston people read newspapers by the aurora. In South Carolina, masons began laying bricks, then noticed the time and went back to bed.\n\nIt gets closer to home. In July 2012 a storm that may have been just as strong crossed Earth's path, NASA reports. We were about a week away from that spot.\n\nThe same storm that once ran a telegraph for free could switch off a modern city.\n\nScientists have found traces of solar storms that may have been far bigger, over 1,000 years ago. Where was the evidence hiding?",
+ "caption_short": "In 1859 the Sun sent us free electricity, and all we had to plug in was the telegraph. What would it find plugged in tonight? ☀️",
+ "hashtags": [
+  "#CarringtonEvent",
+  "#SolarStorm",
+  "#Astronomy",
+  "#Telegraph",
+  "#SpaceHistory"
+ ],
+ "keywords": [
+  "carrington event",
+  "carrington event today",
+  "carrington event 1859",
+  "solar flare",
+  "northern lights"
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia, quoting the Boston Evening Traveler, 1859: the conversation",
+   "url": "https://en.wikipedia.org/wiki/Carrington_Event",
+   "quote": "Boston: \"Mine is disconnected, and we are working with the auroral current. How do you receive my writing?\" Portland: \"Better than with our batteries on...\" The conversation was carried on for around two hours using no battery power and working solely with the current induced by the aurora"
+  },
+  {
+   "name": "Science History Institute: batteries, two hours, miners, Boston newspapers, magnetic field and ground currents",
+   "url": "https://sciencehistory.org/stories/magazine/that-time-demons-possessed-the-telegraph",
+   "quote": "In the northeast United States, people could read newspapers outdoors well past midnight. In the Rocky Mountains, the bright sky set birds to chirping, and dozens of grumbling gold miners rolled out of bed and started making breakfast, assuming it was dawn... Operators discovered they could disconnect their machines from their batteries and still send messages. One pair in Boston and Maine held a two-hour conversation with no power source... the squashing of the magnetic field will induce electric currents within Earth, causing electricity to build up in the ground. That buildup explains why telegraph systems went haywire in 1859. Electricity from the ground rushed up through poorly grounded equipment"
+  },
+  {
+   "name": "History.com: Carrington, white light, masons, sparks, Boston",
+   "url": "https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event",
+   "quote": "On the morning of September 1, 1859, amateur astronomer Richard Carrington... \"two patches of intensely bright and white light\" erupting from the sunspots... In Abbeville, South Carolina, masons awoke and began to lay bricks at their job site until they realized the hour and returned to bed... They could unplug their batteries and still transmit messages to Portland, Maine... In Boston, some even caught up on their reading, taking advantage of the celestial fire to peruse the local newspapers."
+  },
+  {
+   "name": "NASA: Cuba, sparks, fires, 2012 near miss, one week, blackouts",
+   "url": "https://science.nasa.gov/science-news/science-at-nasa/2014/23jul_superstorm/",
+   "quote": "Intense geomagnetic storms ignited Northern Lights as far south as Cuba and caused global telegraph lines to spark, setting fire to some telegraph offices... a powerful coronal mass ejection (CME) tore through Earth orbit on July 23, 2012. Fortunately Earth wasn't there. Instead, the storm cloud hit the STEREO-A spacecraft... \"If the eruption had occurred only one week earlier, Earth would have been in the line of fire... In my view the July 2012 storm was in all respects at least as strong as the 1859 Carrington event\"... could cause widespread power blackouts"
+  },
+  {
+   "name": "NASA: distance to the Sun",
+   "url": "https://science.nasa.gov/sun/facts/",
+   "quote": "The Sun is about 93 million miles (150 million kilometers) from Earth."
+  },
+  {
+   "name": "Science History Institute: quiz answer (in the rings of ancient cedar trees)",
+   "url": "https://sciencehistory.org/stories/magazine/that-time-demons-possessed-the-telegraph",
+   "quote": "And when she started going through her 1,900-year-old cedar, millimeter by millimeter, she noticed something strange—a spike of carbon-14 in certain years. One occurred in 774 CE, another in 993 CE... Scientists don't know exactly what caused these events, but solar storms are a leading candidate... the Miyake events of 774 and 993 were five times bigger than even that."
+  }
+ ]
+}

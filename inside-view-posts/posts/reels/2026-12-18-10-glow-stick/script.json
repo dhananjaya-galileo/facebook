@@ -1,0 +1,141 @@
+{
+ "number": 10,
+ "title": "Inside a Glow Stick as It Snaps",
+ "series": "inside view",
+ "topic": "chemical reactions",
+ "hook": "try it",
+ "beats": [
+  {
+   "text": "Snap a glow stick. That crack is real glass breaking.",
+   "media": "video",
+   "ref": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks",
+   "prompt": "Veo 3.1 Lite. Extreme close-up of a clear plastic glow stick tube held sideways by two hands at the edges of the frame, filled with clear pale liquid, with a thin sealed glass ampoule floating inside it. The hands bend the tube gently, the glass ampoule inside cracks, and bright green light spreads through the liquid from the crack. The plastic tube stays whole. Dark background. Slow push-in. One continuous shot, no speech."
+  },
+  {
+   "text": "It was keeping two liquids apart.",
+   "media": "same",
+   "ref": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks"
+  },
+  {
+   "text": "In a typical stick, the glass holds weak hydrogen peroxide.",
+   "media": "video",
+   "ref": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks",
+   "label": "HYDROGEN PEROXIDE@peroxide",
+   "prompt": "Veo 3.1 Lite. Macro view inside a clear plastic tube: a thin sealed glass ampoule full of clear water-like liquid with one small air bubble lies across the upper half of the frame, surrounded by pale yellowish oily liquid. Unbroken, calm, glistening reflections, dark background. The bubble drifts slowly and the camera glides along the glass into the surrounding liquid. One continuous shot, nothing breaks apart or appears, no speech.",
+   "point": [
+    0.71,
+    0.315
+   ]
+  },
+  {
+   "text": "Around it waits a dye and a chemical called an oxalate ester.",
+   "media": "same",
+   "ref": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks"
+  },
+  {
+   "text": "They mix, and an unstable molecule forms, then falls apart.",
+   "media": "video",
+   "ref": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/",
+   "prompt": "Veo 3.1 Lite. Molecular-scale view in dark liquid: glossy ball-shaped molecules drift slowly, and in the upper half one small compact square-shaped cluster made of two grey and four red balls trembles, then separates gently into two small straight three-ball molecules, each one grey ball between two red balls, with a soft warm glow passing to a larger flat ring-shaped molecule nearby. Slow push-in. No explosion, no sparks, one continuous shot, no speech."
+  },
+  {
+   "text": "It hands its energy to the dye.",
+   "media": "same",
+   "ref": "https://edu.rsc.org/exhibition-chemistry/the-glow-stick-reaction/3010386.article"
+  },
+  {
+   "text": "The dye's electrons jump up, then drop back, and out comes light.",
+   "media": "video",
+   "ref": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks",
+   "label": "DYE MOLECULE@dye's",
+   "prompt": "Veo 3.1 Lite. Molecular-scale view in dark liquid: one large flat molecule made of joined six-sided rings of glossy dark grey balls floats in the upper half of the frame, and it brightens softly and gives off smooth pulses of green light that spread into the liquid, while similar molecules around it light up one after another. Slow orbit. No explosion, no sparks. One continuous shot, nothing breaks apart or appears, no speech.",
+   "point": [
+    0.45,
+    0.36
+   ]
+  },
+  {
+   "text": "Change the dye, and you change the color.",
+   "media": "video",
+   "ref": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/",
+   "prompt": "Cut from the dye clip, running backwards, with its green light recoloured to blue."
+  },
+  {
+   "text": "Put the stick in ice water and it dims.",
+   "media": "video",
+   "ref": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks",
+   "prompt": "Veo 3.1 Lite. Close-up of a glowing green glow stick standing in a clear glass of ice water, ice cubes around it, tiny bubbles on the plastic, dark background. The green light slowly fades to a dimmer glow in the cold water. Slow push-in toward the stick in the upper half of the frame. One continuous shot, nothing breaks apart or appears, no speech."
+  },
+  {
+   "text": "Same chemistry, just slower. And it glows longer.",
+   "media": "same",
+   "ref": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/"
+  }
+ ],
+ "caption_short": "A glow stick in ice water isn't broken. Its chemistry has slowed down, so it gives off less light for longer.",
+ "caption": "That snap when you bend a glow stick is glass. A thin sealed tube is hidden inside the plastic one, and it has a single job: keeping two liquids apart until you want light.\n\nIn a typical stick, the glass holds weak hydrogen peroxide. Around it sits a fluorescent dye and a compound called a phenyl oxalate ester. Once they meet, they build an unstable molecule that soon falls apart into carbon dioxide and passes its energy on to the dye.\n\nThe dye can't hold on to it. Its electrons jump to a higher level, drop back, and the difference leaves as light. It's a bit like tossing a ball up and getting a flash each time it lands.\n\nThe stranger part is that the main chemicals don't choose the color. The dye does. One gives blue, another green, another orange.\n\nCold slows the whole thing down, so a chilled stick is dimmer but lasts longer.\n\nKeep the stick whole. The liquid shouldn't touch skin or be swallowed.\n\nThe molecules are simplified and colored so you can see them.\n\nWhy do you think a glow stick can never be switched off and on again?",
+ "hashtags": [
+  "#GlowStick",
+  "#Chemiluminescence",
+  "#Chemistry",
+  "#ChemicalReaction",
+  "#Science"
+ ],
+ "keywords": [
+  "how do glow sticks work",
+  "what is in glow sticks",
+  "glow stick science",
+  "chemiluminescence",
+  "chemistry"
+ ],
+ "sources": [
+  {
+   "name": "University of Washington, Department of Chemistry, Kinetics of Light Sticks",
+   "url": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks",
+   "quote": "The thin glass ampule in the lightstick contains dilute hydrogen peroxide. The ampule is surrounded by a solution containing a phenyl oxalate ester and a fluorescent dye."
+  },
+  {
+   "name": "University of Washington, Department of Chemistry, Kinetics of Light Sticks",
+   "url": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks",
+   "quote": "During the course of the reaction, an intermediate is produced which transfers energy to the fluorescent dye molecule. When the dye molecule absorbs energy, the energy is used to raise electrons to an excited state. When the dye molecule returns to the ground state light is emitted."
+  },
+  {
+   "name": "University of Washington, Department of Chemistry, Kinetics of Light Sticks",
+   "url": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks",
+   "quote": "In this demonstration the lightstick glows less brightly in ice water because in a given time period, fewer reactant molecules are colliding with sufficient energy to form the products."
+  },
+  {
+   "name": "Temple University, Temple Chemistry Demonstrated, Chemiluminescence",
+   "url": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/",
+   "quote": "Glow sticks emit light when the fragile glass container inside breaks, mixing the two chemicals together."
+  },
+  {
+   "name": "Temple University, Temple Chemistry Demonstrated, Chemiluminescence",
+   "url": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/",
+   "quote": "When mixed, the peroxide oxidizes the ester, resulting in phenol and an unstable peroxyacid ester (1,2-dioxetanedione). The peroxyacid decomposes to carbon dioxide, releasing energy that excites the dye, which then relaxes by emitting a photon."
+  },
+  {
+   "name": "Temple University, Temple Chemistry Demonstrated, Chemiluminescence",
+   "url": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/",
+   "quote": "The emitted light’s wavelength—and thus its color—depends on the dye’s structure."
+  },
+  {
+   "name": "Temple University, Temple Chemistry Demonstrated, Chemiluminescence",
+   "url": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/",
+   "quote": "Cooling slows the reaction, extending the glow time but dimming the light."
+  },
+  {
+   "name": "Temple University, Temple Chemistry Demonstrated, Chemiluminescence",
+   "url": "https://sites.temple.edu/chemdemo/2024/10/24/chemiluminescence/",
+   "quote": "It is advisable to keep the mixture away from skin and prevent accidental ingestion if the glow stick case splits or breaks."
+  },
+  {
+   "name": "Royal Society of Chemistry, The glow stick reaction",
+   "url": "https://edu.rsc.org/exhibition-chemistry/the-glow-stick-reaction/3010386.article",
+   "quote": "The glow stick reaction: the oxidation product 1,2-dioxetanedione rapidly decomposes to form electronically excited CO 2 – a fluorescent dye can capture this energy and release it in the form of visible light"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b1.png"
+ }
+}

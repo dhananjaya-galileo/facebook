@@ -1,0 +1,140 @@
+{
+ "number": 33,
+ "title": "Inside the Switch That Blinks Your Lights",
+ "series": "inside view",
+ "trend": "national grid power outage",
+ "hook": "question",
+ "beats": [
+  {
+   "text": "Why do your lights blink before the power goes out?",
+   "media": "video",
+   "ref": "https://opendss.epri.com/Recloser.html",
+   "prompt": "Close view of one warm glowing glass light bulb with a visible filament hanging in a cosy dark living room, rain running down the window behind it, stormy blue dusk outside. The bulb is large in the upper middle of the frame. Nothing is cut open."
+  },
+  {
+   "text": "Look up. A branch just hit the wire.",
+   "media": "video",
+   "ref": "https://opendss.epri.com/Recloser.html",
+   "prompt": "Very close view of one wet bare tree branch pressed against one thick bare overhead power line wire in heavy rain and wind, stormy blue dusk sky behind, water drops on the wire. The spot where branch and wire touch is in the upper middle of the frame. No sparks, no fire, nothing is cut open."
+  },
+  {
+   "text": "On the pole, a switch called a recloser feels it.",
+   "media": "video",
+   "ref": "https://www.google.com/search?udm=2&q=pole+mounted+vacuum+recloser+three+phase",
+   "prompt": "Close low view of electrical equipment mounted near the top of one wooden utility pole in the rain: one grey steel box with three upright grey ribbed insulator columns standing in a row on top of it, a black cable joined to the metal cap of each column, stormy blue dusk sky behind. The three columns are large in the upper middle of the frame. Nothing is cut open.",
+   "label": "RECLOSER@recloser",
+   "point": [
+    0.53,
+    0.43
+   ]
+  },
+  {
+   "text": "Inside, two metal contacts press together in a vacuum.",
+   "media": "video",
+   "ref": "https://library.e.abb.com/public/c89ae1712aab6339c1256ef4004d9393/32-36%20ENG%209903.pdf",
+   "prompt": "Macro cutaway of a vacuum switch tube cut open lengthwise: thick white ceramic wall on the left and right, a smooth thin steel shield sleeve inside it, one thick upright copper rod from above and one from below, each ending in one wide flat round metal disc. The two metal discs press flat against each other in the exact middle with no gap. Steel accordion bellows around the lower rod near the bottom. Clear dark empty space around the discs. The two discs are large in the upper middle of the frame.",
+   "label": "CONTACTS@contacts",
+   "point": [
+    0.36,
+    0.385
+   ]
+  },
+  {
+   "text": "They snap apart, but the current won't let go.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US7781694B2/en",
+   "prompt": "Macro cutaway of a vacuum switch tube cut open lengthwise: thick white ceramic wall on the left and right, a smooth thin steel shield sleeve inside it, one thick upright copper rod from above and one from below, each ending in one wide flat round metal disc. The two metal discs are separated by a narrow gap, and a bright violet-white glowing electric arc fills the gap between them. The gap is in the upper middle of the frame."
+  },
+  {
+   "text": "It boils metal off them, and burns on through the vapor.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US7781694B2/en",
+   "prompt": "Extreme macro of the narrow gap between two wide flat round metal discs in darkness, the upper disc above and the lower disc below, tiny white-hot glowing spots on the lower metal surface, a soft violet and copper-coloured glowing metal vapour filling the gap. The gap is in the upper middle of the frame.",
+   "label": "METAL VAPOR@metal",
+   "point": [
+    0.34,
+    0.5
+   ]
+  },
+  {
+   "text": "That's an arc. It dies when the current next hits zero.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US7781694B2/en",
+   "prompt": "Extreme macro of the narrow gap between two wide flat round metal discs, the last faint violet glow fading in the gap, the metal surfaces warm copper and grey with a few tiny pits, clear dark empty space around them. The gap is in the upper middle of the frame."
+  },
+  {
+   "text": "Dark house. That's your blink.",
+   "media": "video",
+   "ref": "https://opendss.epri.com/Recloser.html",
+   "prompt": "Close view of one glass light bulb, switched off and dark, only a thin dull orange filament still faintly warm, hanging in a dark living room, rain running down the window behind it, stormy blue dusk outside. The bulb is large in the upper middle of the frame. Nothing is cut open."
+  },
+  {
+   "text": "Then it closes again, to see if the branch fell.",
+   "media": "video",
+   "ref": "https://library.e.abb.com/public/18880a2e3397635bc12579e500398594/DAHandbook_Section_08p14_Automatic_Reclosing_757294_ENa.pdf",
+   "prompt": "Macro cutaway of a vacuum switch tube cut open lengthwise: thick white ceramic wall on the left and right, a smooth thin steel shield sleeve inside it, one thick upright copper rod from above and one from below, each ending in one wide flat round metal disc. The two metal discs have come back together and touch flat in the exact middle, no gap, no glow, soft warm light on the copper. The two discs are large in the upper middle of the frame."
+  },
+  {
+   "text": "If not, a few tries later, it gives up. Flashlight time.",
+   "media": "video",
+   "ref": "https://library.e.abb.com/public/18880a2e3397635bc12579e500398594/DAHandbook_Section_08p14_Automatic_Reclosing_757294_ENa.pdf",
+   "prompt": "Close view of a dark living room at night during a power cut, one switched-on metal flashlight standing on a wooden table and shining a strong white beam upward past an unlit glass light bulb hanging above, rain on the window behind. The bright beam and bulb are in the upper middle of the frame. No people, nothing is cut open."
+  }
+ ],
+ "caption_short": "A blink isn't the grid failing. It's the grid checking whether the problem went away by itself. How many blinks before you reach for the flashlight?",
+ "caption": "Searches for power outages are climbing in the U.S. today, so here's what happens just before the dark.\n\nYou see a blink. Maybe two, and then nothing. Often that's a recloser, a switch that can cut the line by itself and then join it again.\n\nWhy try again at all? Because most trouble on overhead lines, about 60 to 80 percent, is over in seconds: a branch brushes the wire and drops. Think of someone knocking, waiting, and knocking once more before walking away.\n\nThe stranger part is inside. Pull two live contacts apart and the current keeps flowing, through metal boiled off their own surfaces. In a vacuum there's almost nothing else to feed it, so when the alternating current next passes zero, the vapor settles back onto the metal and the glow is gone.\n\nSome reclosers use oil instead of vacuum, and the number of tries depends on the utility. The light and the gap are drawn larger than life.\n\nIf a line is on the ground, treat it as live, even if it looks dead. Stay at least 35 feet (about 11 meters) away and call 911.\n\nHere's one to think about: why would the same arc be harder to put out in ordinary air?",
+ "hashtags": [
+  "#PowerOutage",
+  "#Recloser",
+  "#ElectricalEngineering",
+  "#HowThingsWork",
+  "#Science"
+ ],
+ "keywords": [
+  "power outage",
+  "why do lights flicker",
+  "blackout",
+  "lights flickering",
+  "circuit breaker"
+ ],
+ "thumbnail": {
+  "image": "img/b5.png"
+ },
+ "sources": [
+  {
+   "name": "EPRI OpenDSS documentation: Recloser",
+   "url": "https://opendss.epri.com/Recloser.html",
+   "quote": "A recloser is a self-controlled device for automatically interrupting and reclosing an AC circuit, with a predetermined sequence of opening and reclosing. The interrupting medium of a recloser is most commonly vacuum or oil. Automatic reclosing is motivated by the fact that about 60-80% of all overhead distribution faults are temporary and last only a few cycles or a few seconds. For example, a branch may blow against a circuit and then fall to the ground."
+  },
+  {
+   "name": "ABB Distribution Automation Handbook, 8.14 Automatic Reclosing",
+   "url": "https://library.e.abb.com/public/18880a2e3397635bc12579e500398594/DAHandbook_Section_08p14_Automatic_Reclosing_757294_ENa.pdf",
+   "quote": "If after the closing of the circuit breaker the fault has disappeared, the AR-shot was successful. But if the fault still persists, the circuit breaker will be tripped again, and a new AR-shot will be made. If the fault is eventually a permanent one and all the allowed AR-shots have been performed, the circuit breaker will be tripped one last time, ending the automatic reclosing"
+  },
+  {
+   "name": "US Patent 7,781,694: Vacuum fault interrupter (how the arc behaves)",
+   "url": "https://patents.google.com/patent/US7781694B2/en",
+   "quote": "the electrical contacts 101 and 102 will arc until the next time the current is substantially zero. The arc consists of metal vapor, commonly called a \"plasma,\" that is boiled off of the surface of each electrical contact. Most of the metal vapor from each electrical contact 101, 102 deposits on the other electrical contact"
+  },
+  {
+   "name": "US Patent 5,793,008 (Eaton): Vacuum interrupter",
+   "url": "https://patents.google.com/patent/US5793008A/en",
+   "quote": "An electric arc is drawn between the contacts when the contacts are separated while current is flowing. Although a vacuum interrupter normally has a very low internal gas pressure, the arc burns in metal vapor evaporated from local hot spots on the surfaces of the contacts as the arc is drawn. In a successful interruption, as the arc current drops to zero, metal vapor evaporation from the contact surfaces decreases and finally stops."
+  },
+  {
+   "name": "ABB Review 3/1999: vacuum interrupters (sectional view)",
+   "url": "https://library.e.abb.com/public/c89ae1712aab6339c1256ef4004d9393/32-36%20ENG%209903.pdf",
+   "quote": "Sectional view of the VS vacuum interrupter 1 Vacuum (≤10E-7 mbar) 2 Al2O3 ceramic 3 OFHC copper"
+  },
+  {
+   "name": "Rappahannock Electric Cooperative: Power Blinks Explained",
+   "url": "https://www.myrec.coop/power-blinks-explained-why-flicker-often-means-grid-working",
+   "quote": "If the recloser still can't clear the issue after a few tries, it will stay off to protect the system until crews can fix the cause."
+  },
+  {
+   "name": "Electrical Safety Foundation International: downed lines",
+   "url": "https://www.esfi.org/downed-power-line-safety-always-assume-downed-lines-are-live/",
+   "quote": "Downed power lines can energize the ground up to 35 feet away. Even more in wet conditions. ALWAYS assume a downed power line is live and avoid going near it or anything in contact with it. If you see a downed line call 911"
+  }
+ ]
+}

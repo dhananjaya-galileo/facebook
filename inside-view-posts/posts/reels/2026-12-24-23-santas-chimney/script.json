@@ -1,0 +1,120 @@
+{
+ "number": 23,
+ "title": "Inside the Chimney Santa Comes Down",
+ "series": "inside view",
+ "trend": "santa tracker",
+ "hook": "contradiction",
+ "beats": [
+  {
+   "text": "Santa comes down the one place where everything goes up.",
+   "media": "video",
+   "ref": "https://web.mit.edu/parmstr/Public/NRCan/CanBldgDigests/cbd217_e.html",
+   "prompt": "Night on a snowy rooftop, very close: Santa Claus in a red suit with white fur trim, seen from behind and the side, leaning over the open top of a wide red-brick chimney and peering down into it, warm orange light glowing up from inside the chimney onto his white beard, a thin wisp of pale smoke rising past him, snow on the bricks, deep blue night sky. The chimney opening sits in the middle of the frame. Nothing is cut open."
+  },
+  {
+   "text": "Look inside the chimney. This is called the flue.",
+   "media": "video",
+   "ref": "https://web.mit.edu/parmstr/Public/NRCan/CanBldgDigests/cbd217_e.html",
+   "prompt": "View straight down the inside of a tall square chimney flue from its top: four walls of smooth terracotta clay tiles stacked in sections with thin mortar joints, lightly darkened with soot, going far down to a small bright orange fire glowing at the bottom, warm light on the walls. No ladder, no people.",
+   "label": "FLUE@chimney",
+   "point": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "text": "The fire fills it with hot gas, thinner than cold air.",
+   "media": "video",
+   "ref": "https://web.mit.edu/parmstr/Public/NRCan/CanBldgDigests/cbd217_e.html",
+   "prompt": "Clean cutaway model of a brick fireplace seen from the front and cut open from the hearth up: a small wood fire on logs in the firebox at the bottom, above it the opening narrows into a square clay-lined flue inside thick red brick, and the flue is filled with softly glowing amber see-through hot gas with fine sparse specks. The narrow part and the flue sit in the upper middle of the frame."
+  },
+  {
+   "text": "Thinner means lighter, so the whole column rises.",
+   "media": "video",
+   "ref": "https://woodheat.org/how-chimneys-work.html",
+   "prompt": "Clean cutaway model of a tall red-brick chimney on a snowy house at night, cut open along its full height: inside runs one long straight clay-lined flue filled from bottom to top with a glowing amber column of hot gas, cold blue night air and fine snow on both sides outside, a small fire at the very bottom. The column fills the middle of the frame from top to bottom."
+  },
+  {
+   "text": "And down here, the pressure drops a little.",
+   "media": "video",
+   "ref": "https://web.mit.edu/parmstr/Public/NRCan/CanBldgDigests/cbd217_e.html",
+   "prompt": "Inside a brick fireplace just above the flames, looking up into the narrow dark throat where the sooty firebrick walls close in and lead into the flue: glowing amber wisps of hot gas are stretched upward into the opening, the tips of the flames leaning up toward it."
+  },
+  {
+   "text": "So your room pushes air in, right past the logs.",
+   "media": "video",
+   "ref": "https://woodheat.org/how-chimneys-work.html",
+   "prompt": "Very close side view at hearth level of a small wood fire on glowing logs in a brick fireplace: a stream of fine pale blue glowing specks of cool room air flows in low from the left, along the hearth and between the burning logs, turning amber as it bends upward into the flames."
+  },
+  {
+   "text": "That steady pull has a name: draft.",
+   "media": "video",
+   "ref": "https://woodheat.org/how-chimneys-work.html",
+   "prompt": "Inside a square terracotta clay flue looking up from low down: a smooth fast stream of amber glowing specks and thin see-through wisps rushes straight up the middle toward a small far square of dark blue night sky, sooty tile walls with thin mortar joints on all four sides.",
+   "label": "DRAFT@pull",
+   "point": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "text": "It feeds the fire and carries the smoke outside.",
+   "media": "video",
+   "ref": "https://woodheat.org/how-chimneys-work.html",
+   "prompt": "Very close view of the open top of a red-brick chimney with a square clay flue tile rising out of it, at night, thin pale grey smoke lit warm orange from below streaming out of the flue and up into a deep blue sky, a little snow on the bricks. Nobody there. Nothing is cut open."
+  },
+  {
+   "text": "Some smoke hits the cool walls and sticks. That's creosote, and it burns.",
+   "media": "video",
+   "ref": "https://web.mit.edu/parmstr/Public/NRCan/CanBldgDigests/cbd217_e.html",
+   "prompt": "Extreme macro of the inner wall of a terracotta chimney flue: a thick shiny black tar-like layer with glossy drips and small bubbles coats the orange clay, thin pale smoke drifts past and touches it, warm light from below.",
+   "label": "CREOSOTE@creosote",
+   "point": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "text": "Colder night, stronger pull. Good luck, Santa.",
+   "media": "video",
+   "ref": "https://woodheat.org/how-chimneys-work.html",
+   "prompt": "Night on a snowy rooftop, close: Santa Claus in a red suit with white fur trim sits on the rim of a wide red-brick chimney with his black boots inside the opening, looking down into it, warm orange light from inside glowing on his face and white beard, thin wisps of pale smoke rising around him, falling snow, deep blue sky. Nothing is cut open."
+  }
+ ],
+ "caption_short": "A lit fireplace is quietly pulling air out of the room and sending it up the chimney. So where does the replacement air come from?",
+ "caption": "Santa's route tonight has a traffic problem. Everything else in that chimney is heading the other way.\n\nLight a fire and the flue, the channel inside the chimney, fills with hot gas. Hot gas is less dense than the cold air outside, so it rises, and the pressure at the bottom dips slightly. Air from the room slides in to replace it. That's draft, the pull you can sometimes see bending the flames.\n\nThink of a cork held under water. Nobody has to lift it. The heavier stuff around it does the work.\n\nTwo things make the pull stronger: a taller chimney, and a bigger gap between the heat inside and the cold outside.\n\nThe odd part is what gets left behind. When a fire smolders, unburned gases can condense on the cool walls as creosote. It starts out liquid, turns tacky, and can harden into a shiny glaze. It's also highly flammable, so have a professional inspect the chimney every year.\n\nThe glowing gas and air specks are added so you can follow the flow, and the chimney is simplified.\n\nWhy do you think a fireplace sometimes smokes on a mild day?",
+ "hashtags": [
+  "#Chimney",
+  "#SantaClaus",
+  "#Physics",
+  "#HowThingsWork",
+  "#Science"
+ ],
+ "keywords": [
+  "santa chimney",
+  "how does a chimney work",
+  "why does smoke go up",
+  "chimney draft",
+  "christmas eve"
+ ],
+ "thumbnail": {
+  "image": "img/b4.png"
+ },
+ "sources": [
+  {
+   "name": "National Research Council Canada, Canadian Building Digest 217 (chimneys)",
+   "url": "https://web.mit.edu/parmstr/Public/NRCan/CanBldgDigests/cbd217_e.html",
+   "quote": "Gases in a chimney usually have a higher temperature and, therefore, a lower density than household or outside air. This slight difference in density creates a theoretical draft or negative pressure inside the flue in comparison to the adjacent household or outside air. If the temperature in the combustion chamber of the appliance is not high enough or if there is insufficient combustion air, these gases will not burn completely and may condense as creosote on the cool surfaces of the venting system. Creosote is liquid when formed initially, but as moisture and volatile liquids are driven off by further heating, it becomes tacky and may eventually form a hard glazed coating."
+  },
+  {
+   "name": "The Wood Heat Organization: How chimneys work",
+   "url": "https://woodheat.org/how-chimneys-work.html",
+   "quote": "When a chimney is filled with hot gas, that gas tends to rise because it is less dense than the air outside the house. The rising hot gas creates a pressure difference called draft which draws combustion air into the appliance and expels the exhaust gas outside. Heat: the hotter the gases in the chimney compared to the air outside, the stronger the draft. Height: the taller the chimney, the more draft it will produce at a given temperature difference. Creosote is a highly-flammable material."
+  },
+  {
+   "name": "US EPA Burn Wise (archived program page)",
+   "url": "https://www.epa.gov/burnwise/burn-wise-facts-figures-health-and-safety-tips",
+   "quote": "Have your wood burning appliance and chimney inspected annually"
+  }
+ ]
+}

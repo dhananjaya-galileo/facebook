@@ -1,0 +1,140 @@
+{
+ "number": 31,
+ "title": "Inside a Barometer as a Storm Hits",
+ "series": "inside view",
+ "trend": "bomb cyclone",
+ "hook": "result",
+ "beats": [
+  {
+   "text": "This old dial can feel a bomb cyclone coming.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroid_Barometer.jpg",
+   "prompt": "Close view of one old round brass dial barometer hanging on a dark wooden wall beside a window, a white dial face with only plain thin tick marks around the edge and one slim black needle pointing straight up, a small round opening in the middle of the dial showing brass parts behind, dark storm clouds and rain drops on the window glass. The dial is large in the upper middle of the frame. Nothing is cut open. The dial is completely blank apart from tick marks."
+  },
+  {
+   "text": "Open it up, and there's no liquid inside.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroidbarometer.png",
+   "prompt": "Macro view into an open old barometer with its dial removed, seen from above at a slant: a round brass case, in its middle one flat round silver metal capsule with fine ring-shaped ridges like ripples, one broad curved steel leaf spring arching over the capsule like a bridge and joined to a small post at the capsule's centre, thin brass lever arms beside it and one thin upright pin. All dry metal, no liquid, no clock gears."
+  },
+  {
+   "text": "Just a thin metal capsule, with most of its air pulled out.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroid_Barometer_(PSF).png",
+   "prompt": "Macro cutaway side view of one flat round silver metal capsule sliced through the middle: two very thin metal discs with wavy ring-shaped ridges, sealed together at the rim, and an empty dark hollow space between them. A small metal post stands on the centre of the top disc. The capsule is wide and in the upper middle of the frame, standing on a brass plate. Empty inside, no spring inside, no liquid.",
+   "label": "CAPSULE@capsule",
+   "point": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "text": "And the sky's always squeezing it, almost fifteen pounds on every square inch.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroidbarometer.png",
+   "prompt": "Extreme macro low view along the top of one flat round silver metal capsule with wavy ring-shaped ridges, faint soft bluish air streaming down and pressing onto the thin metal from above, the ridges gleaming, the small centre post standing in the middle. The capsule is in the upper middle of the frame."
+  },
+  {
+   "text": "What stops it from being crushed? One stiff spring.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroid_Barometer_(PSF).png",
+   "prompt": "Macro side view inside an old brass barometer: one broad thick curved steel leaf spring, shaped like a letter C lying on its side, arches over a flat round silver ridged capsule and holds the small post at the capsule's centre, pulling it upward. The curved spring is large in the upper middle of the frame. Only one spring, no coil springs.",
+   "label": "SPRING@spring",
+   "point": [
+    0.28,
+    0.412
+   ]
+  },
+  {
+   "text": "Now the storm moves in, and the air pressure crashes.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroid_Barometer.jpg",
+   "prompt": "Close view through a window pane streaked with rain, huge dark swirling storm clouds outside over a rough grey sea, the edge of a round brass barometer dial with plain tick marks in the near left foreground. The storm clouds are in the upper middle of the frame. No lightning, no people."
+  },
+  {
+   "text": "There's less air pushing, so the capsule swells.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroid_Barometer_(PSF).png",
+   "prompt": "Macro cutaway side view of one flat round silver metal capsule sliced through the middle, the same thin wavy metal discs sealed at the rim, now bulging slightly outward so the empty dark hollow space between them is taller, a small metal post on the centre of the top disc. The capsule is wide and in the upper middle of the frame, on a brass plate. Empty inside."
+  },
+  {
+   "text": "You'd barely see it. A few thousandths of an inch.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroidbarometer.png",
+   "prompt": "Extreme macro of the small metal post on the centre of a silver ridged capsule, joined to the end of a broad steel leaf spring, a hair-thin bright gap of light between two metal edges, very shallow focus. The post is in the upper middle of the frame."
+  },
+  {
+   "text": "But tiny levers magnify that nudge,",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroidbarometer.png",
+   "prompt": "Macro view inside an old brass barometer: one long thin brass lever arm reaching from the steel leaf spring across the frame, small brass joints and links at its far end, a very fine metal chain running from the last link to one slim upright steel pin. The lever is in the upper middle of the frame, the silver ridged capsule blurred below. No clock gears.",
+   "label": "LEVER@levers",
+   "point": [
+    0.43,
+    0.56
+   ]
+  },
+  {
+   "text": "and out front, the needle swings left. Storm's coming.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/wiki/File:Aneroid_Barometer.jpg",
+   "prompt": "Very close view of the front of an old round brass barometer, a white dial face with only plain thin tick marks and one slim black needle pointing to the upper left, a small round opening in the middle of the dial showing brass parts and silver ridges behind, warm lamp light on the brass, dark rainy window blurred behind. The dial is large in the upper middle of the frame. Completely blank dial apart from tick marks."
+  }
+ ],
+ "caption_short": "You live at the bottom of an ocean of air, and you never feel it get lighter. Would you notice a storm coming without a screen?",
+ "caption": "People on the East Coast are searching \"bomb cyclone\" today. The word describes a storm whose air pressure drops very fast, and this is what that drop does inside an old wall barometer.\n\nBehind the dial sits a flat, ridged metal capsule, sealed, with most of the air taken out. The atmosphere pushes on it all day, just as it pushes on you: about 14.7 pounds on each square inch at sea level (roughly 1 kg per square centimeter). Without its spring, the capsule would fold.\n\nThink of a bathroom scale that weighs the sky. When a deep low rolls in, there's a little less weight on top, and the thin metal rises.\n\nThe strange part is how little it moves, only thousandths of an inch. Levers stretch that into a sweep you can read from across the room. The design goes back to a French engineer, Lucien Vidie, in the 1840s.\n\nThe swelling is drawn much bigger than it really is, so you can see it, and barometers differ in how their levers are laid out.\n\nIt measures pressure, not weather. For a real storm, trust your local forecast.\n\nHere's one to think about: what would the needle do if you carried the barometer up a mountain?",
+ "hashtags": [
+  "#BombCyclone",
+  "#Barometer",
+  "#Meteorology",
+  "#HowThingsWork",
+  "#Science"
+ ],
+ "keywords": [
+  "how barometer works",
+  "what is a bomb cyclone",
+  "barometric pressure",
+  "inside a barometer",
+  "storm"
+ ],
+ "thumbnail": {
+  "image": "img/b2.png"
+ },
+ "sources": [
+  {
+   "name": "Whipple Museum, University of Cambridge: aneroid barometer",
+   "url": "https://collections.whipplemuseum.cam.ac.uk/objects/12301/",
+   "quote": "The pressure element is a small corrugated capsule partially evacuated of air. Increasing pressure compresses the capsule; decreasing pressure allows it to expand, the movements being linked to the longer pointer which moves round the dial. based on the 'Vidie capsule' devised by the French engineer Lucian Vidie in 1840"
+  },
+  {
+   "name": "National Snow and Ice Data Center: aneroid barometer",
+   "url": "https://nsidc.org/learn/cryosphere-glossary/aneroid-barometer",
+   "quote": "an aneroid capsule (vidie capsule, which is a thin, disk-shaped box or capsule, usually metallic) is partially evacuated of gas, and is restrained from collapsing by an external or internal spring; magnification of the spring deflection is obtained both by connecting capsules in series and by mechanical linkages"
+  },
+  {
+   "name": "NOAA National Data Buoy Center: air pressure",
+   "url": "https://ndbc.noaa.gov/educate/pressure.shtml",
+   "quote": "The typical pressure at sea level is 1013.25 millibars or 14.7 pounds per square inch."
+  },
+  {
+   "name": "Encyclopedia.com (How Products Are Made): aneroid barometer",
+   "url": "https://www.encyclopedia.com/manufacturing/news-wires-white-papers-and-books/aneroid-barometer",
+   "quote": "Most of the air is removed from the capsule. The linkage's purpose is to translate the tiny horizontal motion of an expanding bellows (a few thousands of an inch or centimeter) into the sweep motion of an indicator arm. The required magnification of the capsule movement can be accomplished using levers. Vidie developed the first practical aneroid barometer in 1843."
+  },
+  {
+   "name": "University of Kentucky Agricultural Weather Center: home aneroid barometers",
+   "url": "https://weather.uky.edu/aen599/bar.htm",
+   "quote": "The aneroid barometer measures air pressure without the use of liquid. It consists of a small metal container with some of the air removed. When the air pressure changes, the sides of the container move to indicate the change."
+  },
+  {
+   "name": "Explain That Stuff (Chris Woodford): needle direction",
+   "url": "https://www.explainthatstuff.com/barometers.html",
+   "quote": "it turns anticlockwise when the pressure is falling (indicating rain or stormy weather)"
+  },
+  {
+   "name": "NOAA: bombogenesis",
+   "url": "https://oceanservice.noaa.gov/facts/bombogenesis.html",
+   "quote": "This intensification is represented by a drop in millibars, a measurement of pressure used in meteorology. It is popularly referred to as a bomb cyclone."
+  }
+ ]
+}

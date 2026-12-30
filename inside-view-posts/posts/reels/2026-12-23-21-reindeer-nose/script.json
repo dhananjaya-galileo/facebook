@@ -1,0 +1,120 @@
+{
+ "number": 21,
+ "title": "Inside a Reindeer's Nose at Forty Below",
+ "series": "inside view",
+ "trend": "christmas 2026",
+ "hook": "contradiction",
+ "beats": [
+  {
+   "text": "This reindeer breathes air at minus forty. Its lungs never feel it.",
+   "media": "video",
+   "ref": "https://www.sintef.no/en/latest-news/2016/the-magical-reindeer-nose/",
+   "prompt": "Very close view of the face of a living, whole reindeer with thick grey-brown winter fur, frost on its furry muzzle, small antlers, standing in blue Arctic twilight, a soft puff of white breath at its nostrils, the nose large in the upper middle of the frame. Nothing is cut open."
+  },
+  {
+   "text": "Follow that breath inside.",
+   "media": "video",
+   "ref": "https://www.sintef.no/en/latest-news/2016/the-magical-reindeer-nose/",
+   "prompt": "View from inside a reindeer's nostril looking inward: a smooth moist pink tunnel with short fine hairs near the rim, leading into a darker space where thin curled pink folds begin, cold blue daylight coming from behind the camera, fine pale blue specks of cold air drifting inward."
+  },
+  {
+   "text": "It's full of thin scrolls, rolled like a seashell.",
+   "media": "video",
+   "ref": "https://www.sintef.no/en/latest-news/2016/the-magical-reindeer-nose/",
+   "prompt": "A clean anatomical model of a reindeer's snout cut straight across, showing the cut face: grey-brown fur and a thin pale bone wall around the outside, and inside it a hollow nasal cavity filled with thin glossy rose-red folds of tissue wound round and round into nested double scrolls like the inside of a seashell, with narrow dark air gaps between the layers. The scrolls sit large in the upper middle of the frame.",
+   "label": "TURBINATE@scrolls",
+   "point": [
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "text": "These turbinates have warm blood just under the surface.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369/",
+   "prompt": "Extreme macro of one thin curled fold of glossy wet rose-pink nasal lining, slightly see-through, a dense net of fine branching red blood vessels glowing warmly just under its surface, a dark narrow air gap beside it.",
+   "label": "BLOOD VESSELS@blood",
+   "point": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "text": "The air slides past, soaking up heat and water.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311490/",
+   "prompt": "Inside a narrow gap between two glossy wet rose-pink folds of nasal lining: a stream of tiny pale blue glowing specks of cold air flows from the front into the distance, the specks turning warm orange further along, faint red vessels under the wet surface."
+  },
+  {
+   "text": "In under a second, it's as warm as the reindeer.",
+   "media": "video",
+   "ref": "https://www.sintef.no/en/latest-news/2016/the-magical-reindeer-nose/",
+   "prompt": "At the far end of a smooth moist pink passage deep behind the nose, hundreds of tiny glowing warm orange specks of air stream out of the curled pink folds into a wide round opening, everything bathed in warm amber light."
+  },
+  {
+   "text": "But now the scrolls are cold. That's useful.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311490/",
+   "prompt": "The same thin curled scrolls of glossy nasal lining, seen from very close, now chilled: the surface pale bluish-pink under cold blue light, wound in nested layers with dark narrow air gaps, still and quiet, wet but no ice."
+  },
+  {
+   "text": "On the way out, warm breath meets those cold folds,",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311490/",
+   "prompt": "Inside a narrow gap between two chilled pale bluish-pink folds of wet nasal lining: a stream of tiny glowing warm orange specks of air flows toward the camera and brushes along the cool surfaces."
+  },
+  {
+   "text": "and leaves some of its heat and water behind.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311490/",
+   "prompt": "Extreme macro of a chilled pale bluish-pink wet fold of nasal lining covered with many tiny clear round water droplets, a few warm orange glowing specks hovering just above it, a soft warm glow spreading into the surface where they touch.",
+   "label": "WATER@water",
+   "point": [
+    0.43,
+    0.27
+   ]
+  },
+  {
+   "text": "And on a heat camera, after a run? The nose is red.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369/",
+   "prompt": "Thermal infrared camera picture of the face of a living, whole reindeer seen from the front, very close: the fur in deep blue and pale white-blue heat colours, the eyes white, and only the nose and muzzle tip glowing bright vivid red, black background, the red nose large in the upper middle of the frame. Nothing is cut open."
+  }
+ ],
+ "caption_short": "A reindeer's nose warms the air going in, then takes some of that heat back on the way out. What would you build with that trick?",
+ "caption": "At minus forty, Celsius and Fahrenheit finally agree. It's just brutally cold.\n\nA reindeer breathes that in all day. By the time the air gets to its lungs, it's at about 38°C (100°F), body temperature.\n\nThe heating happens in the nose. Inside are thin, blood-filled folds called turbinates, coiled so tightly that a huge surface fits in a small space. Air squeezes between them and picks up warmth and moisture.\n\nThat chills the folds, and the cold is put to work. When the warm breath comes back out, it cools against them, and part of the heat and water stays in the nose. Think of a bathroom mirror after a hot shower: warm, damp air leaves its water on anything cold. In winter, when the only drink around is snow, saved water matters.\n\nAnd the red nose? In a small 2012 study with just two reindeer, the nose lining had 25% denser blood vessels than ours. In a heat image taken after a treadmill run, the nose showed up red, which there meant about 24°C (75°F).\n\nThe colors and air specks here are added so you can follow the breath, and the inside is simplified.\n\nWhich other animals do you think need a nose like this?",
+ "hashtags": [
+  "#Reindeer",
+  "#Rudolph",
+  "#AnimalScience",
+  "#ArcticAnimals",
+  "#Science"
+ ],
+ "keywords": [
+  "reindeer nose",
+  "why is rudolph's nose red",
+  "how do reindeer stay warm",
+  "reindeer facts",
+  "christmas animals"
+ ],
+ "thumbnail": {
+  "image": "img/b8.png"
+ },
+ "sources": [
+  {
+   "name": "SINTEF / NTNU, Norway: The magical reindeer nose",
+   "url": "https://www.sintef.no/en/latest-news/2016/the-magical-reindeer-nose/",
+   "quote": "If the outside air temperature is 40 degrees C below zero, the temperature when the air reaches the reindeer's lungs is about 38 degrees C. ... can change the temperature of the air an incredible 70-80 degrees in less than one second. ... The pictures show that the nose interior has an unusual and strange structure that resembles a seashell."
+  },
+  {
+   "name": "Solberg et al. 2020, Journal of Comparative Physiology B",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311490/",
+   "quote": "The complex geometry of the reindeer nose is characterized by richly vascularized scroll-like turbinates inside their nasal cavities. As cold, dry air flows through the nasal cavity during inspiration it is conditioned, i.e. humidified and warmed to deep body temperature (38-39 °C), before it reaches the lungs, using the turbinate mucosa as a heat source. During heat conservation, these remain cold after the inspiratory phase and subsequently cool down the exhaled air (from the lungs), upon passage, allowing recovery of some of the heat and water that was added upon inhalation."
+  },
+  {
+   "name": "Ince et al. 2012, BMJ: Why Rudolph's nose is red",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369/",
+   "quote": "The microcirculation of the nasal mucosa in reindeer is richly vascularised and 25% denser than that in humans. Infrared image of a reindeer's head after a treadmill test shows the presence of a red nose. Colours represent different temperatures: blue 15°C, white 19°C, and red 24°C. Participants: ... two adult reindeer"
+  }
+ ]
+}

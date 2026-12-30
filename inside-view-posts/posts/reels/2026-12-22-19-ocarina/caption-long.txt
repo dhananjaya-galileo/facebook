@@ -1,0 +1,15 @@
+The first Legend of Zelda movie trailer is out, and plenty of people are thinking about one little clay instrument again.
+
+Cut an ocarina open and there's almost nothing to see. No reed, no strings, no long tube. Just a hollow with a slot and a few holes.
+
+If you've ever blown across the top of a bottle, you already know the trick. A thin stream of air meets a sharp edge and dips inside. The air in the hollow gets squeezed, shoves back, and the stream swings out. In, out, in, out. Physicists call it a Helmholtz resonator, and the trapped air really does act like a spring.
+
+Researchers who simulated a small ocarina got 880 swings a second, the same as the lowest note of the real one they copied.
+
+The stranger part is the holes. In a flute, opening them shortens the pipe. Here, what mostly counts is how much hole is open in total. More opening, higher note.
+
+Real air is invisible, so the blue is added. The shapes are simplified too.
+
+So here's one to think about: if you made the hollow twice as big, which way would the note go?
+
+#Ocarina #LegendOfZelda #Physics #MusicScience #Science

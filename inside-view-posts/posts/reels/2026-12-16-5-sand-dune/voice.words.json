@@ -1,0 +1,472 @@
+[
+ {
+  "word": "Some",
+  "start": 0.0,
+  "end": 0.313
+ },
+ {
+  "word": "desert",
+  "start": 0.372,
+  "end": 0.673
+ },
+ {
+  "word": "dunes",
+  "start": 0.72,
+  "end": 1.033
+ },
+ {
+  "word": "travel",
+  "start": 1.091,
+  "end": 1.44
+ },
+ {
+  "word": "up",
+  "start": 1.498,
+  "end": 1.591
+ },
+ {
+  "word": "to",
+  "start": 1.649,
+  "end": 1.73
+ },
+ {
+  "word": "a",
+  "start": 1.823,
+  "end": 1.846
+ },
+ {
+  "word": "hundred",
+  "start": 1.916,
+  "end": 2.206
+ },
+ {
+  "word": "meters",
+  "start": 2.252,
+  "end": 2.543
+ },
+ {
+  "word": "a",
+  "start": 2.577,
+  "end": 2.612
+ },
+ {
+  "word": "year.",
+  "start": 2.682,
+  "end": 3.111
+ },
+ {
+  "word": "Over",
+  "start": 3.622,
+  "end": 3.878
+ },
+ {
+  "word": "three",
+  "start": 3.947,
+  "end": 4.191
+ },
+ {
+  "word": "hundred",
+  "start": 4.249,
+  "end": 4.516
+ },
+ {
+  "word": "feet,",
+  "start": 4.563,
+  "end": 5.027
+ },
+ {
+  "word": "without",
+  "start": 5.178,
+  "end": 5.503
+ },
+ {
+  "word": "lifting",
+  "start": 5.561,
+  "end": 5.851
+ },
+ {
+  "word": "off",
+  "start": 5.898,
+  "end": 6.037
+ },
+ {
+  "word": "the",
+  "start": 6.084,
+  "end": 6.153
+ },
+ {
+  "word": "ground.",
+  "start": 6.188,
+  "end": 6.757
+ },
+ {
+  "word": "Up",
+  "start": 7.361,
+  "end": 7.512
+ },
+ {
+  "word": "close,",
+  "start": 7.57,
+  "end": 7.976
+ },
+ {
+  "word": "the",
+  "start": 8.011,
+  "end": 8.115
+ },
+ {
+  "word": "wind",
+  "start": 8.173,
+  "end": 8.371
+ },
+ {
+  "word": "isn't",
+  "start": 8.417,
+  "end": 8.615
+ },
+ {
+  "word": "pushing",
+  "start": 8.649,
+  "end": 8.94
+ },
+ {
+  "word": "sand,",
+  "start": 9.009,
+  "end": 9.497
+ },
+ {
+  "word": "it's",
+  "start": 9.648,
+  "end": 9.834
+ },
+ {
+  "word": "bouncing",
+  "start": 9.892,
+  "end": 10.263
+ },
+ {
+  "word": "it.",
+  "start": 10.321,
+  "end": 10.565
+ },
+ {
+  "word": "Grains",
+  "start": 11.262,
+  "end": 11.68
+ },
+ {
+  "word": "hop",
+  "start": 11.738,
+  "end": 11.947
+ },
+ {
+  "word": "up",
+  "start": 12.016,
+  "end": 12.132
+ },
+ {
+  "word": "the",
+  "start": 12.202,
+  "end": 12.272
+ },
+ {
+  "word": "gentle",
+  "start": 12.33,
+  "end": 12.632
+ },
+ {
+  "word": "side.",
+  "start": 12.666,
+  "end": 13.189
+ },
+ {
+  "word": "At",
+  "start": 13.63,
+  "end": 13.781
+ },
+ {
+  "word": "the",
+  "start": 13.827,
+  "end": 13.897
+ },
+ {
+  "word": "top,",
+  "start": 13.944,
+  "end": 14.373
+ },
+ {
+  "word": "the",
+  "start": 14.489,
+  "end": 14.594
+ },
+ {
+  "word": "wind",
+  "start": 14.663,
+  "end": 14.861
+ },
+ {
+  "word": "can't",
+  "start": 14.93,
+  "end": 15.174
+ },
+ {
+  "word": "follow",
+  "start": 15.232,
+  "end": 15.511
+ },
+ {
+  "word": "the",
+  "start": 15.557,
+  "end": 15.627
+ },
+ {
+  "word": "drop.",
+  "start": 15.661,
+  "end": 16.184
+ },
+ {
+  "word": "Sand",
+  "start": 16.695,
+  "end": 17.055
+ },
+ {
+  "word": "piles",
+  "start": 17.124,
+  "end": 17.473
+ },
+ {
+  "word": "up",
+  "start": 17.542,
+  "end": 17.682
+ },
+ {
+  "word": "until",
+  "start": 17.763,
+  "end": 18.03
+ },
+ {
+  "word": "the",
+  "start": 18.076,
+  "end": 18.146
+ },
+ {
+  "word": "slope",
+  "start": 18.192,
+  "end": 18.483
+ },
+ {
+  "word": "hits",
+  "start": 18.518,
+  "end": 18.75
+ },
+ {
+  "word": "about",
+  "start": 18.796,
+  "end": 19.017
+ },
+ {
+  "word": "thirty-two",
+  "start": 19.063,
+  "end": 19.516
+ },
+ {
+  "word": "degrees.",
+  "start": 19.574,
+  "end": 20.213
+ },
+ {
+  "word": "Then",
+  "start": 20.723,
+  "end": 20.898
+ },
+ {
+  "word": "it",
+  "start": 20.944,
+  "end": 21.014
+ },
+ {
+  "word": "slides,",
+  "start": 21.048,
+  "end": 21.687
+ },
+ {
+  "word": "a",
+  "start": 21.966,
+  "end": 22.035
+ },
+ {
+  "word": "tiny",
+  "start": 22.117,
+  "end": 22.442
+ },
+ {
+  "word": "avalanche",
+  "start": 22.511,
+  "end": 23.022
+ },
+ {
+  "word": "down",
+  "start": 23.069,
+  "end": 23.231
+ },
+ {
+  "word": "the",
+  "start": 23.254,
+  "end": 23.324
+ },
+ {
+  "word": "slip",
+  "start": 23.347,
+  "end": 23.568
+ },
+ {
+  "word": "face.",
+  "start": 23.626,
+  "end": 24.114
+ },
+ {
+  "word": "The",
+  "start": 24.624,
+  "end": 24.74
+ },
+ {
+  "word": "back",
+  "start": 24.798,
+  "end": 25.019
+ },
+ {
+  "word": "wears",
+  "start": 25.077,
+  "end": 25.298
+ },
+ {
+  "word": "away,",
+  "start": 25.333,
+  "end": 25.867
+ },
+ {
+  "word": "the",
+  "start": 26.076,
+  "end": 26.168
+ },
+ {
+  "word": "front",
+  "start": 26.227,
+  "end": 26.436
+ },
+ {
+  "word": "grows:",
+  "start": 26.482,
+  "end": 27.074
+ },
+ {
+  "word": "the",
+  "start": 27.399,
+  "end": 27.504
+ },
+ {
+  "word": "dune",
+  "start": 27.562,
+  "end": 27.945
+ },
+ {
+  "word": "moves.",
+  "start": 28.061,
+  "end": 28.734
+ },
+ {
+  "word": "Inside,",
+  "start": 29.431,
+  "end": 30.174
+ },
+ {
+  "word": "it's",
+  "start": 30.348,
+  "end": 30.534
+ },
+ {
+  "word": "all",
+  "start": 30.592,
+  "end": 30.801
+ },
+ {
+  "word": "slanted",
+  "start": 30.871,
+  "end": 31.254
+ },
+ {
+  "word": "layers,",
+  "start": 31.3,
+  "end": 31.892
+ },
+ {
+  "word": "tilted",
+  "start": 32.217,
+  "end": 32.589
+ },
+ {
+  "word": "the",
+  "start": 32.624,
+  "end": 32.693
+ },
+ {
+  "word": "way",
+  "start": 32.74,
+  "end": 32.879
+ },
+ {
+  "word": "the",
+  "start": 32.937,
+  "end": 33.007
+ },
+ {
+  "word": "wind",
+  "start": 33.053,
+  "end": 33.251
+ },
+ {
+  "word": "blew.",
+  "start": 33.309,
+  "end": 33.773
+ },
+ {
+  "word": "In",
+  "start": 34.377,
+  "end": 34.551
+ },
+ {
+  "word": "Zion,",
+  "start": 34.609,
+  "end": 35.224
+ },
+ {
+  "word": "they're",
+  "start": 35.306,
+  "end": 35.526
+ },
+ {
+  "word": "cliffs:",
+  "start": 35.561,
+  "end": 36.176
+ },
+ {
+  "word": "dunes",
+  "start": 36.559,
+  "end": 36.954
+ },
+ {
+  "word": "turned",
+  "start": 37.024,
+  "end": 37.256
+ },
+ {
+  "word": "to",
+  "start": 37.279,
+  "end": 37.326
+ },
+ {
+  "word": "stone.",
+  "start": 37.372,
+  "end": 38.127
+ }
+]

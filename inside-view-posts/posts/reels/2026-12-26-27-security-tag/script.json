@@ -1,0 +1,125 @@
+{
+ "number": 27,
+ "title": "Inside the Tag That Trips the Alarm",
+ "series": "inside view",
+ "trend": "what time does walmart open today",
+ "hook": "result",
+ "beats": [
+  {
+   "text": "This store door is listening for a tiny metal ribbon.",
+   "media": "video",
+   "ref": "https://en.wikipedia.org/wiki/Electronic_article_surveillance",
+   "prompt": "Very close low view of the exit of a modern shop in soft morning light: one tall slim dark grey anti-theft gate post with an open frame stands large in the upper middle of the frame beside the open glass doors, polished floor, blurred shelves behind. No people, no signs. Nothing is cut open."
+  },
+  {
+   "text": "It hides in a common white tag like this.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US6181245B1/en",
+   "prompt": "Extreme macro of one small plain white plastic anti-theft label, a long flat rounded rectangle like a stick of chewing gum with a slightly raised smooth top, stuck on the corner of a plain blue cardboard box. The label is in the upper middle of the frame, soft shop light. Nothing is cut open, completely blank label."
+  },
+  {
+   "text": "Inside there's a shiny ribbon, lying loose in its tray.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US6181245B1/en",
+   "prompt": "Macro cutaway of a small long white plastic anti-theft label with its top lifted away: a shallow rectangular white plastic tray, and lying loose in it one single very thin, flat, mirror-shiny silver metal ribbon, a little smaller than the tray, with a small gap all around it. The ribbon is in the upper middle of the frame. Only one ribbon, no wires, no chip, no coil.",
+   "label": "METAL RIBBON@ribbon",
+   "point": [
+    0.5,
+    0.49
+   ]
+  },
+  {
+   "text": "Right above it sits a magnet. That's what arms it.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US6181245B1/en",
+   "prompt": "Macro cutaway seen from the side through a small flat white plastic anti-theft label sliced open: at the bottom a white plastic tray, in it one very thin shiny silver metal ribbon lying loose, above a clear air gap, and over it, as the lid, one flat dull dark grey metal strip, the magnet, parallel to the ribbon. Three clear layers, in the upper middle of the frame. No wires, no chip.",
+   "label": "MAGNET@magnet",
+   "point": [
+    0.5,
+    0.445
+   ]
+  },
+  {
+   "text": "Walk out, and the gate hits it with a magnetic pulse.",
+   "media": "video",
+   "ref": "https://en.wikipedia.org/wiki/Electronic_article_surveillance",
+   "prompt": "Close view between two tall slim dark grey anti-theft gate posts at a shop exit: soft transparent pale blue curved rings of light spread from the inside of the near post across the gap toward a plain blue box with one small blank white plastic label on its corner in the upper middle of the frame. No people."
+  },
+  {
+   "text": "The ribbon stretches and shrinks, fifty-eight thousand times a second.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US6181245B1/en",
+   "prompt": "Extreme macro inside a small white plastic tray: one single thin flat mirror-shiny silver metal ribbon lying lengthwise, washed in soft pale blue light, fine bands of light and shadow standing along its length like ripples, its two ends slightly blurred by fast tiny vibration along its length. The ribbon is flat and whole, in the upper middle of the frame."
+  },
+  {
+   "text": "Far too high to hear.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US6181245B1/en",
+   "prompt": "Extreme close view along the surface of one thin flat silver metal ribbon from its end, like a shining metal road running away into the distance, fine even bands of pale blue light standing across it, a dark soft background. The near end of the ribbon is in the upper middle of the frame."
+  },
+  {
+   "text": "Then the gate goes quiet. That ribbon's still ringing. Alarm.",
+   "media": "video",
+   "ref": "https://en.wikipedia.org/wiki/Electronic_article_surveillance",
+   "prompt": "Cutaway of a tall slim dark grey anti-theft gate post at a shop exit, its side panel open to show one large flat rectangular loop of many turns of copper wire inside the post, faint amber curved rings of light arriving at the copper loop from the left, one small red lamp glowing on top of the post. The copper loop is in the upper middle of the frame. No people.",
+   "label": "PICKUP COIL@gate",
+   "point": [
+    0.32,
+    0.45
+   ]
+  },
+  {
+   "text": "But pay, and the checkout pad wipes the magnet.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US6181245B1/en",
+   "prompt": "Close view of a shop checkout counter: a plain blue box with one small blank white plastic label on its underside edge is held just above a flat smooth black square pad set into the counter, soft pale glow between the pad and the label. The label is in the upper middle of the frame. No hands, no screens, no people."
+  },
+  {
+   "text": "Now the ribbon's out of tune, and the door hears nothing.",
+   "media": "video",
+   "ref": "https://patents.google.com/patent/US6181245B1/en",
+   "prompt": "Macro cutaway of the small long white plastic tray with one single thin flat shiny silver metal ribbon lying loose and perfectly still in it, calm warm light, and far behind it, blurred, the open glass door of a shop with one tall slim dark grey gate post, morning sun outside. The ribbon is in the upper middle of the frame, sharp."
+  }
+ ],
+ "caption_short": "The tag has no battery. The door gives it a push, then listens for the echo. What else do we find by making it ring?",
+ "caption": "That gate by the shop door isn't looking for you. It's waiting for a sliver of metal to answer.\n\nStores use several kinds of tags. This is a common one: a white plastic strip about as long as a paper clip. In one patented version, the ribbon inside is about 38 mm (1.5 in) long and only about 25 millionths of a meter thick.\n\nThe ribbon is made of a metal that changes length very slightly in a magnetic field. The gate sends short magnetic bursts at 58 kHz, exactly the ribbon's own note. Think of pushing a swing at just the right moment.\n\nAfter each burst the gate stops sending and listens. Ordinary metal has nothing to say. The ribbon keeps vibrating for a moment, and that gives it away.\n\nThe stranger part is the second strip, a weak magnet that sets the ribbon's note. The checkout pad demagnetizes it. The ribbon is still in there afterward, just tuned to a note the gate ignores.\n\nYou couldn't hear any of it: people hear up to roughly 20 kHz.\n\nThe movement, the colors and the glowing waves are exaggerated here so you can see them.\n\nWhich everyday object do you think has the purest natural note?",
+ "hashtags": [
+  "#SecurityTag",
+  "#Magnetism",
+  "#Physics",
+  "#HowThingsWork",
+  "#Science"
+ ],
+ "keywords": [
+  "how do security tags work",
+  "anti theft tag",
+  "magnetostriction",
+  "store security",
+  "walmart hours"
+ ],
+ "thumbnail": {
+  "image": "img/b8.png"
+ },
+ "sources": [
+  {
+   "name": "US Patent 6,181,245: Magnetomechanical EAS marker (Sensormatic)",
+   "url": "https://patents.google.com/patent/US6181245B1/en",
+   "quote": "The marker 10 includes an active element 12, a rigid housing 14, and a biasing element 16. The components making up the marker 10 are assembled so that the magnetostrictive strip 12 rests within a recess 18 of the housing 14, and the biasing element 16 is held in the housing 14 so as to form a cover for the recess 18. the alternating electromagnetic field is generated as a pulsed interrogation signal at the store exit. After being excited by each burst of the interrogation signal, the active element 12 undergoes a damped mechanical oscillation after each burst is over. The resulting signal radiated by the active element is detected by detecting circuitry which is synchronized with the interrogation circuit and arranged to be active during the quiet periods after bursts. Deactivation of magnetomechanical markers is typically performed by degaussing the biasing element so that the resonant frequency of the magnetostrictive element is substantially shifted from the frequency of the interrogation signal. The resonant frequency of the marker prior to deactivation is 58 kHz, which is a standard frequency for the interrogation field of known magnetomechanical EAS systems."
+  },
+  {
+   "name": "US Patent 4,510,489: Surveillance system having magnetomechanical marker",
+   "url": "https://patents.google.com/patent/US4510489A/en",
+   "quote": "The marker is an elongated ductile strip of magnetostrictive ferromagnetic material disposed adjacent to a ferromagnetic element which, upon being magnetized, magnetically biases the strip and arms it to resonate at said frequency. After an interrogating signal of the pulse or burst type is over, the marker will undergo damped oscillation at its resonance frequency. the vibrating marker will cause a voltage to be induced in the receiving coil at the resonance frequency."
+  },
+  {
+   "name": "US Patent 6,359,563: Magneto-acoustic marker",
+   "url": "https://patents.google.com/patent/US6359563B1/en",
+   "quote": "Typical markers for EAS use a single resonator which is about 38 mm long, about 25 μm and about 12.7 mm or 6 mm wide. by exciting longitudinal resonant vibrations with tone bursts of a small alternating magnetic field"
+  },
+  {
+   "name": "HyperPhysics, Georgia State University: Sensitivity of Human Ear",
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/earsens.html",
+   "quote": "The human ear can respond to minute pressure variations in the air if they are in the audible frequency range, roughly 20 Hz - 20 kHz."
+  }
+ ]
+}

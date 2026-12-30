@@ -1,0 +1,15 @@
+Searches for power outages are climbing in the U.S. today, so here's what happens just before the dark.
+
+You see a blink. Maybe two, and then nothing. Often that's a recloser, a switch that can cut the line by itself and then join it again.
+
+Why try again at all? Because most trouble on overhead lines, about 60 to 80 percent, is over in seconds: a branch brushes the wire and drops. Think of someone knocking, waiting, and knocking once more before walking away.
+
+The stranger part is inside. Pull two live contacts apart and the current keeps flowing, through metal boiled off their own surfaces. In a vacuum there's almost nothing else to feed it, so when the alternating current next passes zero, the vapor settles back onto the metal and the glow is gone.
+
+Some reclosers use oil instead of vacuum, and the number of tries depends on the utility. The light and the gap are drawn larger than life.
+
+If a line is on the ground, treat it as live, even if it looks dead. Stay at least 35 feet (about 11 meters) away and call 911.
+
+Here's one to think about: why would the same arc be harder to put out in ordinary air?
+
+#PowerOutage #Recloser #ElectricalEngineering #HowThingsWork #Science

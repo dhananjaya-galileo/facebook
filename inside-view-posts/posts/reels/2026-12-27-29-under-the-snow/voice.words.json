@@ -1,0 +1,472 @@
+[
+ {
+  "word": "Right",
+  "start": 0.0,
+  "end": 0.279
+ },
+ {
+  "word": "now,",
+  "start": 0.337,
+  "end": 0.755
+ },
+ {
+  "word": "something",
+  "start": 0.824,
+  "end": 1.149
+ },
+ {
+  "word": "is",
+  "start": 1.196,
+  "end": 1.277
+ },
+ {
+  "word": "wide",
+  "start": 1.358,
+  "end": 1.625
+ },
+ {
+  "word": "awake",
+  "start": 1.66,
+  "end": 1.962
+ },
+ {
+  "word": "under",
+  "start": 2.009,
+  "end": 2.171
+ },
+ {
+  "word": "this",
+  "start": 2.218,
+  "end": 2.334
+ },
+ {
+  "word": "snowstorm.",
+  "start": 2.38,
+  "end": 3.146
+ },
+ {
+  "word": "Look",
+  "start": 3.529,
+  "end": 3.715
+ },
+ {
+  "word": "inside",
+  "start": 3.773,
+  "end": 4.087
+ },
+ {
+  "word": "the",
+  "start": 4.11,
+  "end": 4.18
+ },
+ {
+  "word": "snow.",
+  "start": 4.214,
+  "end": 4.702
+ },
+ {
+  "word": "It's",
+  "start": 4.76,
+  "end": 4.946
+ },
+ {
+  "word": "mostly",
+  "start": 4.992,
+  "end": 5.329
+ },
+ {
+  "word": "air.",
+  "start": 5.399,
+  "end": 5.875
+ },
+ {
+  "word": "Tiny",
+  "start": 6.385,
+  "end": 6.769
+ },
+ {
+  "word": "ice",
+  "start": 6.838,
+  "end": 7.07
+ },
+ {
+  "word": "grains,",
+  "start": 7.105,
+  "end": 7.546
+ },
+ {
+  "word": "with",
+  "start": 7.616,
+  "end": 7.79
+ },
+ {
+  "word": "air",
+  "start": 7.848,
+  "end": 7.999
+ },
+ {
+  "word": "in",
+  "start": 8.046,
+  "end": 8.104
+ },
+ {
+  "word": "between.",
+  "start": 8.15,
+  "end": 8.777
+ },
+ {
+  "word": "That",
+  "start": 9.218,
+  "end": 9.416
+ },
+ {
+  "word": "slows",
+  "start": 9.485,
+  "end": 9.822
+ },
+ {
+  "word": "the",
+  "start": 9.868,
+  "end": 9.938
+ },
+ {
+  "word": "heat",
+  "start": 9.996,
+  "end": 10.205
+ },
+ {
+  "word": "leaking",
+  "start": 10.321,
+  "end": 10.623
+ },
+ {
+  "word": "out",
+  "start": 10.681,
+  "end": 10.797
+ },
+ {
+  "word": "of",
+  "start": 10.832,
+  "end": 10.879
+ },
+ {
+  "word": "the",
+  "start": 10.925,
+  "end": 10.995
+ },
+ {
+  "word": "ground.",
+  "start": 11.029,
+  "end": 11.61
+ },
+ {
+  "word": "So",
+  "start": 11.993,
+  "end": 12.132
+ },
+ {
+  "word": "the",
+  "start": 12.19,
+  "end": 12.26
+ },
+ {
+  "word": "bottom",
+  "start": 12.307,
+  "end": 12.574
+ },
+ {
+  "word": "stays",
+  "start": 12.632,
+  "end": 12.945
+ },
+ {
+  "word": "around",
+  "start": 13.015,
+  "end": 13.305
+ },
+ {
+  "word": "thirty-two",
+  "start": 13.375,
+  "end": 13.839
+ },
+ {
+  "word": "degrees.",
+  "start": 13.897,
+  "end": 14.559
+ },
+ {
+  "word": "And",
+  "start": 14.884,
+  "end": 15.024
+ },
+ {
+  "word": "there's",
+  "start": 15.058,
+  "end": 15.256
+ },
+ {
+  "word": "a",
+  "start": 15.279,
+  "end": 15.314
+ },
+ {
+  "word": "gap.",
+  "start": 15.372,
+  "end": 15.883
+ },
+ {
+  "word": "In",
+  "start": 16.324,
+  "end": 16.475
+ },
+ {
+  "word": "that",
+  "start": 16.521,
+  "end": 16.672
+ },
+ {
+  "word": "gap,",
+  "start": 16.73,
+  "end": 17.183
+ },
+ {
+  "word": "a",
+  "start": 17.299,
+  "end": 17.369
+ },
+ {
+  "word": "vole",
+  "start": 17.485,
+  "end": 17.938
+ },
+ {
+  "word": "is",
+  "start": 17.972,
+  "end": 18.123
+ },
+ {
+  "word": "running",
+  "start": 18.216,
+  "end": 18.483
+ },
+ {
+  "word": "its",
+  "start": 18.518,
+  "end": 18.646
+ },
+ {
+  "word": "tunnels.",
+  "start": 18.681,
+  "end": 19.308
+ },
+ {
+  "word": "They",
+  "start": 19.911,
+  "end": 20.097
+ },
+ {
+  "word": "lead",
+  "start": 20.155,
+  "end": 20.341
+ },
+ {
+  "word": "to",
+  "start": 20.387,
+  "end": 20.457
+ },
+ {
+  "word": "its",
+  "start": 20.538,
+  "end": 20.654
+ },
+ {
+  "word": "stored",
+  "start": 20.701,
+  "end": 21.049
+ },
+ {
+  "word": "food,",
+  "start": 21.107,
+  "end": 21.583
+ },
+ {
+  "word": "and",
+  "start": 21.734,
+  "end": 21.908
+ },
+ {
+  "word": "home.",
+  "start": 21.99,
+  "end": 22.454
+ },
+ {
+  "word": "But",
+  "start": 22.895,
+  "end": 23.069
+ },
+ {
+  "word": "snow",
+  "start": 23.139,
+  "end": 23.418
+ },
+ {
+  "word": "can't",
+  "start": 23.499,
+  "end": 23.743
+ },
+ {
+  "word": "hide",
+  "start": 23.789,
+  "end": 24.021
+ },
+ {
+  "word": "the",
+  "start": 24.056,
+  "end": 24.126
+ },
+ {
+  "word": "digging.",
+  "start": 24.161,
+  "end": 24.683
+ },
+ {
+  "word": "Above,",
+  "start": 25.194,
+  "end": 25.798
+ },
+ {
+  "word": "a",
+  "start": 25.949,
+  "end": 26.018
+ },
+ {
+  "word": "great",
+  "start": 26.111,
+  "end": 26.39
+ },
+ {
+  "word": "gray",
+  "start": 26.459,
+  "end": 26.715
+ },
+ {
+  "word": "owl",
+  "start": 26.784,
+  "end": 27.017
+ },
+ {
+  "word": "hovers,",
+  "start": 27.075,
+  "end": 27.678
+ },
+ {
+  "word": "listening",
+  "start": 27.957,
+  "end": 28.398
+ },
+ {
+  "word": "with",
+  "start": 28.48,
+  "end": 28.63
+ },
+ {
+  "word": "its",
+  "start": 28.665,
+  "end": 28.77
+ },
+ {
+  "word": "whole",
+  "start": 28.816,
+  "end": 29.06
+ },
+ {
+  "word": "face.",
+  "start": 29.106,
+  "end": 29.722
+ },
+ {
+  "word": "Then",
+  "start": 30.325,
+  "end": 30.5
+ },
+ {
+  "word": "it",
+  "start": 30.546,
+  "end": 30.616
+ },
+ {
+  "word": "drops,",
+  "start": 30.662,
+  "end": 31.312
+ },
+ {
+  "word": "through",
+  "start": 31.556,
+  "end": 31.8
+ },
+ {
+  "word": "up",
+  "start": 31.835,
+  "end": 31.939
+ },
+ {
+  "word": "to",
+  "start": 31.997,
+  "end": 32.067
+ },
+ {
+  "word": "two",
+  "start": 32.137,
+  "end": 32.322
+ },
+ {
+  "word": "feet",
+  "start": 32.404,
+  "end": 32.601
+ },
+ {
+  "word": "of",
+  "start": 32.636,
+  "end": 32.694
+ },
+ {
+  "word": "snow.",
+  "start": 32.752,
+  "end": 33.356
+ },
+ {
+  "word": "The",
+  "start": 33.867,
+  "end": 33.994
+ },
+ {
+  "word": "vole's",
+  "start": 34.052,
+  "end": 34.459
+ },
+ {
+  "word": "not",
+  "start": 34.54,
+  "end": 34.702
+ },
+ {
+  "word": "the",
+  "start": 34.737,
+  "end": 34.807
+ },
+ {
+  "word": "only",
+  "start": 34.888,
+  "end": 35.109
+ },
+ {
+  "word": "one",
+  "start": 35.167,
+  "end": 35.295
+ },
+ {
+  "word": "awake.",
+  "start": 35.329,
+  "end": 36.038
+ }
+]

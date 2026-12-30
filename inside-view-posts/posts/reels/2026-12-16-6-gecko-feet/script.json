@@ -1,0 +1,151 @@
+{
+ "number": 6,
+ "title": "Inside a Gecko's Sticky Foot",
+ "series": "inside view",
+ "topic": "animals",
+ "hook": "question",
+ "beats": [
+  {
+   "text": "How does a gecko hang upside down from smooth glass?",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/",
+   "prompt": "Veo 3.1 Lite. View from below through a clear sheet of glass of a healthy live tokay gecko clinging upside down to it: blue-grey body with bright orange spots, all four feet pressed flat on the glass with the wide toes spread, the pale ridged undersides of the toes visible through the glass. Warm soft light from behind. Slow steady push-in toward one front foot in the upper half of the frame. Calm animal, nothing cut open, one continuous shot, nothing breaks or appears, no speech."
+  },
+  {
+   "text": "No glue, and nothing wet.",
+   "media": "same",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/"
+  },
+  {
+   "text": "Under each toe sit about twenty soft ridges.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/",
+   "label": "LAMELLAE@toe",
+   "prompt": "Veo 3.1 Lite. Extreme macro of the underside of one gecko toe pressed against clear glass, filling the frame: a row of pale grey curved ridges lying side by side across the wide toe pad like the gills of a mushroom, soft velvety surface, the ridges in the upper half of the frame. Slow push-in into one ridge until its velvet surface fills the frame and shows a dense forest of very fine bristles. Healthy animal, nothing cut open, one continuous shot, nothing breaks or appears, no speech.",
+   "point": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "text": "Each is furred with hairs, about two hundred thousand per toe.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/",
+   "prompt": "Cut from the toe clip: close-up of the toe ridges covered in dense fine hairs."
+  },
+  {
+   "text": "Every hair splits into hundreds of tinier tips.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/",
+   "label": "SPATULAE@hair",
+   "prompt": "Veo 3.1 Lite. Microscope-scale macro in soft natural colours: a dense forest of slender curved grey-white bristles packed side by side, the camera flies slowly along one bristle to its tip in the upper half of the frame, where it branches into hundreds of tiny thin stalks, each ending in a small flat triangular pad, and the pads lie pressed flat against a smooth glassy surface. Soft light, shallow depth of field. One continuous shot, nothing breaks or appears, no speech.",
+   "point": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "text": "Billions press flat on the glass.",
+   "media": "same",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/"
+  },
+  {
+   "text": "Up close, tip and glass molecules attract each other.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/",
+   "prompt": "Veo 3.1 Lite. Molecular-scale view: the flat underside of one tiny pad presses down onto a smooth crystal surface across the middle of the frame, rows of round glossy molecules on both the pad and the surface, and soft pale blue glowing threads of attraction flicker on between the two rows wherever they touch. The camera slides slowly along the contact line. One continuous shot, nothing breaks or appears, no speech."
+  },
+  {
+   "text": "A weak pull, the van der Waals force.",
+   "media": "same",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/",
+   "label": "VAN DER WAALS@weak",
+   "point": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "text": "Added up, one toe can hold the whole gecko.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/",
+   "prompt": "Veo 3.1 Lite. Close side view of a healthy blue-grey orange-spotted tokay gecko clinging under a sheet of clear glass, its body hanging below in the lower half of the frame, one front foot pressed flat on the glass in the upper half. In slow motion the foot lets go: its toes curl upward and backward from the tips, peeling off the glass like tape lifting, then swing forward and press flat again. Slow push-in toward the foot. Calm animal, nothing cut open, one continuous shot, nothing breaks or appears, no speech."
+  },
+  {
+   "text": "To let go, it peels its toes up and back, like tape.",
+   "media": "same",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/"
+  }
+ ],
+ "caption_short": "A gecko's grip comes from no glue at all, just billions of tips close enough to the wall for molecules to tug on each other.",
+ "caption": "A gecko can run up a window and hang from the ceiling, and its feet stay dry the whole time. There are no glue glands on them.\n\nTurn a gecko's foot over and each toe carries a row of soft ridges, around twenty on a tokay gecko. They're covered in tiny hairs called setae, roughly 14,400 on every square millimeter, about 200,000 on one toe.\n\nThe real trick is smaller still. Each hair branches at its end into 100 to 1,000 flat tips called spatulae, around 200 nanometers across. When billions of them lie flat against a surface, they get so close that the molecules on both sides attract each other. On its own that pull, the van der Waals force, is very weak. Spread over billions of contacts, it's enough for a tokay to carry its body weight on a single toe. Think of a strip of tape, sticking by contact alone.\n\nIn 2002, a team led by Kellar Autumn tested live tokay geckos and single hairs and showed that this attraction, not water, does the work.\n\nLetting go is as clever: the gecko rolls its toes up and back, and the tips peel away.\n\nThe pictures are simplified, with the molecules colored so you can see them.\n\nWhy do you think geckos struggle to hold onto Teflon?",
+ "hashtags": [
+  "#Gecko",
+  "#GeckoFeet",
+  "#Animals",
+  "#Biology",
+  "#Science"
+ ],
+ "keywords": [
+  "how geckos stick to walls",
+  "how gecko feet work",
+  "gecko feet setae",
+  "van der waals force",
+  "lizards"
+ ],
+ "sources": [
+  {
+   "name": "Autumn et al., Evidence for van der Waals adhesion in gecko setae, PNAS 2002 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/",
+   "quote": "We provide the first direct experimental evidence for dry adhesion of gecko setae by van der Waals forces, and reject the use of mechanisms relying on high surface polarity, including capillary adhesion."
+  },
+  {
+   "name": "Autumn et al., Evidence for van der Waals adhesion in gecko setae, PNAS 2002 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/",
+   "quote": "Unlike many insects, geckos lack glands on the surfaces of their feet (18–20)."
+  },
+  {
+   "name": "Autumn et al., Evidence for van der Waals adhesion in gecko setae, PNAS 2002 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/",
+   "quote": "We placed a single toe of nine live Tokay geckos (Gekko gecko) against the surface of a vertically oriented 50-mm diameter semiconductor wafer"
+  },
+  {
+   "name": "Autumn et al., Evidence for van der Waals adhesion in gecko setae, PNAS 2002 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/",
+   "quote": "Note that geckos fail to adhere to hydrophobic, weakly polarizable surfaces [polytetrafluoroethylene where θ = 105° (25) and the dielectric constant, ɛ = 2.0 (23)]."
+  },
+  {
+   "name": "Tian et al., Adhesion and friction in gecko toe attachment and detachment, PNAS 2006 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/",
+   "quote": "one body with four feet, each foot with five toes, each toe with ≈20 rows of sticky lamellae, each lamella with many setal arrays consisting of thousands of setae, which amounts to ≈200,000 setae per toe, and each seta consisting of hundreds to 1,000 spatulae at its end."
+  },
+  {
+   "name": "Tian et al., Adhesion and friction in gecko toe attachment and detachment, PNAS 2006 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/",
+   "quote": "To detach, the high adhesion/friction is rapidly reduced to a very low value by rolling the toes upward and backward, which, mediated by the lever function of the setal shaft, peels the spatulae off perpendicularly from the substrates."
+  },
+  {
+   "name": "Tian et al., Adhesion and friction in gecko toe attachment and detachment, PNAS 2006 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/",
+   "quote": "The rapid switching between gecko foot attachment and detachment is analyzed theoretically based on a tape model"
+  },
+  {
+   "name": "Hansen & Autumn, Evidence for self-cleaning in gecko setae, PNAS 2005 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/",
+   "quote": "A tokay gecko can cling to virtually any surface and support its body mass with a single toe by using the millions of keratinous setae on its toe pads. Each seta branches into hundreds of 200-nm spatulae that make intimate contact with a variety of surface profiles. We showed previously that the combined surface area of billions of spatulae maximizes van der Waals interactions to generate large adhesive and shear forces."
+  },
+  {
+   "name": "Hansen & Autumn, Evidence for self-cleaning in gecko setae, PNAS 2005 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/",
+   "quote": "Setae occur in uniform arrays on overlapping lamellar pads at a density of 14,400 per mm2 (Fig. 1C) (9)."
+  },
+  {
+   "name": "Hansen & Autumn, Evidence for self-cleaning in gecko setae, PNAS 2005 (via NIH PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/",
+   "quote": "Adhesion occurs when spatulae flatten against a substrate, and their cumulative spatula–substrate van der Waals interactions generate forces capable of supporting many times the animal's body weight (2, 3)."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b3.png"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "number": 32,
+ "title": "Inside a Champagne Bubble's First Second",
+ "series": "inside view",
+ "topic": "food and cooking",
+ "hook": "warning",
+ "beats": [
+  {
+   "text": "Champagne can't start a bubble by itself. It needs some help.",
+   "media": "video",
+   "ref": "https://www.americanscientist.org/article/bubbles-and-flow-patterns-in-champagne",
+   "prompt": "Very close view of one clear glass champagne flute filled with pale golden sparkling wine, a few thin straight trains of tiny bubbles rising through it, a thin ring of white foam at the top edge, warm soft party lights blurred behind. The bubble trains are in the upper middle of the frame. No people, nothing is cut open."
+  },
+  {
+   "text": "Follow one stream down to the glass.",
+   "media": "video",
+   "ref": "https://www.americanscientist.org/article/bubbles-and-flow-patterns-in-champagne",
+   "prompt": "Extreme macro inside pale golden champagne near the curved inner wall of a glass: one single straight train of tiny round clear bubbles rising from one point on the glass wall, the bubbles very small at the start and larger higher up. The starting point is in the upper middle of the frame."
+  },
+  {
+   "text": "There's a fiber, off a towel or out of the air.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8047704/",
+   "prompt": "Microscope-scale view inside golden champagne: one single tiny pale translucent cotton-like fiber, a slightly bent flat hollow tube, stuck to a smooth clear glass surface, one small round bubble just leaving its open end. The fiber is in the upper middle of the frame. Only one fiber.",
+   "label": "FIBER@fiber",
+   "point": [
+    0.45,
+    0.46
+   ]
+  },
+  {
+   "text": "It's hollow, and it trapped air as you poured.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8047704/",
+   "prompt": "Microscope-scale cutaway of one single translucent hollow plant fiber lying in golden liquid, sliced lengthwise: thick pale walls made of fine parallel threads, a narrow channel along the middle, and in the channel one long smooth clear gas pocket with rounded ends, golden liquid on both sides of it. The fiber crosses the upper middle of the frame. Only one fiber.",
+   "label": "AIR POCKET@air",
+   "point": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "text": "Gas dissolved in the wine slips into that pocket.",
+   "media": "video",
+   "ref": "https://www.americanscientist.org/article/bubbles-and-flow-patterns-in-champagne",
+   "prompt": "Extreme close microscope-scale cutaway of the wall of a hollow translucent fiber in golden liquid: many tiny soft glowing points of light drifting from the golden liquid through the pale threaded wall into the long smooth clear gas pocket inside. The gas pocket is in the upper middle of the frame."
+  },
+  {
+   "text": "The pocket swells, and a bubble pops off the end.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8047704/",
+   "prompt": "Microscope-scale cutaway of one translucent hollow fiber in golden liquid, the clear gas pocket inside reaching the fiber's open right end, and one round clear bubble swelling out of that open end, almost free. The open end and bubble are in the upper middle of the frame. Only one fiber."
+  },
+  {
+   "text": "Then another. About thirty every second.",
+   "media": "video",
+   "ref": "https://www.americanscientist.org/article/bubbles-and-flow-patterns-in-champagne",
+   "prompt": "Microscope-scale view of the open end of one translucent hollow fiber in golden champagne, with an evenly spaced straight line of small round clear bubbles rising upward from it, each a little larger than the one below. The line of bubbles is in the upper middle of the frame. Only one fiber."
+  },
+  {
+   "text": "Each one soaks up more gas as it climbs.",
+   "media": "video",
+   "ref": "https://www.americanscientist.org/article/bubbles-and-flow-patterns-in-champagne",
+   "prompt": "Extreme macro of a few round clear shiny bubbles rising in a vertical line through glowing golden champagne, the highest bubble the largest, large and sharp in the upper middle of the frame, tiny soft points of light drifting toward its surface."
+  },
+  {
+   "text": "At the top it bursts, and shoots up a tiny jet.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4850397/",
+   "prompt": "Extreme macro side view of the surface of golden champagne: a bubble has just burst, leaving a small round crater in the surface, and one thin smooth upright jet of golden liquid shoots up from its centre, breaking into a few tiny round droplets above it. The jet is in the upper middle of the frame. No splash crown.",
+   "label": "JET@shoots",
+   "point": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "text": "That spray carries the aroma up to your nose. Cheers, lint.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4850397/",
+   "prompt": "Close side view across the top of a champagne flute filled with golden champagne, hundreds of tiny fine droplets sparkling in a low mist just above the surface, lit from behind by warm light, small bubbles at the surface along the glass rim. The mist of droplets is in the upper middle of the frame. No people."
+  }
+ ],
+ "caption_short": "The spray over a glass of champagne is wine that leapt out by itself. Does it smell different to you once the fizz is gone?",
+ "caption": "On New Year's Eve you'll probably thank the winemaker for the fizz. Save a little credit for the dish towel.\n\nWatch a glass from the side and you'll see thin strings of bubbles, each one rising from the same spot. Many of those spots are cellulose fibers, about a tenth of a millimeter long, that drifted in from the air or came off a cloth.\n\nWhy does the wine need them? Its carbon dioxide is stuck between liquid molecules that cling to each other, and it can't push them apart alone. A gas pocket already waiting inside a fiber gives it an open door. It's like trying to blow up a balloon: the start is the hard part.\n\nSome glassmakers don't leave it to chance. They laser tiny marks into the bottom of the glass, and bubbles rise from those instead.\n\nThen comes the stranger bit. When a bubble breaks at the surface, the hole it leaves snaps shut and flings up a thread of wine, which splits into droplets rich in aroma.\n\nThe glowing dots stand in for gas you couldn't see, and the fiber is drawn far larger than life.\n\nBeer fizzes with the same gas. So why do you think its foam lasts so much longer?",
+ "hashtags": [
+  "#Champagne",
+  "#Bubbles",
+  "#FoodScience",
+  "#Physics",
+  "#Science"
+ ],
+ "keywords": [
+  "why does champagne bubble",
+  "how champagne is made",
+  "champagne bubbles",
+  "sparkling wine",
+  "new years eve"
+ ],
+ "thumbnail": {
+  "image": "img/b6.png"
+ },
+ "sources": [
+  {
+   "name": "Polidori, Jeandet and Liger-Belair 2009, Bubbles and Flow Patterns in Champagne, American Scientist 97(4)",
+   "url": "https://www.americanscientist.org/article/bubbles-and-flow-patterns-in-champagne",
+   "quote": "Natural effervescence depends on a random condition: the presence of tiny cellulose fibers deposited from the air or left over after wiping the glass with a towel, which cling to the glass due to electrostatic forces. Each fiber, about 100 micrometers long, develops an internal gas pocket as the glass is filled. if the fiber is completely submerged before it can be filled, it will hold onto its trapped air. To aggregate, CO2 has to push through liquid molecules held together by van der Waals forces, which it would not have enough energy to do on its own. The gas pockets lower the energy barrier to bubble formation. Once a bubble grows to a size of 10 to 50 micrometers, it is buoyant enough to detach from the fiber, and another one forms like clockwork; an average of 30 bubbles per second are released from each fiber. The bubbles expand from further diffusion of CO2 into them as they rise. bursting CO2 bubbles propel the aroma of sparkling wine into the drinker's nose and mouth. The inrushing sides of the collapsing bubble meet at the bottom of the cavity and cause it to eject a jet of liquid, which breaks up into droplets. Glassmakers use a laser to engrave artificial nucleation sites at the bottom of the glass"
+  },
+  {
+   "name": "Liger-Belair 2021, How Many CO2 Bubbles in a Glass of Beer?, ACS Omega",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8047704/",
+   "quote": "most of the bubble nucleation sites found in glasses poured with sparkling beverages were located on pre-existing gas cavities trapped inside microcrevices in the glass wall (done by the glassmaker to trigger effervescence) or inside tiny hollow cellulose fibers"
+  },
+  {
+   "name": "Ghabache et al. 2016, Evaporation of droplets in a Champagne wine aerosol, Scientific Reports",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4850397/",
+   "quote": "When these bubbles reach the surface and rupture, they project a multitude of tiny droplets in the form of a particular aerosol holding a concentrate of wine aromas."
+  }
+ ]
+}

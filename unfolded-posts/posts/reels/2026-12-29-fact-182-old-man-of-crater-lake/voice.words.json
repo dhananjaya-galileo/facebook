@@ -1,0 +1,467 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.232
+ },
+ {
+  "word": "dead",
+  "start": 0.313,
+  "end": 0.522
+ },
+ {
+  "word": "tree",
+  "start": 0.569,
+  "end": 0.824
+ },
+ {
+  "word": "has",
+  "start": 0.871,
+  "end": 0.975
+ },
+ {
+  "word": "stood",
+  "start": 1.01,
+  "end": 1.231
+ },
+ {
+  "word": "upright",
+  "start": 1.289,
+  "end": 1.672
+ },
+ {
+  "word": "in",
+  "start": 1.707,
+  "end": 1.776
+ },
+ {
+  "word": "a",
+  "start": 1.811,
+  "end": 1.846
+ },
+ {
+  "word": "lake",
+  "start": 1.904,
+  "end": 2.113
+ },
+ {
+  "word": "since",
+  "start": 2.148,
+  "end": 2.345
+ },
+ {
+  "word": "eighteen",
+  "start": 2.403,
+  "end": 2.798
+ },
+ {
+  "word": "ninety-six.",
+  "start": 2.856,
+  "end": 3.738
+ },
+ {
+  "word": "Under",
+  "start": 4.342,
+  "end": 4.598
+ },
+ {
+  "word": "it:",
+  "start": 4.656,
+  "end": 4.957
+ },
+ {
+  "word": "up",
+  "start": 5.341,
+  "end": 5.457
+ },
+ {
+  "word": "to",
+  "start": 5.503,
+  "end": 5.561
+ },
+ {
+  "word": "nineteen",
+  "start": 5.642,
+  "end": 6.026
+ },
+ {
+  "word": "hundred",
+  "start": 6.072,
+  "end": 6.327
+ },
+ {
+  "word": "feet",
+  "start": 6.374,
+  "end": 6.536
+ },
+ {
+  "word": "of",
+  "start": 6.56,
+  "end": 6.618
+ },
+ {
+  "word": "water.",
+  "start": 6.687,
+  "end": 7.21
+ },
+ {
+  "word": "At",
+  "start": 7.906,
+  "end": 8.069
+ },
+ {
+  "word": "Crater",
+  "start": 8.139,
+  "end": 8.417
+ },
+ {
+  "word": "Lake,",
+  "start": 8.475,
+  "end": 8.696
+ },
+ {
+  "word": "Oregon,",
+  "start": 8.742,
+  "end": 9.3
+ },
+ {
+  "word": "they",
+  "start": 9.416,
+  "end": 9.578
+ },
+ {
+  "word": "call",
+  "start": 9.625,
+  "end": 9.81
+ },
+ {
+  "word": "him",
+  "start": 9.868,
+  "end": 9.961
+ },
+ {
+  "word": "the",
+  "start": 10.008,
+  "end": 10.089
+ },
+ {
+  "word": "Old",
+  "start": 10.205,
+  "end": 10.437
+ },
+ {
+  "word": "Man.",
+  "start": 10.507,
+  "end": 10.948
+ },
+ {
+  "word": "In",
+  "start": 11.761,
+  "end": 11.912
+ },
+ {
+  "word": "nineteen",
+  "start": 11.981,
+  "end": 12.353
+ },
+ {
+  "word": "thirty-eight,",
+  "start": 12.399,
+  "end": 13.038
+ },
+ {
+  "word": "rangers",
+  "start": 13.247,
+  "end": 13.607
+ },
+ {
+  "word": "tracked",
+  "start": 13.642,
+  "end": 13.909
+ },
+ {
+  "word": "him",
+  "start": 13.932,
+  "end": 14.013
+ },
+ {
+  "word": "for",
+  "start": 14.06,
+  "end": 14.153
+ },
+ {
+  "word": "sixty-two",
+  "start": 14.222,
+  "end": 14.745
+ },
+ {
+  "word": "miles.",
+  "start": 14.814,
+  "end": 15.337
+ },
+ {
+  "word": "He",
+  "start": 15.941,
+  "end": 16.057
+ },
+ {
+  "word": "can",
+  "start": 16.103,
+  "end": 16.208
+ },
+ {
+  "word": "even",
+  "start": 16.254,
+  "end": 16.405
+ },
+ {
+  "word": "drift",
+  "start": 16.451,
+  "end": 16.684
+ },
+ {
+  "word": "against",
+  "start": 16.719,
+  "end": 16.974
+ },
+ {
+  "word": "the",
+  "start": 17.009,
+  "end": 17.078
+ },
+ {
+  "word": "wind.",
+  "start": 17.125,
+  "end": 17.589
+ },
+ {
+  "word": "In",
+  "start": 18.286,
+  "end": 18.437
+ },
+ {
+  "word": "nineteen",
+  "start": 18.495,
+  "end": 18.866
+ },
+ {
+  "word": "eighty-eight,",
+  "start": 18.913,
+  "end": 19.54
+ },
+ {
+  "word": "submarine",
+  "start": 19.749,
+  "end": 20.213
+ },
+ {
+  "word": "scientists",
+  "start": 20.248,
+  "end": 20.747
+ },
+ {
+  "word": "tied",
+  "start": 20.782,
+  "end": 21.003
+ },
+ {
+  "word": "him",
+  "start": 21.026,
+  "end": 21.107
+ },
+ {
+  "word": "up.",
+  "start": 21.165,
+  "end": 21.479
+ },
+ {
+  "word": "A",
+  "start": 22.175,
+  "end": 22.256
+ },
+ {
+  "word": "storm",
+  "start": 22.349,
+  "end": 22.651
+ },
+ {
+  "word": "blew",
+  "start": 22.686,
+  "end": 22.883
+ },
+ {
+  "word": "in.",
+  "start": 22.941,
+  "end": 23.243
+ },
+ {
+  "word": "Then",
+  "start": 23.522,
+  "end": 23.696
+ },
+ {
+  "word": "it",
+  "start": 23.743,
+  "end": 23.801
+ },
+ {
+  "word": "snowed.",
+  "start": 23.847,
+  "end": 24.346
+ },
+ {
+  "word": "In",
+  "start": 25.043,
+  "end": 25.194
+ },
+ {
+  "word": "August.",
+  "start": 25.252,
+  "end": 25.786
+ },
+ {
+  "word": "They",
+  "start": 26.483,
+  "end": 26.645
+ },
+ {
+  "word": "let",
+  "start": 26.691,
+  "end": 26.808
+ },
+ {
+  "word": "him",
+  "start": 26.842,
+  "end": 26.924
+ },
+ {
+  "word": "go,",
+  "start": 26.97,
+  "end": 27.376
+ },
+ {
+  "word": "and",
+  "start": 27.435,
+  "end": 27.562
+ },
+ {
+  "word": "the",
+  "start": 27.609,
+  "end": 27.678
+ },
+ {
+  "word": "weather",
+  "start": 27.702,
+  "end": 27.934
+ },
+ {
+  "word": "cleared.",
+  "start": 27.98,
+  "end": 28.445
+ },
+ {
+  "word": "Why",
+  "start": 29.257,
+  "end": 29.466
+ },
+ {
+  "word": "hasn't",
+  "start": 29.536,
+  "end": 29.803
+ },
+ {
+  "word": "he",
+  "start": 29.838,
+  "end": 29.896
+ },
+ {
+  "word": "sunk?",
+  "start": 29.989,
+  "end": 30.453
+ },
+ {
+  "word": "Maybe",
+  "start": 31.15,
+  "end": 31.417
+ },
+ {
+  "word": "rocks",
+  "start": 31.498,
+  "end": 31.8
+ },
+ {
+  "word": "once",
+  "start": 31.858,
+  "end": 32.055
+ },
+ {
+  "word": "weighed",
+  "start": 32.101,
+  "end": 32.345
+ },
+ {
+  "word": "down",
+  "start": 32.368,
+  "end": 32.554
+ },
+ {
+  "word": "his",
+  "start": 32.589,
+  "end": 32.682
+ },
+ {
+  "word": "roots.",
+  "start": 32.74,
+  "end": 33.262
+ },
+ {
+  "word": "Nobody's",
+  "start": 33.959,
+  "end": 34.365
+ },
+ {
+  "word": "proved",
+  "start": 34.412,
+  "end": 34.679
+ },
+ {
+  "word": "it.",
+  "start": 34.714,
+  "end": 34.946
+ },
+ {
+  "word": "One",
+  "start": 35.549,
+  "end": 35.782
+ },
+ {
+  "word": "park",
+  "start": 35.828,
+  "end": 36.025
+ },
+ {
+  "word": "scientist's",
+  "start": 36.072,
+  "end": 36.548
+ },
+ {
+  "word": "fine",
+  "start": 36.594,
+  "end": 36.827
+ },
+ {
+  "word": "with",
+  "start": 36.861,
+  "end": 36.989
+ },
+ {
+  "word": "not",
+  "start": 37.059,
+  "end": 37.256
+ },
+ {
+  "word": "knowing.",
+  "start": 37.303,
+  "end": 37.941
+ }
+]

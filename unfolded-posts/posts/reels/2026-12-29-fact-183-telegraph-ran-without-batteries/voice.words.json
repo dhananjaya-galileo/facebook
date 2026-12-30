@@ -1,0 +1,457 @@
+[
+ {
+  "word": "How",
+  "start": 0.136,
+  "end": 0.16
+ },
+ {
+  "word": "did",
+  "start": 0.2,
+  "end": 0.32
+ },
+ {
+  "word": "a",
+  "start": 0.36,
+  "end": 0.4
+ },
+ {
+  "word": "telegraph",
+  "start": 0.48,
+  "end": 1.12
+ },
+ {
+  "word": "run",
+  "start": 1.22,
+  "end": 1.52
+ },
+ {
+  "word": "with",
+  "start": 1.584,
+  "end": 1.84
+ },
+ {
+  "word": "its",
+  "start": 1.88,
+  "end": 2.0
+ },
+ {
+  "word": "batteries",
+  "start": 2.056,
+  "end": 2.56
+ },
+ {
+  "word": "unplugged?",
+  "start": 2.688,
+  "end": 3.521
+ },
+ {
+  "word": "In",
+  "start": 3.893,
+  "end": 4.64
+ },
+ {
+  "word": "eighteen",
+  "start": 4.684,
+  "end": 5.04
+ },
+ {
+  "word": "fifty-nine,",
+  "start": 5.107,
+  "end": 6.16
+ },
+ {
+  "word": "Boston",
+  "start": 6.229,
+  "end": 6.64
+ },
+ {
+  "word": "talked",
+  "start": 6.697,
+  "end": 7.04
+ },
+ {
+  "word": "to",
+  "start": 7.093,
+  "end": 7.2
+ },
+ {
+  "word": "Portland",
+  "start": 7.244,
+  "end": 7.6
+ },
+ {
+  "word": "for",
+  "start": 7.68,
+  "end": 7.92
+ },
+ {
+  "word": "two",
+  "start": 8.0,
+  "end": 8.24
+ },
+ {
+  "word": "hours.",
+  "start": 8.32,
+  "end": 8.88
+ },
+ {
+  "word": "Science",
+  "start": 8.99,
+  "end": 9.76
+ },
+ {
+  "word": "or",
+  "start": 9.84,
+  "end": 10.0
+ },
+ {
+  "word": "fiction?",
+  "start": 10.06,
+  "end": 11.12
+ },
+ {
+  "word": "Science.",
+  "start": 11.19,
+  "end": 11.76
+ },
+ {
+  "word": "The",
+  "start": 11.88,
+  "end": 12.24
+ },
+ {
+  "word": "night",
+  "start": 12.28,
+  "end": 12.48
+ },
+ {
+  "word": "glowed",
+  "start": 12.533,
+  "end": 12.88
+ },
+ {
+  "word": "so",
+  "start": 12.987,
+  "end": 13.2
+ },
+ {
+  "word": "bright,",
+  "start": 13.257,
+  "end": 14.0
+ },
+ {
+  "word": "gold",
+  "start": 14.048,
+  "end": 14.24
+ },
+ {
+  "word": "miners",
+  "start": 14.297,
+  "end": 14.64
+ },
+ {
+  "word": "got",
+  "start": 14.68,
+  "end": 14.8
+ },
+ {
+  "word": "up",
+  "start": 14.853,
+  "end": 14.96
+ },
+ {
+  "word": "for",
+  "start": 15.0,
+  "end": 15.12
+ },
+ {
+  "word": "breakfast.",
+  "start": 15.176,
+  "end": 15.84
+ },
+ {
+  "word": "Northern",
+  "start": 15.92,
+  "end": 16.56
+ },
+ {
+  "word": "lights",
+  "start": 16.617,
+  "end": 16.96
+ },
+ {
+  "word": "reached",
+  "start": 16.99,
+  "end": 17.2
+ },
+ {
+  "word": "Cuba.",
+  "start": 17.296,
+  "end": 17.76
+ },
+ {
+  "word": "Telegraph",
+  "start": 17.864,
+  "end": 18.8
+ },
+ {
+  "word": "lines",
+  "start": 18.867,
+  "end": 19.2
+ },
+ {
+  "word": "threw",
+  "start": 19.24,
+  "end": 19.44
+ },
+ {
+  "word": "sparks,",
+  "start": 19.52,
+  "end": 20.08
+ },
+ {
+  "word": "and",
+  "start": 20.2,
+  "end": 20.56
+ },
+ {
+  "word": "some",
+  "start": 20.608,
+  "end": 20.8
+ },
+ {
+  "word": "offices",
+  "start": 20.88,
+  "end": 21.44
+ },
+ {
+  "word": "caught",
+  "start": 21.486,
+  "end": 21.76
+ },
+ {
+  "word": "fire.",
+  "start": 21.84,
+  "end": 22.24
+ },
+ {
+  "word": "The",
+  "start": 22.4,
+  "end": 22.88
+ },
+ {
+  "word": "power",
+  "start": 22.947,
+  "end": 23.28
+ },
+ {
+  "word": "was",
+  "start": 23.34,
+  "end": 23.52
+ },
+ {
+  "word": "coming",
+  "start": 23.566,
+  "end": 23.84
+ },
+ {
+  "word": "from",
+  "start": 23.888,
+  "end": 24.08
+ },
+ {
+  "word": "ninety-three",
+  "start": 24.137,
+  "end": 24.72
+ },
+ {
+  "word": "million",
+  "start": 24.78,
+  "end": 25.2
+ },
+ {
+  "word": "miles",
+  "start": 25.253,
+  "end": 25.52
+ },
+ {
+  "word": "away.",
+  "start": 25.6,
+  "end": 26.0
+ },
+ {
+  "word": "A",
+  "start": 26.28,
+  "end": 26.56
+ },
+ {
+  "word": "giant",
+  "start": 26.627,
+  "end": 26.96
+ },
+ {
+  "word": "eruption",
+  "start": 27.013,
+  "end": 27.44
+ },
+ {
+  "word": "on",
+  "start": 27.493,
+  "end": 27.6
+ },
+ {
+  "word": "the",
+  "start": 27.62,
+  "end": 27.68
+ },
+ {
+  "word": "Sun",
+  "start": 27.76,
+  "end": 28.0
+ },
+ {
+  "word": "had",
+  "start": 28.04,
+  "end": 28.16
+ },
+ {
+  "word": "shaken",
+  "start": 28.229,
+  "end": 28.64
+ },
+ {
+  "word": "Earth's",
+  "start": 28.693,
+  "end": 29.04
+ },
+ {
+  "word": "magnetic",
+  "start": 29.093,
+  "end": 29.52
+ },
+ {
+  "word": "field.",
+  "start": 29.587,
+  "end": 30.08
+ },
+ {
+  "word": "That",
+  "start": 30.192,
+  "end": 30.64
+ },
+ {
+  "word": "pushed",
+  "start": 30.686,
+  "end": 30.96
+ },
+ {
+  "word": "electricity",
+  "start": 31.02,
+  "end": 31.68
+ },
+ {
+  "word": "through",
+  "start": 31.72,
+  "end": 32.0
+ },
+ {
+  "word": "the",
+  "start": 32.02,
+  "end": 32.08
+ },
+ {
+  "word": "ground,",
+  "start": 32.149,
+  "end": 32.88
+ },
+ {
+  "word": "into",
+  "start": 32.928,
+  "end": 33.12
+ },
+ {
+  "word": "the",
+  "start": 33.14,
+  "end": 33.2
+ },
+ {
+  "word": "wires.",
+  "start": 33.293,
+  "end": 33.92
+ },
+ {
+  "word": "In",
+  "start": 34.107,
+  "end": 34.48
+ },
+ {
+  "word": "twenty",
+  "start": 34.537,
+  "end": 34.88
+ },
+ {
+  "word": "twelve,",
+  "start": 34.937,
+  "end": 35.6
+ },
+ {
+  "word": "the",
+  "start": 35.62,
+  "end": 35.68
+ },
+ {
+  "word": "Sun",
+  "start": 35.76,
+  "end": 36.0
+ },
+ {
+  "word": "did",
+  "start": 36.04,
+  "end": 36.16
+ },
+ {
+  "word": "it",
+  "start": 36.187,
+  "end": 36.24
+ },
+ {
+  "word": "again.",
+  "start": 36.307,
+  "end": 36.8
+ },
+ {
+  "word": "It",
+  "start": 37.013,
+  "end": 37.44
+ },
+ {
+  "word": "missed",
+  "start": 37.497,
+  "end": 37.84
+ },
+ {
+  "word": "us",
+  "start": 37.92,
+  "end": 38.08
+ },
+ {
+  "word": "by",
+  "start": 38.133,
+  "end": 38.24
+ },
+ {
+  "word": "about",
+  "start": 38.28,
+  "end": 38.48
+ },
+ {
+  "word": "a",
+  "start": 38.52,
+  "end": 38.56
+ },
+ {
+  "word": "week.",
+  "start": 38.624,
+  "end": 38.96
+ }
+]

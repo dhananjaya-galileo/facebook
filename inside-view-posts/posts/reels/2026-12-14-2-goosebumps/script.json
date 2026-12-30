@@ -1,0 +1,149 @@
+{
+ "number": 2,
+ "title": "Inside a Goosebump",
+ "series": "inside view",
+ "topic": "human body",
+ "hook": "contradiction",
+ "beats": [
+  {
+   "text": "Your goosebumps are trying to fluff up fur you don't have.",
+   "media": "video",
+   "ref": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "prompt": "Goosebumps on a human forearm seen from very close at a low angle, lit hard from the left side so every bump throws a small shadow: many small, evenly spaced, natural-sized bumps covering the skin from edge to edge, exactly one fine pale hair standing straight up out of each bump. Real warm skin tone with pores and fine lines, a cold blue background softly blurred at the top. Intact healthy skin, nothing cut open."
+  },
+  {
+   "text": "Each bump has a hair rooted deep below.",
+   "media": "video",
+   "ref": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "label": "HAIR FOLLICLE@hair",
+   "point": [
+    0.45,
+    0.45
+   ],
+   "prompt": "Very close cutaway block of human skin filling the frame: a raised bump of skin on top with one fine hair coming out of its middle, thin outer layer, thick pink glistening middle layer with fine fibres, soft yellow fat at the bottom. One hair root runs down inside a long narrow sleeve (the follicle) slightly tilted, ending in a small rounded bulb deep in the pink layer. The sleeve stands in the middle of the frame."
+  },
+  {
+   "text": "Tied to that root is a tiny muscle.",
+   "media": "video",
+   "ref": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "label": "ARRECTOR PILI@root",
+   "point": [
+    0.47,
+    0.42
+   ],
+   "prompt": "Macro cutaway inside human skin: a tilted hair follicle on the right with a slim reddish diagonal muscle band on its left, joined to the lower follicle and to the underside of the skin at the upper left, thin pale green nerve threads winding around the muscle. A soft pulse of light runs along the nerve, the muscle shortens and thickens, the follicle is pulled more upright, and the skin above rises into a small bump as the hair stands up. Steady camera, very close. One continuous shot, no speech."
+  },
+  {
+   "text": "Cold fires a nerve, the muscle pulls, the hair stands up.",
+   "media": "same",
+   "ref": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps"
+  },
+  {
+   "text": "On a cat, that traps a blanket of air.",
+   "media": "video",
+   "ref": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "prompt": "Very close side view into thick grey tabby cat fur standing on end: dense long hairs rising almost straight up from pale skin at the bottom of the frame, warm hazy golden air held still between the hairs, cold blue air above the tips. Each hair sharp and detailed, backlit. Only fur and skin, no face."
+  },
+  {
+   "text": "On you, it barely helps.",
+   "media": "video",
+   "ref": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "prompt": "Very close side view along the surface of a human forearm with goosebumps, a few thin short hairs standing up far apart from each other, wide bare gaps of skin between them, cold blue air flowing freely over the skin. Cool light from behind, real skin texture."
+  },
+  {
+   "text": "But in mice, Harvard scientists found something odd.",
+   "media": "video",
+   "ref": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "prompt": "Very close view of the dense soft brown fur on the back of a healthy live mouse seen from the side, fur slightly fluffed up, a small round ear softly blurred in the upper part of the frame, cold pale blue light from one side. Calm, natural, every hair detailed."
+  },
+  {
+   "text": "That same nerve also wraps around the stem cells that regrow hair.",
+   "media": "video",
+   "ref": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "label": "STEM CELLS@stem",
+   "point": [
+    0.4,
+    0.615
+   ],
+   "prompt": "Microscopic view of the lower part of one hair follicle inside skin: a cluster of plump rounded translucent blue cells packed around the follicle in the middle of the upper half, and thin glowing green nerve fibres wrapped around those blue cells like ribbon. A reddish muscle band joins the follicle from the side. Wet pink tissue softly blurred behind."
+  },
+  {
+   "text": "If the cold lasts, it wakes them, and new hair grows.",
+   "media": "video",
+   "ref": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "prompt": "Microscopic cutaway of a hair follicle in pink skin tissue: green nerve fibres around it releasing many tiny bright green droplets onto plump translucent blue cells that glow from inside, and a fresh dark new hair growing upward from a rounded bulb through the middle of the follicle. Wet glistening tissue, soft light."
+  },
+  {
+   "text": "Goosebumps now, new fur later. At least if you're a mouse.",
+   "media": "video",
+   "ref": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "prompt": "Beautiful extreme macro of one single goosebump on human skin in the centre of the frame, one fine golden hair standing perfectly upright from its tip, rows of softly blurred goosebumps behind it, warm backlight glowing on the hair, cool blue shadows. Clear, strong, simple image."
+  }
+ ],
+ "caption_short": "Your arm still fluffs up a fur coat that isn't there. What else does your body do for an animal you no longer are?",
+ "caption": "You step out of a warm shower, and your arms turn bumpy within moments. Your skin is trying to puff up a coat you don't have.\n\nEvery one of those bumps has a hair in it, and fixed to the hair's root is a strip of smooth muscle called the arrector pili. Cold sets off a nerve, the muscle shortens and the hair is pulled upright.\n\nIt works well on a cat. Raised fur holds still air close to the skin, the way a fluffy duvet does. We have too little body hair for that to do much.\n\nSo why keep the equipment? In 2020, a team from Harvard and National Taiwan University looked at the skin of mice and found the nerve doing a second job. Its fibers also reach the stem cells that rebuild hair. During a long cold spell, the nerve became busier, those cells switched on and new hair grew.\n\nThat was in mice. It doesn't mean that feeling cold will grow hair on people.\n\nThe pictures are simplified, with the cells and nerves colored so you can tell them apart.\n\nWhere do you notice goosebumps first: your arms, your legs or the back of your neck?",
+ "hashtags": [
+  "#Goosebumps",
+  "#Skin",
+  "#HumanBody",
+  "#Anatomy",
+  "#Science"
+ ],
+ "keywords": [
+  "why do we get goosebumps",
+  "what causes goosebumps",
+  "arrector pili muscle",
+  "hair follicle",
+  "human body facts"
+ ],
+ "sources": [
+  {
+   "name": "OpenStax, Anatomy and Physiology 2e, 5.2 Accessory Structures of the Skin",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "quote": "Each hair root is connected to a smooth muscle called the arrector pili that contracts in response to nerve signals from the sympathetic nervous system, making the external hair shaft “stand up.” The primary purpose for this is to trap a layer of air to add insulation. This is visible in humans as goose bumps and even more obvious in animals, such as when a frightened cat raises its fur."
+  },
+  {
+   "name": "OpenStax, Anatomy and Physiology 2e, 5.2 Accessory Structures of the Skin",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "quote": "The hair root ends deep in the dermis at the hair bulb"
+  },
+  {
+   "name": "OpenStax, Anatomy and Physiology 2e, 5.2 Accessory Structures of the Skin",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+   "quote": "Of course, this is much more obvious in organisms with a heavier coat than most humans, such as dogs and cats."
+  },
+  {
+   "name": "Harvard Stem Cell and Regenerative Biology, The real reason behind goosebumps (study in Cell, 2020)",
+   "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "quote": "Goosebumps might protect animals with thick fur from the cold, but we humans don’t seem to benefit from the reaction much"
+  },
+  {
+   "name": "Harvard Stem Cell and Regenerative Biology, The real reason behind goosebumps (study in Cell, 2020)",
+   "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "quote": "the cold triggers sympathetic neurons to send a nerve signal, and the muscle reacts by contracting and causing the hair to stand on end"
+  },
+  {
+   "name": "Harvard Stem Cell and Regenerative Biology, The real reason behind goosebumps (study in Cell, 2020)",
+   "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "quote": "In fact, the nerve fibers wrapped around the hair follicle stem cells like a ribbon."
+  },
+  {
+   "name": "Harvard Stem Cell and Regenerative Biology, The real reason behind goosebumps (study in Cell, 2020)",
+   "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "quote": "Under prolonged cold, the nerve was activated at a much higher level and more neurotransmitters were released, causing the stem cells to activate quickly, regenerate the hair follicle, and grow new hair."
+  },
+  {
+   "name": "Harvard Stem Cell and Regenerative Biology, The real reason behind goosebumps (study in Cell, 2020)",
+   "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "quote": "Published in the journal Cell , these findings in mice give researchers a better understanding of how different cell types interact"
+  },
+  {
+   "name": "Harvard Stem Cell and Regenerative Biology, The real reason behind goosebumps (study in Cell, 2020)",
+   "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps",
+   "quote": "who led the study in collaboration with Professor Sung-Jan Lin of National Taiwan University"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b6.png"
+ }
+}

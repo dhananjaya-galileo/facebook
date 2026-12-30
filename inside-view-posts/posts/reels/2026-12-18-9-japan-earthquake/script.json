@@ -1,0 +1,171 @@
+{
+ "number": 9,
+ "title": "The Quake That Broke Inside a Plate",
+ "series": "inside view",
+ "trend": "japan earthquakes",
+ "hook": "right now",
+ "beats": [
+  {
+   "text": "Right now, the Pacific seafloor is sliding down beneath northern Japan.",
+   "media": "video",
+   "ref": "https://pubs.usgs.gov/of/2010/1083/c/",
+   "prompt": "Veo 3.1 Lite. Underwater close view of a deep V-shaped ocean trench in the upper half of the frame, its rocky walls in dim blue light, with the rock below cut open to show the dark grey seafloor slab bending down at the trench and diving beneath the brown land crust. Fine sediment drifts gently. Slow steady camera glide down along the slab into the warm glowing mantle. One continuous shot, nothing breaks apart or appears, no speech."
+  },
+  {
+   "text": "About three and a half inches a year.",
+   "media": "same",
+   "ref": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"
+  },
+  {
+   "text": "At a deep trench, it bends and sinks into the mantle.",
+   "media": "video",
+   "ref": "https://pubs.usgs.gov/of/2010/1083/c/",
+   "label": "TRENCH@trench",
+   "prompt": "Veo 3.1 Lite. Cutaway of the Earth's crust under the sea filling the frame, like a slice through a giant model: at the top a thin band of deep blue ocean, below it a thick dark grey basalt slab of seafloor coming in from the right, bending and sliding down to the left beneath a thicker, lighter brown block of land crust. Beneath both, warm dark orange-brown mantle rock. The slab creeps very slowly downward to the left. Slow steady push-in toward the bend. One continuous shot, nothing breaks apart or appears, no speech.",
+   "point": [
+    0.665,
+    0.205
+   ]
+  },
+  {
+   "text": "Most quakes start where two plates grind together.",
+   "media": "same",
+   "ref": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+  },
+  {
+   "text": "Friday's magnitude seven point one started somewhere stranger.",
+   "media": "video",
+   "ref": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "prompt": "Veo 3.1 Lite. Deep underground cutaway filling the frame: a thick dark grey slab of old seafloor rock slants steeply down from the upper right to the lower left through warm orange-brown mantle rock. The camera glides slowly toward the middle of the slab and into its dense, coarse crystalline rock. One continuous shot, nothing breaks apart or appears, no speech."
+  },
+  {
+   "text": "About fifty miles down, inside the sinking slab itself.",
+   "media": "same",
+   "ref": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "label": "SINKING SLAB@slab",
+   "point": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "text": "The rock strained, then slipped along a fault.",
+   "media": "video",
+   "ref": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "label": "FAULT@fault",
+   "prompt": "Veo 3.1 Lite. Extreme close cutaway deep inside dark grey crystalline rock filling the frame: one clean diagonal fault line crosses the upper half. The two rock blocks on each side slide a short way past each other along the line, with a little fine rock dust along it. Slow push-in toward the fault. No explosion, no fire, no sparks. One continuous shot, nothing breaks apart or appears, no speech.",
+   "point": [
+    0.64,
+    0.34
+   ]
+  },
+  {
+   "text": "Quakes this size move a patch roughly twenty-eight miles long.",
+   "media": "same",
+   "ref": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"
+  },
+  {
+   "text": "Waves raced out like rings on a pond,",
+   "media": "video",
+   "ref": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "prompt": "Veo 3.1 Lite. Wide cutaway block of the Earth's crust filling the frame: at the top a thin strip of dark coastline and sea at dusk, below it thick layers of brown and grey rock. From a point deep in the rock, soft pale glowing rings spread outward and upward in smooth even circles through the rock until they reach the surface. Slow gentle upward camera move. No explosion, no fire. One continuous shot, nothing breaks apart or appears, no speech."
+  },
+  {
+   "text": "a quick jolt, then slower shaking.",
+   "media": "same",
+   "ref": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+  },
+  {
+   "text": "And the seafloor? Still sliding.",
+   "media": "video",
+   "ref": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "prompt": "Cut from the crust clip, running backwards: a slow pull-out from where the two plates meet."
+  }
+ ],
+ "caption_short": "Friday's quake off Japan didn't start where two plates meet. It broke inside a slab of old seafloor, already fifty miles down.",
+ "caption": "On Friday, December 18, a magnitude 7.1 earthquake shook the sea east of Hokkaido, Japan. It didn't start where most people picture an earthquake starting.\n\nMost quakes begin along the edges of plates, where rough rock catches while the rest keeps moving. This one began about 80 kilometers (50 miles) down, inside the Pacific plate itself, in a slab of seafloor that has already sunk beneath its neighbor.\n\nThat plate moves around 9 centimeters (3.5 inches) a year here. Think of a conveyor belt that bends at a deep trench and keeps going down. The belt itself gets strained, and now and then a piece of it slips.\n\nThe stranger part is the size. A quake like this isn't a point. It's usually a patch of fault around 45 kilometers long and 20 wide (28 by 12 miles).\n\nTwo kinds of waves then spread out. The faster ones arrive first and squeeze and stretch the ground. The slower ones follow and shake it sideways. USGS says aftershocks, some of them strong, may follow.\n\nThe pictures are simplified and not to scale.\n\nWhy would the gap between the two waves tell you how far away a quake was?",
+ "hashtags": [
+  "#Earthquake",
+  "#Japan",
+  "#Geology",
+  "#EarthScience",
+  "#Science"
+ ],
+ "keywords": [
+  "japan earthquake",
+  "what causes earthquakes",
+  "how earthquakes happen",
+  "subduction zone",
+  "tectonic plates"
+ ],
+ "sources": [
+  {
+   "name": "USGS, M 7.1 East of Hokkaido, Japan, event page (Dec 18, 2026)",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "quote": "The December 18, 2026, M 7.1 earthquake near East of Hokkaido, Japan, occurred as the result of oblique faulting at intermediate depths within the subducted Pacific slab."
+  },
+  {
+   "name": "USGS, M 7.1 East of Hokkaido, Japan, event page (Dec 18, 2026)",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "quote": "At the location of this earthquake, the Pacific plate is moving towards the west-northwest with respect to the North America plate (Okhotsk microplate) at approximately 9 cm/yr. The Pacific plate begins its subduction beneath the North America plate at the Kuril-Kamchatka Trench, about 110 km southeast of this earthquake."
+  },
+  {
+   "name": "USGS, M 7.1 East of Hokkaido, Japan, event page (Dec 18, 2026)",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "quote": "Intermediate-depth earthquakes represent deformation within subducted slabs rather than at the shallow plate interface between subducting and overriding tectonic plates."
+  },
+  {
+   "name": "USGS, M 7.1 East of Hokkaido, Japan, event page (Dec 18, 2026)",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "quote": "Faulting events of the size of this earthquake are typically about 45 km by 20 km in size (length x width)."
+  },
+  {
+   "name": "USGS, M 7.1 East of Hokkaido, Japan, event page (Dec 18, 2026)",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "quote": "Aftershocks, some potentially with strong shaking, may follow this earthquake."
+  },
+  {
+   "name": "USGS earthquake catalog, us7000u727 (depth 79.744 km)",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u727&format=geojson",
+   "quote": "\"coordinates\":[147.6085,44.0264,79.744]"
+  },
+  {
+   "name": "USGS Open-File Report 2010-1083-C, Kuril-Kamchatka Arc",
+   "url": "https://pubs.usgs.gov/of/2010/1083/c/",
+   "quote": "The arc extends about 2,100 km from Hokkaido, Japan, along the Kuril Islands and the pacific coast of the Kamchatka, Russia, peninsula"
+  },
+  {
+   "name": "USGS Open-File Report 2010-1083-C, Kuril-Kamchatka Arc",
+   "url": "https://pubs.usgs.gov/of/2010/1083/c/",
+   "quote": "It marks the region where the Pacific plate subducts into the mantle beneath the Okhotsk microplate, a part of the larger North America plate. This subduction is responsible for the generation of the Kuril Islands chain and the deep offshore Kuril-Kamchatka trench."
+  },
+  {
+   "name": "USGS, The Science of Earthquakes",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "quote": "The plate boundaries are made up of many faults, and most of the earthquakes around the world occur on these faults. Since the edges of the plates are rough, they get stuck while the rest of the plate keeps moving."
+  },
+  {
+   "name": "USGS, The Science of Earthquakes",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "quote": "The energy radiates outward from the fault in all directions in the form of seismic waves like ripples on a pond."
+  },
+  {
+   "name": "USGS, The Science of Earthquakes",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "quote": "The P waves travel faster and shake the ground where you are first. Then the S waves follow and shake the ground also."
+  },
+  {
+   "name": "USGS, The Science of Earthquakes",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "quote": "P Waves alternately compress and stretch the crustal material parallel to the direction they are propagating. S Waves cause the crustal material to move back and forth perpendicular to the direction they are travelling."
+  },
+  {
+   "name": "USGS, The Science of Earthquakes",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "quote": "The tectonic plates divide the Earth's crust into distinct \"plates\" that are always slowly moving."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b3.png"
+ }
+}

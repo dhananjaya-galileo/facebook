@@ -1,0 +1,477 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.221
+ },
+ {
+  "word": "little",
+  "start": 0.279,
+  "end": 0.488
+ },
+ {
+  "word": "wheel",
+  "start": 0.511,
+  "end": 0.708
+ },
+ {
+  "word": "can",
+  "start": 0.766,
+  "end": 0.882
+ },
+ {
+  "word": "spin",
+  "start": 0.94,
+  "end": 1.173
+ },
+ {
+  "word": "over",
+  "start": 1.231,
+  "end": 1.416
+ },
+ {
+  "word": "five",
+  "start": 1.498,
+  "end": 1.788
+ },
+ {
+  "word": "thousand",
+  "start": 1.823,
+  "end": 2.159
+ },
+ {
+  "word": "times",
+  "start": 2.206,
+  "end": 2.496
+ },
+ {
+  "word": "a",
+  "start": 2.531,
+  "end": 2.566
+ },
+ {
+  "word": "second.",
+  "start": 2.624,
+  "end": 3.158
+ },
+ {
+  "word": "It's",
+  "start": 3.599,
+  "end": 3.796
+ },
+ {
+  "word": "in",
+  "start": 3.831,
+  "end": 3.889
+ },
+ {
+  "word": "a",
+  "start": 3.936,
+  "end": 3.959
+ },
+ {
+  "word": "turbo.",
+  "start": 4.017,
+  "end": 4.621
+ },
+ {
+  "word": "The",
+  "start": 5.062,
+  "end": 5.178
+ },
+ {
+  "word": "new",
+  "start": 5.248,
+  "end": 5.41
+ },
+ {
+  "word": "Nissan",
+  "start": 5.503,
+  "end": 5.875
+ },
+ {
+  "word": "Skyline",
+  "start": 5.921,
+  "end": 6.432
+ },
+ {
+  "word": "has",
+  "start": 6.478,
+  "end": 6.629
+ },
+ {
+  "word": "two.",
+  "start": 6.711,
+  "end": 7.198
+ },
+ {
+  "word": "No",
+  "start": 7.709,
+  "end": 7.848
+ },
+ {
+  "word": "motor",
+  "start": 7.93,
+  "end": 8.197
+ },
+ {
+  "word": "turns",
+  "start": 8.243,
+  "end": 8.499
+ },
+ {
+  "word": "it.",
+  "start": 8.557,
+  "end": 8.835
+ },
+ {
+  "word": "Your",
+  "start": 9.276,
+  "end": 9.439
+ },
+ {
+  "word": "exhaust",
+  "start": 9.485,
+  "end": 9.857
+ },
+ {
+  "word": "does.",
+  "start": 9.927,
+  "end": 10.484
+ },
+ {
+  "word": "It",
+  "start": 10.995,
+  "end": 11.134
+ },
+ {
+  "word": "rushes",
+  "start": 11.192,
+  "end": 11.54
+ },
+ {
+  "word": "out",
+  "start": 11.61,
+  "end": 11.773
+ },
+ {
+  "word": "of",
+  "start": 11.807,
+  "end": 11.865
+ },
+ {
+  "word": "the",
+  "start": 11.9,
+  "end": 11.97
+ },
+ {
+  "word": "engine",
+  "start": 12.051,
+  "end": 12.446
+ },
+ {
+  "word": "and",
+  "start": 12.492,
+  "end": 12.666
+ },
+ {
+  "word": "slams",
+  "start": 12.736,
+  "end": 13.177
+ },
+ {
+  "word": "into",
+  "start": 13.224,
+  "end": 13.375
+ },
+ {
+  "word": "these",
+  "start": 13.433,
+  "end": 13.595
+ },
+ {
+  "word": "blades.",
+  "start": 13.63,
+  "end": 14.269
+ },
+ {
+  "word": "A",
+  "start": 14.872,
+  "end": 14.954
+ },
+ {
+  "word": "shaft",
+  "start": 15.047,
+  "end": 15.406
+ },
+ {
+  "word": "carries",
+  "start": 15.476,
+  "end": 15.801
+ },
+ {
+  "word": "the",
+  "start": 15.836,
+  "end": 15.905
+ },
+ {
+  "word": "spin",
+  "start": 15.952,
+  "end": 16.219
+ },
+ {
+  "word": "to",
+  "start": 16.277,
+  "end": 16.346
+ },
+ {
+  "word": "a",
+  "start": 16.428,
+  "end": 16.451
+ },
+ {
+  "word": "second",
+  "start": 16.521,
+  "end": 16.788
+ },
+ {
+  "word": "wheel,",
+  "start": 16.834,
+  "end": 17.287
+ },
+ {
+  "word": "which",
+  "start": 17.461,
+  "end": 17.67
+ },
+ {
+  "word": "sucks",
+  "start": 17.728,
+  "end": 18.03
+ },
+ {
+  "word": "in",
+  "start": 18.065,
+  "end": 18.134
+ },
+ {
+  "word": "fresh",
+  "start": 18.204,
+  "end": 18.448
+ },
+ {
+  "word": "air",
+  "start": 18.506,
+  "end": 18.645
+ },
+ {
+  "word": "and",
+  "start": 18.703,
+  "end": 18.773
+ },
+ {
+  "word": "squeezes",
+  "start": 18.819,
+  "end": 19.214
+ },
+ {
+  "word": "it.",
+  "start": 19.272,
+  "end": 19.562
+ },
+ {
+  "word": "Why",
+  "start": 20.073,
+  "end": 20.271
+ },
+ {
+  "word": "doesn't",
+  "start": 20.329,
+  "end": 20.596
+ },
+ {
+  "word": "that",
+  "start": 20.63,
+  "end": 20.793
+ },
+ {
+  "word": "shaft",
+  "start": 20.863,
+  "end": 21.188
+ },
+ {
+  "word": "grind",
+  "start": 21.246,
+  "end": 21.478
+ },
+ {
+  "word": "itself",
+  "start": 21.524,
+  "end": 21.78
+ },
+ {
+  "word": "apart?",
+  "start": 21.826,
+  "end": 22.395
+ },
+ {
+  "word": "Oil.",
+  "start": 23.092,
+  "end": 23.707
+ },
+ {
+  "word": "Its",
+  "start": 24.148,
+  "end": 24.334
+ },
+ {
+  "word": "film",
+  "start": 24.404,
+  "end": 24.648
+ },
+ {
+  "word": "can",
+  "start": 24.706,
+  "end": 24.822
+ },
+ {
+  "word": "be",
+  "start": 24.868,
+  "end": 24.949
+ },
+ {
+  "word": "as",
+  "start": 24.996,
+  "end": 25.077
+ },
+ {
+  "word": "thin",
+  "start": 25.158,
+  "end": 25.391
+ },
+ {
+  "word": "as",
+  "start": 25.46,
+  "end": 25.541
+ },
+ {
+  "word": "a",
+  "start": 25.6,
+  "end": 25.623
+ },
+ {
+  "word": "red",
+  "start": 25.692,
+  "end": 25.855
+ },
+ {
+  "word": "blood",
+  "start": 25.913,
+  "end": 26.134
+ },
+ {
+  "word": "cell.",
+  "start": 26.18,
+  "end": 26.644
+ },
+ {
+  "word": "Once",
+  "start": 27.155,
+  "end": 27.422
+ },
+ {
+  "word": "it's",
+  "start": 27.457,
+  "end": 27.596
+ },
+ {
+  "word": "cooled,",
+  "start": 27.655,
+  "end": 28.107
+ },
+ {
+  "word": "that",
+  "start": 28.223,
+  "end": 28.386
+ },
+ {
+  "word": "air",
+  "start": 28.432,
+  "end": 28.607
+ },
+ {
+  "word": "helps",
+  "start": 28.676,
+  "end": 28.932
+ },
+ {
+  "word": "the",
+  "start": 28.966,
+  "end": 29.036
+ },
+ {
+  "word": "engine",
+  "start": 29.117,
+  "end": 29.408
+ },
+ {
+  "word": "make",
+  "start": 29.431,
+  "end": 29.593
+ },
+ {
+  "word": "more",
+  "start": 29.628,
+  "end": 29.791
+ },
+ {
+  "word": "power,",
+  "start": 29.837,
+  "end": 30.406
+ },
+ {
+  "word": "and",
+  "start": 30.615,
+  "end": 30.754
+ },
+ {
+  "word": "its",
+  "start": 30.812,
+  "end": 30.929
+ },
+ {
+  "word": "next",
+  "start": 30.998,
+  "end": 31.207
+ },
+ {
+  "word": "breath",
+  "start": 31.265,
+  "end": 31.509
+ },
+ {
+  "word": "out",
+  "start": 31.555,
+  "end": 31.718
+ },
+ {
+  "word": "spins",
+  "start": 31.788,
+  "end": 32.136
+ },
+ {
+  "word": "the",
+  "start": 32.182,
+  "end": 32.252
+ },
+ {
+  "word": "wheel",
+  "start": 32.287,
+  "end": 32.461
+ },
+ {
+  "word": "again.",
+  "start": 32.519,
+  "end": 33.204
+ }
+]

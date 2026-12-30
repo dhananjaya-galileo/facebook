@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Why",
+  "start": 0.0,
+  "end": 0.209
+ },
+ {
+  "word": "does",
+  "start": 0.267,
+  "end": 0.383
+ },
+ {
+  "word": "a",
+  "start": 0.418,
+  "end": 0.441
+ },
+ {
+  "word": "cat's",
+  "start": 0.488,
+  "end": 0.836
+ },
+ {
+  "word": "tongue",
+  "start": 0.882,
+  "end": 1.184
+ },
+ {
+  "word": "feel",
+  "start": 1.231,
+  "end": 1.405
+ },
+ {
+  "word": "like",
+  "start": 1.451,
+  "end": 1.602
+ },
+ {
+  "word": "sandpaper?",
+  "start": 1.649,
+  "end": 2.554
+ },
+ {
+  "word": "Zoom",
+  "start": 2.995,
+  "end": 3.309
+ },
+ {
+  "word": "in.",
+  "start": 3.402,
+  "end": 3.773
+ },
+ {
+  "word": "It's",
+  "start": 4.098,
+  "end": 4.284
+ },
+ {
+  "word": "covered",
+  "start": 4.331,
+  "end": 4.598
+ },
+ {
+  "word": "in",
+  "start": 4.621,
+  "end": 4.69
+ },
+ {
+  "word": "hundreds",
+  "start": 4.807,
+  "end": 5.224
+ },
+ {
+  "word": "of",
+  "start": 5.259,
+  "end": 5.317
+ },
+ {
+  "word": "tiny",
+  "start": 5.375,
+  "end": 5.677
+ },
+ {
+  "word": "hooks.",
+  "start": 5.747,
+  "end": 6.293
+ },
+ {
+  "word": "They're",
+  "start": 6.467,
+  "end": 6.676
+ },
+ {
+  "word": "keratin,",
+  "start": 6.711,
+  "end": 7.442
+ },
+ {
+  "word": "like",
+  "start": 7.558,
+  "end": 7.721
+ },
+ {
+  "word": "your",
+  "start": 7.744,
+  "end": 7.86
+ },
+ {
+  "word": "nails,",
+  "start": 7.918,
+  "end": 8.499
+ },
+ {
+  "word": "and",
+  "start": 8.545,
+  "end": 8.673
+ },
+ {
+  "word": "they",
+  "start": 8.719,
+  "end": 8.835
+ },
+ {
+  "word": "point",
+  "start": 8.928,
+  "end": 9.183
+ },
+ {
+  "word": "backward.",
+  "start": 9.242,
+  "end": 9.88
+ },
+ {
+  "word": "But",
+  "start": 10.089,
+  "end": 10.252
+ },
+ {
+  "word": "scientists",
+  "start": 10.31,
+  "end": 11.053
+ },
+ {
+  "word": "scanned",
+  "start": 11.122,
+  "end": 11.54
+ },
+ {
+  "word": "one,",
+  "start": 11.61,
+  "end": 11.947
+ },
+ {
+  "word": "and",
+  "start": 12.04,
+  "end": 12.179
+ },
+ {
+  "word": "it",
+  "start": 12.237,
+  "end": 12.295
+ },
+ {
+  "word": "isn't",
+  "start": 12.365,
+  "end": 12.643
+ },
+ {
+  "word": "solid.",
+  "start": 12.713,
+  "end": 13.375
+ },
+ {
+  "word": "The",
+  "start": 13.618,
+  "end": 13.735
+ },
+ {
+  "word": "tip",
+  "start": 13.804,
+  "end": 14.106
+ },
+ {
+  "word": "is",
+  "start": 14.187,
+  "end": 14.315
+ },
+ {
+  "word": "hollow,",
+  "start": 14.385,
+  "end": 14.965
+ },
+ {
+  "word": "like",
+  "start": 15.047,
+  "end": 15.209
+ },
+ {
+  "word": "a",
+  "start": 15.232,
+  "end": 15.255
+ },
+ {
+  "word": "tiny",
+  "start": 15.325,
+  "end": 15.673
+ },
+ {
+  "word": "scoop.",
+  "start": 15.754,
+  "end": 16.312
+ },
+ {
+  "word": "Touch",
+  "start": 16.59,
+  "end": 16.857
+ },
+ {
+  "word": "it",
+  "start": 16.904,
+  "end": 16.973
+ },
+ {
+  "word": "to",
+  "start": 17.008,
+  "end": 17.066
+ },
+ {
+  "word": "liquid,",
+  "start": 17.136,
+  "end": 17.682
+ },
+ {
+  "word": "and",
+  "start": 17.751,
+  "end": 17.879
+ },
+ {
+  "word": "it",
+  "start": 17.937,
+  "end": 17.995
+ },
+ {
+  "word": "fills",
+  "start": 18.053,
+  "end": 18.343
+ },
+ {
+  "word": "in",
+  "start": 18.413,
+  "end": 18.518
+ },
+ {
+  "word": "under",
+  "start": 18.587,
+  "end": 18.773
+ },
+ {
+  "word": "a",
+  "start": 18.831,
+  "end": 18.854
+ },
+ {
+  "word": "tenth",
+  "start": 18.924,
+  "end": 19.203
+ },
+ {
+  "word": "of",
+  "start": 19.249,
+  "end": 19.295
+ },
+ {
+  "word": "a",
+  "start": 19.342,
+  "end": 19.365
+ },
+ {
+  "word": "second.",
+  "start": 19.435,
+  "end": 20.05
+ },
+ {
+  "word": "Then",
+  "start": 20.224,
+  "end": 20.422
+ },
+ {
+  "word": "comes",
+  "start": 20.503,
+  "end": 20.77
+ },
+ {
+  "word": "the",
+  "start": 20.84,
+  "end": 20.921
+ },
+ {
+  "word": "lick.",
+  "start": 20.991,
+  "end": 21.443
+ },
+ {
+  "word": "The",
+  "start": 21.617,
+  "end": 21.734
+ },
+ {
+  "word": "hooks",
+  "start": 21.792,
+  "end": 22.035
+ },
+ {
+  "word": "stand",
+  "start": 22.082,
+  "end": 22.442
+ },
+ {
+  "word": "up",
+  "start": 22.523,
+  "end": 22.651
+ },
+ {
+  "word": "and",
+  "start": 22.709,
+  "end": 22.79
+ },
+ {
+  "word": "push",
+  "start": 22.848,
+  "end": 23.08
+ },
+ {
+  "word": "through",
+  "start": 23.127,
+  "end": 23.313
+ },
+ {
+  "word": "the",
+  "start": 23.347,
+  "end": 23.417
+ },
+ {
+  "word": "fur,",
+  "start": 23.475,
+  "end": 23.998
+ },
+ {
+  "word": "right",
+  "start": 24.148,
+  "end": 24.369
+ },
+ {
+  "word": "down",
+  "start": 24.427,
+  "end": 24.624
+ },
+ {
+  "word": "to",
+  "start": 24.659,
+  "end": 24.717
+ },
+ {
+  "word": "the",
+  "start": 24.764,
+  "end": 24.833
+ },
+ {
+  "word": "roots.",
+  "start": 24.891,
+  "end": 25.472
+ },
+ {
+  "word": "There,",
+  "start": 25.646,
+  "end": 26.134
+ },
+ {
+  "word": "each",
+  "start": 26.343,
+  "end": 26.563
+ },
+ {
+  "word": "one",
+  "start": 26.645,
+  "end": 26.83
+ },
+ {
+  "word": "lets",
+  "start": 26.877,
+  "end": 27.074
+ },
+ {
+  "word": "go",
+  "start": 27.121,
+  "end": 27.237
+ },
+ {
+  "word": "of",
+  "start": 27.318,
+  "end": 27.376
+ },
+ {
+  "word": "its",
+  "start": 27.422,
+  "end": 27.55
+ },
+ {
+  "word": "saliva.",
+  "start": 27.585,
+  "end": 28.374
+ },
+ {
+  "word": "Nearly",
+  "start": 28.978,
+  "end": 29.315
+ },
+ {
+  "word": "three",
+  "start": 29.408,
+  "end": 29.71
+ },
+ {
+  "word": "hundred",
+  "start": 29.791,
+  "end": 30.162
+ },
+ {
+  "word": "little",
+  "start": 30.22,
+  "end": 30.464
+ },
+ {
+  "word": "scoops,",
+  "start": 30.499,
+  "end": 31.138
+ },
+ {
+  "word": "washing",
+  "start": 31.312,
+  "end": 31.823
+ },
+ {
+  "word": "and",
+  "start": 31.892,
+  "end": 32.008
+ },
+ {
+  "word": "cooling",
+  "start": 32.09,
+  "end": 32.484
+ },
+ {
+  "word": "one",
+  "start": 32.577,
+  "end": 32.775
+ },
+ {
+  "word": "cat.",
+  "start": 32.833,
+  "end": 33.529
+ }
+]

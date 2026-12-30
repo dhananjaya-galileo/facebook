@@ -1,0 +1,142 @@
+{
+ "number": 18,
+ "title": "Inside Old Faithful Before It Erupts",
+ "series": "inside view",
+ "topic": "Earth and planets",
+ "hook": "contradiction",
+ "beats": [
+  {
+   "text": "Under this geyser, water gets hotter than boiling, without boiling.",
+   "media": "video",
+   "ref": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "prompt": "Veo 3.1 Lite. A low pale grey sinter mound of a geyser with a dark opening at the top, thin steam curling out in cold morning light, the ground cut open below it to show a narrow rock pipe filled with clear glowing teal water going down out of the frame. The camera sinks slowly from the mound down along the pipe. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "The weight of the water above won't let it.",
+   "media": "video",
+   "ref": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "prompt": "Veo 3.1 Lite. End of the beat 1 clip: under the water, looking down the narrow bright teal pipe between dark rock walls."
+  },
+  {
+   "text": "Near the top, the pipe also squeezes tight.",
+   "media": "video",
+   "ref": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "prompt": "Veo 3.1 Lite. Inside an underground geyser pipe cut open lengthwise: rough wet pale grey and rust-coloured rock walls, clear teal hot water filling it, the walls pinching in to one narrow neck in the upper middle of the frame, wider water-filled pipe below. The camera rises slowly toward the neck. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "CONSTRICTION@squeezes",
+   "point": [
+    0.5,
+    0.37
+   ]
+  },
+  {
+   "text": "At Old Faithful, steam seems to get trapped in a side chamber.",
+   "media": "video",
+   "ref": "https://eos.org/articles/steamy-bubbles-may-control-old-faithfuls-clock",
+   "prompt": "Veo 3.1 Lite. Cutaway of rock underground: a narrow vertical water-filled pipe on the right, and to its left a rounded rock cavern joined to it by a short horizontal tunnel; the cavern is full of clear teal water with a big silvery pocket of steam pressed against its ceiling. The steam pocket slowly grows. Slow push-in. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "BUBBLE TRAP@trapped",
+   "point": [
+    0.38,
+    0.29
+   ]
+  },
+  {
+   "text": "About once a second, a bubble escapes and the water jumps.",
+   "media": "same",
+   "ref": "https://eos.org/articles/steamy-bubbles-may-control-old-faithfuls-clock"
+  },
+  {
+   "text": "Then bubbles lift a little water over the top.",
+   "media": "video",
+   "ref": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "prompt": "Veo 3.1 Lite. Close view of the top of a geyser pipe in cutaway: silvery steam bubbles rise through clear teal water and gently lift it until a little water spills over the pale sinter rim. Slow push-in. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "Just a splash. But now there's less weight pushing down.",
+   "media": "same",
+   "ref": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
+  },
+  {
+   "text": "And the water below boils, violently.",
+   "media": "video",
+   "ref": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "prompt": "Veo 3.1 Lite. Deep inside a rock pipe filled with clear teal hot water, dense crowds of silvery steam bubbles rushing upward past the camera between wet grey rock walls. Slow upward glide. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "Up it goes, about a hundred and thirty feet.",
+   "media": "video",
+   "ref": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "prompt": "Veo 3.1 Lite. A tall white column of water and steam roaring up from a pale grey sinter mound, seen from low and close, lit gold from behind by the morning sun against a deep blue sky. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "About a hundred minutes later, it goes again.",
+   "media": "same",
+   "ref": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+  }
+ ],
+ "caption_short": "Old Faithful doesn't need more heat to erupt. It needs to lose a little water. What else holds back until one small thing lets go?",
+ "caption": "Old Faithful looks like it runs on heat. Really, it runs on weight.\n\nDeep in a geyser, the water can be hotter than the point where it would boil at the surface (199°F, or 93°C, up in Yellowstone). It stays liquid because so much water and rock is pressing on it.\n\nIt works a bit like a bottle of soda. Nothing happens while the cap holds the pressure in. Here, the cap comes off when rising bubbles push some water out of the top. The load gets lighter, the hot water below boils hard, and steam throws the rest into the air: 106 to 184 feet (32 to 56 m) at Old Faithful, about 130 feet (40 m) on average.\n\nThe stranger part is the wait. Between eruptions the water jumps up and down about once a second. A team led by Maxwell Rudolph at UC Davis built a small lab geyser and showed that steam caught in a side chamber could explain it.\n\nThe pipe here is simplified and not to scale. In Yellowstone, stay on the boardwalks: this water burns.\n\nWhy do you think most hot springs never erupt?",
+ "hashtags": [
+  "#OldFaithful",
+  "#Yellowstone",
+  "#Geology",
+  "#EarthScience",
+  "#Science"
+ ],
+ "keywords": [
+  "how do geysers work",
+  "what is a geyser",
+  "yellowstone geyser",
+  "why does old faithful erupt",
+  "superheated water"
+ ],
+ "sources": [
+  {
+   "name": "National Park Service, Yellowstone hydrothermal features",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "quote": "The deepest circulating water of the system can exceed the surface boiling point of water (199°F/93°C)."
+  },
+  {
+   "name": "National Park Service, Yellowstone hydrothermal features",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "quote": "Increased pressure exerted by the enormous weight of the overlying water and rock prevents the water from boiling."
+  },
+  {
+   "name": "National Park Service, Yellowstone hydrothermal features",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "quote": "Geysers are hot springs with constrictions in their plumbing, usually near the surface, that prevent water from circulating freely to the surface where heat would escape."
+  },
+  {
+   "name": "National Park Service, Yellowstone hydrothermal features",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "quote": "At a critical point, the confined bubbles actually lift the water above the surface vent, causing the geyser to splash or overflow. This decreases pressure on the system, and violent boiling results. Tremendous amounts of steam force water out of the vent, and an eruption begins."
+  },
+  {
+   "name": "National Park Service, Yellowstone hydrothermal features",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "quote": "Old Faithful can vary in height from 106-184 feet (32–56 m) with an average near 130 feet (40 m)."
+  },
+  {
+   "name": "National Park Service, Old Faithful",
+   "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+   "quote": "as of January 2025, it is 102 minutes ± 10 minutes"
+  },
+  {
+   "name": "Eos (AGU), 19 December 2023",
+   "url": "https://eos.org/articles/steamy-bubbles-may-control-old-faithfuls-clock",
+   "quote": "Instead, steam gets “trapped” at the chamber’s ceiling until enough pressure builds to push the water down below the level of the horizontal tunnel. Then, once every second, a bubble of steam bursts out sideways and into the vertical shaft, forcing its water level up and down."
+  },
+  {
+   "name": "Eos (AGU), 19 December 2023",
+   "url": "https://eos.org/articles/steamy-bubbles-may-control-old-faithfuls-clock",
+   "quote": "Using a simple mathematical model, they showed that the bubble trap hypothesis explained the observed physics, both in their lab creation and at Yellowstone."
+  },
+  {
+   "name": "National Park Service, Yellowstone safety",
+   "url": "https://www.nps.gov/yell/planyourvisit/safety.htm",
+   "quote": "Always walk on boardwalks and designated trails. ... Even thermal runoff can be extremely hot and cause burns."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b3.png"
+ }
+}

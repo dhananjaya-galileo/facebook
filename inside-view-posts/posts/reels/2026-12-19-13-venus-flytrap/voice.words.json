@@ -1,0 +1,467 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.081
+ },
+ {
+  "word": "Venus",
+  "start": 0.163,
+  "end": 0.464
+ },
+ {
+  "word": "flytrap",
+  "start": 0.511,
+  "end": 1.033
+ },
+ {
+  "word": "can",
+  "start": 1.103,
+  "end": 1.219
+ },
+ {
+  "word": "count",
+  "start": 1.289,
+  "end": 1.498
+ },
+ {
+  "word": "to",
+  "start": 1.533,
+  "end": 1.591
+ },
+ {
+  "word": "five.",
+  "start": 1.66,
+  "end": 2.241
+ },
+ {
+  "word": "Without",
+  "start": 2.624,
+  "end": 2.961
+ },
+ {
+  "word": "a",
+  "start": 2.995,
+  "end": 3.019
+ },
+ {
+  "word": "single",
+  "start": 3.1,
+  "end": 3.425
+ },
+ {
+  "word": "nerve.",
+  "start": 3.471,
+  "end": 4.005
+ },
+ {
+  "word": "Look",
+  "start": 4.447,
+  "end": 4.644
+ },
+ {
+  "word": "inside:",
+  "start": 4.69,
+  "end": 5.375
+ },
+ {
+  "word": "three",
+  "start": 5.654,
+  "end": 5.933
+ },
+ {
+  "word": "tiny",
+  "start": 5.991,
+  "end": 6.293
+ },
+ {
+  "word": "hairs",
+  "start": 6.362,
+  "end": 6.664
+ },
+ {
+  "word": "on",
+  "start": 6.722,
+  "end": 6.803
+ },
+ {
+  "word": "each",
+  "start": 6.873,
+  "end": 7.059
+ },
+ {
+  "word": "side.",
+  "start": 7.105,
+  "end": 7.663
+ },
+ {
+  "word": "A",
+  "start": 8.104,
+  "end": 8.173
+ },
+ {
+  "word": "fly",
+  "start": 8.255,
+  "end": 8.475
+ },
+ {
+  "word": "brushes",
+  "start": 8.545,
+  "end": 8.87
+ },
+ {
+  "word": "one,",
+  "start": 8.951,
+  "end": 9.358
+ },
+ {
+  "word": "and",
+  "start": 9.532,
+  "end": 9.683
+ },
+ {
+  "word": "an",
+  "start": 9.741,
+  "end": 9.799
+ },
+ {
+  "word": "electric",
+  "start": 9.857,
+  "end": 10.275
+ },
+ {
+  "word": "signal",
+  "start": 10.333,
+  "end": 10.681
+ },
+ {
+  "word": "spreads",
+  "start": 10.797,
+  "end": 11.169
+ },
+ {
+  "word": "through",
+  "start": 11.204,
+  "end": 11.401
+ },
+ {
+  "word": "the",
+  "start": 11.424,
+  "end": 11.494
+ },
+ {
+  "word": "leaf.",
+  "start": 11.54,
+  "end": 12.028
+ },
+ {
+  "word": "But",
+  "start": 12.353,
+  "end": 12.504
+ },
+ {
+  "word": "nothing",
+  "start": 12.55,
+  "end": 12.829
+ },
+ {
+  "word": "moves.",
+  "start": 12.887,
+  "end": 13.456
+ },
+ {
+  "word": "That's",
+  "start": 13.839,
+  "end": 14.129
+ },
+ {
+  "word": "one.",
+  "start": 14.187,
+  "end": 14.559
+ },
+ {
+  "word": "The",
+  "start": 15.0,
+  "end": 15.116
+ },
+ {
+  "word": "touch",
+  "start": 15.174,
+  "end": 15.441
+ },
+ {
+  "word": "also",
+  "start": 15.511,
+  "end": 15.836
+ },
+ {
+  "word": "sends",
+  "start": 15.906,
+  "end": 16.161
+ },
+ {
+  "word": "a",
+  "start": 16.196,
+  "end": 16.231
+ },
+ {
+  "word": "wave",
+  "start": 16.289,
+  "end": 16.533
+ },
+ {
+  "word": "of",
+  "start": 16.568,
+  "end": 16.626
+ },
+ {
+  "word": "calcium",
+  "start": 16.695,
+  "end": 17.183
+ },
+ {
+  "word": "through",
+  "start": 17.229,
+  "end": 17.427
+ },
+ {
+  "word": "its",
+  "start": 17.461,
+  "end": 17.566
+ },
+ {
+  "word": "cells.",
+  "start": 17.589,
+  "end": 18.205
+ },
+ {
+  "word": "After",
+  "start": 18.808,
+  "end": 19.122
+ },
+ {
+  "word": "a",
+  "start": 19.18,
+  "end": 19.203
+ },
+ {
+  "word": "minute,",
+  "start": 19.249,
+  "end": 19.656
+ },
+ {
+  "word": "it's",
+  "start": 19.83,
+  "end": 20.004
+ },
+ {
+  "word": "mostly",
+  "start": 20.074,
+  "end": 20.41
+ },
+ {
+  "word": "gone.",
+  "start": 20.468,
+  "end": 20.979
+ },
+ {
+  "word": "A",
+  "start": 21.583,
+  "end": 21.664
+ },
+ {
+  "word": "second",
+  "start": 21.78,
+  "end": 22.071
+ },
+ {
+  "word": "touch",
+  "start": 22.117,
+  "end": 22.373
+ },
+ {
+  "word": "within",
+  "start": 22.419,
+  "end": 22.64
+ },
+ {
+  "word": "about",
+  "start": 22.674,
+  "end": 22.907
+ },
+ {
+  "word": "thirty",
+  "start": 22.965,
+  "end": 23.232
+ },
+ {
+  "word": "seconds,",
+  "start": 23.29,
+  "end": 23.893
+ },
+ {
+  "word": "and",
+  "start": 23.986,
+  "end": 24.126
+ },
+ {
+  "word": "the",
+  "start": 24.172,
+  "end": 24.242
+ },
+ {
+  "word": "waves",
+  "start": 24.288,
+  "end": 24.578
+ },
+ {
+  "word": "add",
+  "start": 24.625,
+  "end": 24.799
+ },
+ {
+  "word": "up.",
+  "start": 24.857,
+  "end": 25.182
+ },
+ {
+  "word": "Snap.",
+  "start": 25.786,
+  "end": 26.413
+ },
+ {
+  "word": "The",
+  "start": 27.016,
+  "end": 27.144
+ },
+ {
+  "word": "leaf",
+  "start": 27.214,
+  "end": 27.411
+ },
+ {
+  "word": "flips",
+  "start": 27.469,
+  "end": 27.771
+ },
+ {
+  "word": "shut",
+  "start": 27.806,
+  "end": 28.096
+ },
+ {
+  "word": "in",
+  "start": 28.166,
+  "end": 28.236
+ },
+ {
+  "word": "about",
+  "start": 28.282,
+  "end": 28.491
+ },
+ {
+  "word": "a",
+  "start": 28.526,
+  "end": 28.549
+ },
+ {
+  "word": "tenth",
+  "start": 28.607,
+  "end": 28.862
+ },
+ {
+  "word": "of",
+  "start": 28.897,
+  "end": 28.944
+ },
+ {
+  "word": "a",
+  "start": 28.99,
+  "end": 29.013
+ },
+ {
+  "word": "second.",
+  "start": 29.071,
+  "end": 29.629
+ },
+ {
+  "word": "The",
+  "start": 30.012,
+  "end": 30.128
+ },
+ {
+  "word": "fly",
+  "start": 30.186,
+  "end": 30.441
+ },
+ {
+  "word": "keeps",
+  "start": 30.523,
+  "end": 30.778
+ },
+ {
+  "word": "moving.",
+  "start": 30.848,
+  "end": 31.359
+ },
+ {
+  "word": "Three.",
+  "start": 31.869,
+  "end": 32.427
+ },
+ {
+  "word": "Four.",
+  "start": 32.868,
+  "end": 33.437
+ },
+ {
+  "word": "Five.",
+  "start": 34.041,
+  "end": 34.679
+ },
+ {
+  "word": "Now",
+  "start": 35.376,
+  "end": 35.573
+ },
+ {
+  "word": "the",
+  "start": 35.631,
+  "end": 35.701
+ },
+ {
+  "word": "leaf",
+  "start": 35.759,
+  "end": 35.968
+ },
+ {
+  "word": "makes",
+  "start": 36.049,
+  "end": 36.27
+ },
+ {
+  "word": "digestive",
+  "start": 36.328,
+  "end": 36.839
+ },
+ {
+  "word": "enzymes.",
+  "start": 36.885,
+  "end": 37.57
+ },
+ {
+  "word": "It's",
+  "start": 38.011,
+  "end": 38.209
+ },
+ {
+  "word": "a",
+  "start": 38.243,
+  "end": 38.267
+ },
+ {
+  "word": "stomach.",
+  "start": 38.313,
+  "end": 39.056
+ }
+]

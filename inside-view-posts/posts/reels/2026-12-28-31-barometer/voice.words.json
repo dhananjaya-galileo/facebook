@@ -1,0 +1,472 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.244
+ },
+ {
+  "word": "old",
+  "start": 0.325,
+  "end": 0.534
+ },
+ {
+  "word": "dial",
+  "start": 0.592,
+  "end": 0.848
+ },
+ {
+  "word": "can",
+  "start": 0.906,
+  "end": 1.01
+ },
+ {
+  "word": "feel",
+  "start": 1.057,
+  "end": 1.242
+ },
+ {
+  "word": "a",
+  "start": 1.289,
+  "end": 1.312
+ },
+ {
+  "word": "bomb",
+  "start": 1.358,
+  "end": 1.591
+ },
+ {
+  "word": "cyclone",
+  "start": 1.625,
+  "end": 2.055
+ },
+ {
+  "word": "coming.",
+  "start": 2.09,
+  "end": 2.612
+ },
+ {
+  "word": "Open",
+  "start": 3.053,
+  "end": 3.32
+ },
+ {
+  "word": "it",
+  "start": 3.379,
+  "end": 3.448
+ },
+ {
+  "word": "up,",
+  "start": 3.518,
+  "end": 3.773
+ },
+ {
+  "word": "and",
+  "start": 3.866,
+  "end": 3.994
+ },
+ {
+  "word": "there's",
+  "start": 4.029,
+  "end": 4.226
+ },
+ {
+  "word": "no",
+  "start": 4.272,
+  "end": 4.377
+ },
+ {
+  "word": "liquid",
+  "start": 4.458,
+  "end": 4.748
+ },
+ {
+  "word": "inside.",
+  "start": 4.795,
+  "end": 5.399
+ },
+ {
+  "word": "Just",
+  "start": 5.84,
+  "end": 6.06
+ },
+ {
+  "word": "a",
+  "start": 6.107,
+  "end": 6.13
+ },
+ {
+  "word": "thin",
+  "start": 6.2,
+  "end": 6.397
+ },
+ {
+  "word": "metal",
+  "start": 6.478,
+  "end": 6.699
+ },
+ {
+  "word": "capsule,",
+  "start": 6.757,
+  "end": 7.349
+ },
+ {
+  "word": "with",
+  "start": 7.523,
+  "end": 7.697
+ },
+ {
+  "word": "most",
+  "start": 7.755,
+  "end": 7.976
+ },
+ {
+  "word": "of",
+  "start": 8.022,
+  "end": 8.069
+ },
+ {
+  "word": "its",
+  "start": 8.115,
+  "end": 8.243
+ },
+ {
+  "word": "air",
+  "start": 8.278,
+  "end": 8.464
+ },
+ {
+  "word": "pulled",
+  "start": 8.522,
+  "end": 8.766
+ },
+ {
+  "word": "out.",
+  "start": 8.812,
+  "end": 9.23
+ },
+ {
+  "word": "And",
+  "start": 9.671,
+  "end": 9.822
+ },
+ {
+  "word": "the",
+  "start": 9.868,
+  "end": 9.938
+ },
+ {
+  "word": "sky's",
+  "start": 9.973,
+  "end": 10.368
+ },
+ {
+  "word": "always",
+  "start": 10.437,
+  "end": 10.774
+ },
+ {
+  "word": "squeezing",
+  "start": 10.809,
+  "end": 11.192
+ },
+ {
+  "word": "it,",
+  "start": 11.25,
+  "end": 11.552
+ },
+ {
+  "word": "almost",
+  "start": 11.726,
+  "end": 12.063
+ },
+ {
+  "word": "fifteen",
+  "start": 12.132,
+  "end": 12.527
+ },
+ {
+  "word": "pounds",
+  "start": 12.585,
+  "end": 12.934
+ },
+ {
+  "word": "on",
+  "start": 12.98,
+  "end": 13.05
+ },
+ {
+  "word": "every",
+  "start": 13.131,
+  "end": 13.351
+ },
+ {
+  "word": "square",
+  "start": 13.398,
+  "end": 13.688
+ },
+ {
+  "word": "inch.",
+  "start": 13.746,
+  "end": 14.211
+ },
+ {
+  "word": "What",
+  "start": 14.908,
+  "end": 15.105
+ },
+ {
+  "word": "stops",
+  "start": 15.163,
+  "end": 15.5
+ },
+ {
+  "word": "it",
+  "start": 15.546,
+  "end": 15.616
+ },
+ {
+  "word": "from",
+  "start": 15.651,
+  "end": 15.79
+ },
+ {
+  "word": "being",
+  "start": 15.836,
+  "end": 16.034
+ },
+ {
+  "word": "crushed?",
+  "start": 16.103,
+  "end": 16.73
+ },
+ {
+  "word": "One",
+  "start": 17.172,
+  "end": 17.427
+ },
+ {
+  "word": "stiff",
+  "start": 17.485,
+  "end": 17.74
+ },
+ {
+  "word": "spring.",
+  "start": 17.798,
+  "end": 18.344
+ },
+ {
+  "word": "Now",
+  "start": 18.948,
+  "end": 19.145
+ },
+ {
+  "word": "the",
+  "start": 19.215,
+  "end": 19.285
+ },
+ {
+  "word": "storm",
+  "start": 19.331,
+  "end": 19.633
+ },
+ {
+  "word": "moves",
+  "start": 19.691,
+  "end": 19.935
+ },
+ {
+  "word": "in,",
+  "start": 20.004,
+  "end": 20.329
+ },
+ {
+  "word": "and",
+  "start": 20.422,
+  "end": 20.573
+ },
+ {
+  "word": "the",
+  "start": 20.62,
+  "end": 20.689
+ },
+ {
+  "word": "air",
+  "start": 20.736,
+  "end": 20.875
+ },
+ {
+  "word": "pressure",
+  "start": 20.933,
+  "end": 21.235
+ },
+ {
+  "word": "crashes.",
+  "start": 21.281,
+  "end": 21.99
+ },
+ {
+  "word": "There's",
+  "start": 22.431,
+  "end": 22.698
+ },
+ {
+  "word": "less",
+  "start": 22.756,
+  "end": 22.965
+ },
+ {
+  "word": "air",
+  "start": 23.011,
+  "end": 23.186
+ },
+ {
+  "word": "pushing,",
+  "start": 23.244,
+  "end": 23.754
+ },
+ {
+  "word": "so",
+  "start": 23.824,
+  "end": 23.94
+ },
+ {
+  "word": "the",
+  "start": 23.998,
+  "end": 24.068
+ },
+ {
+  "word": "capsule",
+  "start": 24.103,
+  "end": 24.509
+ },
+ {
+  "word": "swells.",
+  "start": 24.544,
+  "end": 25.136
+ },
+ {
+  "word": "You'd",
+  "start": 25.519,
+  "end": 25.728
+ },
+ {
+  "word": "barely",
+  "start": 25.763,
+  "end": 26.065
+ },
+ {
+  "word": "see",
+  "start": 26.134,
+  "end": 26.309
+ },
+ {
+  "word": "it.",
+  "start": 26.367,
+  "end": 26.645
+ },
+ {
+  "word": "A",
+  "start": 27.028,
+  "end": 27.098
+ },
+ {
+  "word": "few",
+  "start": 27.179,
+  "end": 27.365
+ },
+ {
+  "word": "thousandths",
+  "start": 27.446,
+  "end": 27.946
+ },
+ {
+  "word": "of",
+  "start": 27.992,
+  "end": 28.05
+ },
+ {
+  "word": "an",
+  "start": 28.097,
+  "end": 28.155
+ },
+ {
+  "word": "inch.",
+  "start": 28.224,
+  "end": 28.665
+ },
+ {
+  "word": "But",
+  "start": 29.049,
+  "end": 29.223
+ },
+ {
+  "word": "tiny",
+  "start": 29.258,
+  "end": 29.583
+ },
+ {
+  "word": "levers",
+  "start": 29.652,
+  "end": 30.001
+ },
+ {
+  "word": "magnify",
+  "start": 30.082,
+  "end": 30.547
+ },
+ {
+  "word": "that",
+  "start": 30.605,
+  "end": 30.744
+ },
+ {
+  "word": "nudge,",
+  "start": 30.802,
+  "end": 31.255
+ },
+ {
+  "word": "and",
+  "start": 31.406,
+  "end": 31.557
+ },
+ {
+  "word": "out",
+  "start": 31.615,
+  "end": 31.742
+ },
+ {
+  "word": "front,",
+  "start": 31.801,
+  "end": 32.172
+ },
+ {
+  "word": "the",
+  "start": 32.242,
+  "end": 32.346
+ },
+ {
+  "word": "needle",
+  "start": 32.404,
+  "end": 32.671
+ },
+ {
+  "word": "swings",
+  "start": 32.695,
+  "end": 32.962
+ },
+ {
+  "word": "left.",
+  "start": 33.02,
+  "end": 33.438
+ },
+ {
+  "word": "Storm's",
+  "start": 33.948,
+  "end": 34.332
+ },
+ {
+  "word": "coming.",
+  "start": 34.39,
+  "end": 35.063
+ }
+]

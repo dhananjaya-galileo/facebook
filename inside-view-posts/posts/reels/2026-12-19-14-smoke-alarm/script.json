@@ -1,0 +1,167 @@
+{
+ "number": 14,
+ "title": "Inside the Smoke Alarm Above You",
+ "series": "inside view",
+ "topic": "everyday objects",
+ "hook": "right now",
+ "beats": [
+  {
+   "text": "Right now, there may be radioactive metal on your ceiling.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/w/index.php?search=smoke+detector+ionization+chamber&title=Special:MediaSearch&type=image",
+   "prompt": "Veo 3.1 Lite. Close view from just below of one plain round white plastic smoke alarm on a white ceiling, warm evening room light, narrow curved slots around its side, one tiny green light. The alarm is closed and whole. Slow push-in toward the dark slots in the upper half of the frame. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "It's inside the smoke alarm, and it's there to protect you.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/w/index.php?search=smoke+detector+ionization+chamber&title=Special:MediaSearch&type=image",
+   "prompt": "Veo 3.1 Lite. Made from a Flow still: extreme close-up of the slots of the closed alarm, the metal can just visible inside, slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "In the ionization type, there's a small metal chamber.",
+   "media": "video",
+   "ref": "https://commons.wikimedia.org/w/index.php?search=smoke+detector+ionization+chamber&title=Special:MediaSearch&type=image",
+   "prompt": "Veo 3.1 Lite. Cutaway view inside a round white smoke alarm: a small round silver metal can stands on a green circuit board, its front half neatly cut away so we see into the empty chamber, and in the middle of its floor sits one tiny round gold foil disc held in a silver metal ring. Slow push-in until the gold disc fills the upper middle of the frame. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "In it sits a speck of americium, sealed in foil.",
+   "media": "video",
+   "ref": "https://wx1.ans.org/pi/np/smoke",
+   "prompt": "Veo 3.1 Lite. Made from a Flow still: extreme close-up of the gold foil disc in its silver ring inside the can, light gliding over it, slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no speech.",
+   "label": "AMERICIUM@americium",
+   "point": [
+    0.505,
+    0.49
+   ]
+  },
+  {
+   "text": "It shoots out alpha particles, which knock electrons off the air.",
+   "media": "video",
+   "ref": "https://wx1.ans.org/pi/np/smoke",
+   "prompt": "Veo 3.1 Lite. Inside the small silver metal chamber: the tiny round gold foil disc in its silver ring lies on the lower metal plate, small soft golden points of light stream steadily upward from it through clear dark air, passing between sparse pairs of joined translucent blue balls that begin to glow gently, with a second flat metal plate above. Slow upward glide. One continuous shot, nothing breaks apart or appears, no sparks, no speech.",
+   "label": "ALPHA PARTICLES@particles",
+   "point": [
+    0.5,
+    0.53
+   ]
+  },
+  {
+   "text": "The charged air carries a weak, steady current between two plates.",
+   "media": "same",
+   "ref": "https://wx1.ans.org/pi/np/smoke"
+  },
+  {
+   "text": "Then smoke drifts in and gets in the way.",
+   "media": "video",
+   "ref": "https://wx1.ans.org/pi/np/smoke",
+   "prompt": "Veo 3.1 Lite. Inside the same small silver metal chamber between two flat metal plates: soft grey smoke made of fine irregular dark specks drifts in slowly through narrow slots on the left and fills the gap in the upper half of the frame, and the small glowing blue points between the plates dim one after another. Calm, no fire, no explosion. Slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no speech.",
+   "label": "SMOKE@smoke",
+   "point": [
+    0.2,
+    0.42
+   ]
+  },
+  {
+   "text": "The current drops. The alarm screams.",
+   "media": "same",
+   "ref": "https://wx1.ans.org/pi/np/smoke"
+  },
+  {
+   "text": "And those particles? Foil and ceramic keep them inside.",
+   "media": "video",
+   "ref": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors",
+   "prompt": "Veo 3.1 Lite. Close view from below of one plain round white smoke alarm on a white ceiling at night, closed and whole, a soft red light glowing through its narrow slots and washing over the ceiling in slow pulses. Slow pull-back, the alarm stays in the upper half of the frame. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "Safe up there, as long as nobody opens it.",
+   "media": "same",
+   "ref": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors"
+  }
+ ],
+ "caption_short": "The thing guarding your sleep may run on a man-made radioactive metal. What other everyday object would surprise you most from the inside?",
+ "caption": "Look up. That plain white disc may hold a tiny amount of a radioactive metal that people had to make.\n\nIt's called americium, and it's used in ionization smoke alarms. A speck of it sits in thin foil inside a little metal chamber. It gives off alpha particles, and as they fly through the air in there they knock electrons off its molecules. Charged air can carry electricity, so a faint current runs between two plates, all day and all night.\n\nSmoke spoils that. It gets between the plates, the current falls, and the alarm goes off. Picture people passing buckets along a line, until a crowd wanders through the middle.\n\nAlpha particles can't travel far, and the foil and ceramic around the source stop them from leaving the alarm. The EPA says there's no health threat as long as it isn't damaged and is used as directed. So never open one or take it apart.\n\nNot every alarm works this way. Photoelectric ones use light instead, and contain nothing radioactive.\n\nTest yours every month, and replace the whole alarm every 10 years.\n\nThe particles are drawn far bigger than life.\n\nWhy do you think some homes are advised to have both types?",
+ "hashtags": [
+  "#SmokeAlarm",
+  "#Americium",
+  "#Physics",
+  "#HowItWorks",
+  "#Science"
+ ],
+ "keywords": [
+  "how do smoke detectors work",
+  "ionization smoke detector",
+  "radioactive smoke detector",
+  "smoke alarm",
+  "americium"
+ ],
+ "sources": [
+  {
+   "name": "American Nuclear Society, Fire Safety Tip",
+   "url": "https://wx1.ans.org/pi/np/smoke",
+   "quote": "Ionization sensor smoke alarms contain a small amount of a radioactive element called americium-241. Americium is a man-made metal and is a source of alpha radiation, which consists of charged particles flying out of the material at high speed."
+  },
+  {
+   "name": "American Nuclear Society, Fire Safety Tip",
+   "url": "https://wx1.ans.org/pi/np/smoke",
+   "quote": "Americium is mixed with gold and pressed into a very thin foil."
+  },
+  {
+   "name": "American Nuclear Society, Fire Safety Tip",
+   "url": "https://wx1.ans.org/pi/np/smoke",
+   "quote": "The palladium foil holds in the americium, but allows most of the emitted alpha particles to pass through, into the ionization chamber of the smoke detector."
+  },
+  {
+   "name": "Los Alamos National Laboratory OSRP, Smoke Detectors",
+   "url": "https://osrp.lanl.gov/smoke_detector.html",
+   "quote": "The radionuclide used in ionization smoke detectors is americium-241 (Am-241), which is bonded to a metallic foil and sealed within a small chamber."
+  },
+  {
+   "name": "American Nuclear Society, Fire Safety Tip",
+   "url": "https://wx1.ans.org/pi/np/smoke",
+   "quote": "When alpha particles travel through any type of matter, they ionize some of the molecules in the material by colliding with molecule's electrons and knocking them out."
+  },
+  {
+   "name": "American Nuclear Society, Fire Safety Tip",
+   "url": "https://wx1.ans.org/pi/np/smoke",
+   "quote": "This ionization of the air allows a weak (and steady) electric current to travel between the electrodes."
+  },
+  {
+   "name": "US EPA, Americium in Ionization Smoke Detectors",
+   "url": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors",
+   "quote": "Two charged plates inside of the ionization smoke detector create a flow of positively and negatively charged ions."
+  },
+  {
+   "name": "American Nuclear Society, Fire Safety Tip",
+   "url": "https://wx1.ans.org/pi/np/smoke",
+   "quote": "When smoke enters the ionization chamber, it interferes with the flow of electricity between the two electrodes, resulting in a measurable drop in the electric current. When the electric current drops below a certain threshold, the alarm is triggered."
+  },
+  {
+   "name": "US EPA, Americium in Ionization Smoke Detectors",
+   "url": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors",
+   "quote": "Ionization smoke detectors have a small americium source encased in a layer of foil and ceramic, which stops the alpha particles from traveling outside of the smoke detector."
+  },
+  {
+   "name": "US EPA, Americium in Ionization Smoke Detectors",
+   "url": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors",
+   "quote": "There is no health threat from ionization smoke detectors as long as the detector is not damaged and used as directed."
+  },
+  {
+   "name": "Los Alamos National Laboratory OSRP, Smoke Detectors",
+   "url": "https://osrp.lanl.gov/smoke_detector.html",
+   "quote": "For example, photoelectric smoke detectors use a light and sensor to detect smoke and do not contain any radioactive material."
+  },
+  {
+   "name": "U.S. Fire Administration, Smoke Alarms",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+   "quote": "Test smoke alarms every month and replace 9-volt smoke alarm batteries at least once every year."
+  },
+  {
+   "name": "U.S. Fire Administration, Smoke Alarms",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+   "quote": "Replace the entire smoke alarm every 10 years."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b5.png"
+ }
+}

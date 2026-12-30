@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Under",
+  "start": 0.0,
+  "end": 0.232
+ },
+ {
+  "word": "this",
+  "start": 0.279,
+  "end": 0.418
+ },
+ {
+  "word": "geyser,",
+  "start": 0.499,
+  "end": 0.94
+ },
+ {
+  "word": "water",
+  "start": 0.987,
+  "end": 1.277
+ },
+ {
+  "word": "gets",
+  "start": 1.324,
+  "end": 1.509
+ },
+ {
+  "word": "hotter",
+  "start": 1.567,
+  "end": 1.858
+ },
+ {
+  "word": "than",
+  "start": 1.904,
+  "end": 2.02
+ },
+ {
+  "word": "boiling,",
+  "start": 2.078,
+  "end": 2.74
+ },
+ {
+  "word": "without",
+  "start": 2.833,
+  "end": 3.228
+ },
+ {
+  "word": "boiling.",
+  "start": 3.286,
+  "end": 3.913
+ },
+ {
+  "word": "The",
+  "start": 4.191,
+  "end": 4.307
+ },
+ {
+  "word": "weight",
+  "start": 4.365,
+  "end": 4.574
+ },
+ {
+  "word": "of",
+  "start": 4.609,
+  "end": 4.656
+ },
+ {
+  "word": "the",
+  "start": 4.702,
+  "end": 4.772
+ },
+ {
+  "word": "water",
+  "start": 4.83,
+  "end": 5.132
+ },
+ {
+  "word": "above",
+  "start": 5.201,
+  "end": 5.573
+ },
+ {
+  "word": "won't",
+  "start": 5.619,
+  "end": 5.817
+ },
+ {
+  "word": "let",
+  "start": 5.863,
+  "end": 6.037
+ },
+ {
+  "word": "it.",
+  "start": 6.095,
+  "end": 6.432
+ },
+ {
+  "word": "Near",
+  "start": 6.815,
+  "end": 7.001
+ },
+ {
+  "word": "the",
+  "start": 7.047,
+  "end": 7.117
+ },
+ {
+  "word": "top,",
+  "start": 7.175,
+  "end": 7.581
+ },
+ {
+  "word": "the",
+  "start": 7.605,
+  "end": 7.686
+ },
+ {
+  "word": "pipe",
+  "start": 7.755,
+  "end": 8.092
+ },
+ {
+  "word": "also",
+  "start": 8.127,
+  "end": 8.475
+ },
+ {
+  "word": "squeezes",
+  "start": 8.568,
+  "end": 9.033
+ },
+ {
+  "word": "tight.",
+  "start": 9.102,
+  "end": 9.601
+ },
+ {
+  "word": "At",
+  "start": 10.043,
+  "end": 10.182
+ },
+ {
+  "word": "Old",
+  "start": 10.252,
+  "end": 10.449
+ },
+ {
+  "word": "Faithful,",
+  "start": 10.519,
+  "end": 11.192
+ },
+ {
+  "word": "steam",
+  "start": 11.343,
+  "end": 11.714
+ },
+ {
+  "word": "seems",
+  "start": 11.784,
+  "end": 12.051
+ },
+ {
+  "word": "to",
+  "start": 12.086,
+  "end": 12.132
+ },
+ {
+  "word": "get",
+  "start": 12.19,
+  "end": 12.318
+ },
+ {
+  "word": "trapped",
+  "start": 12.365,
+  "end": 12.759
+ },
+ {
+  "word": "in",
+  "start": 12.794,
+  "end": 12.852
+ },
+ {
+  "word": "a",
+  "start": 12.887,
+  "end": 12.922
+ },
+ {
+  "word": "side",
+  "start": 12.992,
+  "end": 13.317
+ },
+ {
+  "word": "chamber.",
+  "start": 13.351,
+  "end": 13.967
+ },
+ {
+  "word": "About",
+  "start": 14.292,
+  "end": 14.559
+ },
+ {
+  "word": "once",
+  "start": 14.617,
+  "end": 14.837
+ },
+ {
+  "word": "a",
+  "start": 14.872,
+  "end": 14.907
+ },
+ {
+  "word": "second,",
+  "start": 14.977,
+  "end": 15.522
+ },
+ {
+  "word": "a",
+  "start": 15.639,
+  "end": 15.708
+ },
+ {
+  "word": "bubble",
+  "start": 15.801,
+  "end": 16.103
+ },
+ {
+  "word": "escapes",
+  "start": 16.149,
+  "end": 16.695
+ },
+ {
+  "word": "and",
+  "start": 16.846,
+  "end": 16.997
+ },
+ {
+  "word": "the",
+  "start": 17.043,
+  "end": 17.113
+ },
+ {
+  "word": "water",
+  "start": 17.171,
+  "end": 17.473
+ },
+ {
+  "word": "jumps.",
+  "start": 17.566,
+  "end": 18.111
+ },
+ {
+  "word": "Then",
+  "start": 18.437,
+  "end": 18.646
+ },
+ {
+  "word": "bubbles",
+  "start": 18.727,
+  "end": 19.11
+ },
+ {
+  "word": "lift",
+  "start": 19.191,
+  "end": 19.412
+ },
+ {
+  "word": "a",
+  "start": 19.458,
+  "end": 19.481
+ },
+ {
+  "word": "little",
+  "start": 19.528,
+  "end": 19.748
+ },
+ {
+  "word": "water",
+  "start": 19.783,
+  "end": 20.097
+ },
+ {
+  "word": "over",
+  "start": 20.166,
+  "end": 20.317
+ },
+ {
+  "word": "the",
+  "start": 20.364,
+  "end": 20.433
+ },
+ {
+  "word": "top.",
+  "start": 20.48,
+  "end": 20.968
+ },
+ {
+  "word": "Just",
+  "start": 21.118,
+  "end": 21.316
+ },
+ {
+  "word": "a",
+  "start": 21.362,
+  "end": 21.385
+ },
+ {
+  "word": "splash.",
+  "start": 21.444,
+  "end": 22.198
+ },
+ {
+  "word": "But",
+  "start": 22.477,
+  "end": 22.628
+ },
+ {
+  "word": "now",
+  "start": 22.686,
+  "end": 22.86
+ },
+ {
+  "word": "there's",
+  "start": 22.918,
+  "end": 23.139
+ },
+ {
+  "word": "less",
+  "start": 23.197,
+  "end": 23.429
+ },
+ {
+  "word": "weight",
+  "start": 23.499,
+  "end": 23.742
+ },
+ {
+  "word": "pushing",
+  "start": 23.8,
+  "end": 24.137
+ },
+ {
+  "word": "down.",
+  "start": 24.195,
+  "end": 24.683
+ },
+ {
+  "word": "And",
+  "start": 24.857,
+  "end": 24.996
+ },
+ {
+  "word": "the",
+  "start": 25.043,
+  "end": 25.112
+ },
+ {
+  "word": "water",
+  "start": 25.17,
+  "end": 25.472
+ },
+ {
+  "word": "below",
+  "start": 25.53,
+  "end": 25.913
+ },
+ {
+  "word": "boils,",
+  "start": 26.088,
+  "end": 26.668
+ },
+ {
+  "word": "violently.",
+  "start": 26.703,
+  "end": 27.55
+ },
+ {
+  "word": "Up",
+  "start": 27.725,
+  "end": 27.852
+ },
+ {
+  "word": "it",
+  "start": 27.91,
+  "end": 27.968
+ },
+ {
+  "word": "goes,",
+  "start": 28.026,
+  "end": 28.526
+ },
+ {
+  "word": "about",
+  "start": 28.584,
+  "end": 28.827
+ },
+ {
+  "word": "a",
+  "start": 28.851,
+  "end": 28.874
+ },
+ {
+  "word": "hundred",
+  "start": 28.944,
+  "end": 29.222
+ },
+ {
+  "word": "and",
+  "start": 29.245,
+  "end": 29.315
+ },
+ {
+  "word": "thirty",
+  "start": 29.373,
+  "end": 29.64
+ },
+ {
+  "word": "feet.",
+  "start": 29.71,
+  "end": 30.186
+ },
+ {
+  "word": "About",
+  "start": 30.511,
+  "end": 30.766
+ },
+ {
+  "word": "a",
+  "start": 30.79,
+  "end": 30.813
+ },
+ {
+  "word": "hundred",
+  "start": 30.871,
+  "end": 31.126
+ },
+ {
+  "word": "minutes",
+  "start": 31.161,
+  "end": 31.405
+ },
+ {
+  "word": "later,",
+  "start": 31.463,
+  "end": 31.939
+ },
+ {
+  "word": "it",
+  "start": 32.148,
+  "end": 32.276
+ },
+ {
+  "word": "goes",
+  "start": 32.322,
+  "end": 32.531
+ },
+ {
+  "word": "again.",
+  "start": 32.578,
+  "end": 33.344
+ }
+]

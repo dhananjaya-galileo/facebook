@@ -1,0 +1,432 @@
+[
+ {
+  "word": "How",
+  "start": 0.0,
+  "end": 0.174
+ },
+ {
+  "word": "does",
+  "start": 0.221,
+  "end": 0.337
+ },
+ {
+  "word": "a",
+  "start": 0.372,
+  "end": 0.395
+ },
+ {
+  "word": "gecko",
+  "start": 0.476,
+  "end": 0.848
+ },
+ {
+  "word": "hang",
+  "start": 0.94,
+  "end": 1.126
+ },
+ {
+  "word": "upside",
+  "start": 1.173,
+  "end": 1.498
+ },
+ {
+  "word": "down",
+  "start": 1.533,
+  "end": 1.753
+ },
+ {
+  "word": "from",
+  "start": 1.823,
+  "end": 1.974
+ },
+ {
+  "word": "smooth",
+  "start": 2.055,
+  "end": 2.508
+ },
+ {
+  "word": "glass?",
+  "start": 2.566,
+  "end": 3.204
+ },
+ {
+  "word": "No",
+  "start": 3.587,
+  "end": 3.738
+ },
+ {
+  "word": "glue,",
+  "start": 3.808,
+  "end": 4.203
+ },
+ {
+  "word": "and",
+  "start": 4.226,
+  "end": 4.319
+ },
+ {
+  "word": "nothing",
+  "start": 4.377,
+  "end": 4.632
+ },
+ {
+  "word": "wet.",
+  "start": 4.69,
+  "end": 5.12
+ },
+ {
+  "word": "Under",
+  "start": 5.503,
+  "end": 5.712
+ },
+ {
+  "word": "each",
+  "start": 5.782,
+  "end": 5.991
+ },
+ {
+  "word": "toe",
+  "start": 6.049,
+  "end": 6.327
+ },
+ {
+  "word": "sit",
+  "start": 6.374,
+  "end": 6.525
+ },
+ {
+  "word": "about",
+  "start": 6.56,
+  "end": 6.757
+ },
+ {
+  "word": "twenty",
+  "start": 6.803,
+  "end": 7.198
+ },
+ {
+  "word": "soft",
+  "start": 7.314,
+  "end": 7.674
+ },
+ {
+  "word": "ridges.",
+  "start": 7.755,
+  "end": 8.336
+ },
+ {
+  "word": "Each",
+  "start": 8.719,
+  "end": 8.951
+ },
+ {
+  "word": "is",
+  "start": 9.009,
+  "end": 9.114
+ },
+ {
+  "word": "furred",
+  "start": 9.23,
+  "end": 9.59
+ },
+ {
+  "word": "with",
+  "start": 9.625,
+  "end": 9.764
+ },
+ {
+  "word": "hairs,",
+  "start": 9.822,
+  "end": 10.368
+ },
+ {
+  "word": "about",
+  "start": 10.519,
+  "end": 10.797
+ },
+ {
+  "word": "two",
+  "start": 10.855,
+  "end": 11.076
+ },
+ {
+  "word": "hundred",
+  "start": 11.169,
+  "end": 11.471
+ },
+ {
+  "word": "thousand",
+  "start": 11.517,
+  "end": 11.958
+ },
+ {
+  "word": "per",
+  "start": 12.028,
+  "end": 12.19
+ },
+ {
+  "word": "toe.",
+  "start": 12.26,
+  "end": 12.806
+ },
+ {
+  "word": "Every",
+  "start": 13.247,
+  "end": 13.56
+ },
+ {
+  "word": "hair",
+  "start": 13.642,
+  "end": 13.851
+ },
+ {
+  "word": "splits",
+  "start": 13.944,
+  "end": 14.35
+ },
+ {
+  "word": "into",
+  "start": 14.385,
+  "end": 14.547
+ },
+ {
+  "word": "hundreds",
+  "start": 14.64,
+  "end": 15.035
+ },
+ {
+  "word": "of",
+  "start": 15.058,
+  "end": 15.116
+ },
+ {
+  "word": "tinier",
+  "start": 15.174,
+  "end": 15.58
+ },
+ {
+  "word": "tips.",
+  "start": 15.65,
+  "end": 16.219
+ },
+ {
+  "word": "Billions",
+  "start": 16.463,
+  "end": 17.031
+ },
+ {
+  "word": "press",
+  "start": 17.09,
+  "end": 17.357
+ },
+ {
+  "word": "flat",
+  "start": 17.438,
+  "end": 17.821
+ },
+ {
+  "word": "on",
+  "start": 17.902,
+  "end": 17.995
+ },
+ {
+  "word": "the",
+  "start": 18.03,
+  "end": 18.1
+ },
+ {
+  "word": "glass.",
+  "start": 18.134,
+  "end": 18.796
+ },
+ {
+  "word": "Up",
+  "start": 19.075,
+  "end": 19.214
+ },
+ {
+  "word": "close,",
+  "start": 19.284,
+  "end": 19.679
+ },
+ {
+  "word": "tip",
+  "start": 19.713,
+  "end": 19.911
+ },
+ {
+  "word": "and",
+  "start": 19.957,
+  "end": 20.027
+ },
+ {
+  "word": "glass",
+  "start": 20.073,
+  "end": 20.364
+ },
+ {
+  "word": "molecules",
+  "start": 20.433,
+  "end": 20.979
+ },
+ {
+  "word": "attract",
+  "start": 21.025,
+  "end": 21.385
+ },
+ {
+  "word": "each",
+  "start": 21.42,
+  "end": 21.571
+ },
+ {
+  "word": "other.",
+  "start": 21.617,
+  "end": 22.012
+ },
+ {
+  "word": "A",
+  "start": 22.221,
+  "end": 22.302
+ },
+ {
+  "word": "weak",
+  "start": 22.384,
+  "end": 22.593
+ },
+ {
+  "word": "pull,",
+  "start": 22.674,
+  "end": 23.22
+ },
+ {
+  "word": "the",
+  "start": 23.301,
+  "end": 23.394
+ },
+ {
+  "word": "van",
+  "start": 23.452,
+  "end": 23.649
+ },
+ {
+  "word": "der",
+  "start": 23.707,
+  "end": 23.8
+ },
+ {
+  "word": "Waals",
+  "start": 23.858,
+  "end": 24.16
+ },
+ {
+  "word": "force.",
+  "start": 24.241,
+  "end": 24.88
+ },
+ {
+  "word": "Added",
+  "start": 25.089,
+  "end": 25.402
+ },
+ {
+  "word": "up,",
+  "start": 25.46,
+  "end": 25.762
+ },
+ {
+  "word": "one",
+  "start": 25.913,
+  "end": 26.157
+ },
+ {
+  "word": "toe",
+  "start": 26.203,
+  "end": 26.436
+ },
+ {
+  "word": "can",
+  "start": 26.47,
+  "end": 26.586
+ },
+ {
+  "word": "hold",
+  "start": 26.645,
+  "end": 26.83
+ },
+ {
+  "word": "the",
+  "start": 26.877,
+  "end": 26.946
+ },
+ {
+  "word": "whole",
+  "start": 26.993,
+  "end": 27.213
+ },
+ {
+  "word": "gecko.",
+  "start": 27.26,
+  "end": 27.875
+ },
+ {
+  "word": "To",
+  "start": 28.049,
+  "end": 28.165
+ },
+ {
+  "word": "let",
+  "start": 28.223,
+  "end": 28.374
+ },
+ {
+  "word": "go,",
+  "start": 28.432,
+  "end": 28.711
+ },
+ {
+  "word": "it",
+  "start": 28.746,
+  "end": 28.839
+ },
+ {
+  "word": "peels",
+  "start": 28.897,
+  "end": 29.257
+ },
+ {
+  "word": "its",
+  "start": 29.315,
+  "end": 29.454
+ },
+ {
+  "word": "toes",
+  "start": 29.512,
+  "end": 29.895
+ },
+ {
+  "word": "up",
+  "start": 30.011,
+  "end": 30.209
+ },
+ {
+  "word": "and",
+  "start": 30.278,
+  "end": 30.395
+ },
+ {
+  "word": "back,",
+  "start": 30.476,
+  "end": 30.847
+ },
+ {
+  "word": "like",
+  "start": 30.882,
+  "end": 31.08
+ },
+ {
+  "word": "tape.",
+  "start": 31.126,
+  "end": 31.857
+ }
+]

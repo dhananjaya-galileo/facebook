@@ -1,0 +1,125 @@
+{
+ "number": 26,
+ "title": "The Diamonds Inside a Candle Flame",
+ "series": "inside view",
+ "topic": "chemical reactions",
+ "hook": "right now",
+ "beats": [
+  {
+   "text": "Right now, that candle flame is making diamonds.",
+   "media": "video",
+   "ref": "https://inchemistry.acs.org/atomic-news/shining-light-on-candles.html",
+   "prompt": "Very close view of one lit cream-colored candle in a dark cozy room, its single teardrop flame tall and large in the upper middle of the frame, bright yellow with a small blue base, soft out-of-focus warm Christmas lights far behind. Nothing is cut open."
+  },
+  {
+   "text": "The heat melts a little pool of wax.",
+   "media": "video",
+   "ref": "https://inchemistry.acs.org/atomic-news/shining-light-on-candles.html",
+   "prompt": "Extreme macro of the top of a lit candle seen from the side and slightly above: a clear shining pool of melted wax around the base of one braided wick, solid cream wax rim around it, warm flame light reflecting on the liquid, the lower edge of the flame just visible at the top of the frame."
+  },
+  {
+   "text": "The wick drinks it up, like a paper towel.",
+   "media": "video",
+   "ref": "https://inchemistry.acs.org/atomic-news/shining-light-on-candles.html",
+   "prompt": "Extreme macro cutaway of a braided cotton candle wick standing in clear melted wax: hundreds of fine pale fibers twisted together, clear golden liquid wax climbing up between the fibers and filling the gaps, shining, the wet part rising to the upper middle of the frame, warm light from above.",
+   "label": "WICK@wick",
+   "point": [
+    0.45,
+    0.48
+   ]
+  },
+  {
+   "text": "At the top it becomes vapor. That's what actually burns.",
+   "media": "video",
+   "ref": "https://inchemistry.acs.org/atomic-news/shining-light-on-candles.html",
+   "prompt": "Extreme macro of the dark charred tip of a candle wick inside the flame: from the glowing tip thin see-through pale wisps of wax vapor stream off to both sides and upward into a dim smoky-brown zone, surrounded by the bright yellow flame. The wick tip is in the upper middle of the frame.",
+   "label": "WAX VAPOR@vapor",
+   "point": [
+    0.56,
+    0.23
+   ]
+  },
+  {
+   "text": "Low down, it burns completely, clean and blue.",
+   "media": "video",
+   "ref": "https://inchemistry.acs.org/atomic-news/shining-light-on-candles.html",
+   "prompt": "Extreme macro of the very bottom of a candle flame around the wick: a thin smooth see-through cup of deep blue light curving around the dark wick, fading upward into darkness and then yellow, black background, the melted wax pool softly lit below. The blue zone is in the upper middle of the frame."
+  },
+  {
+   "text": "Higher up, oxygen runs short, and carbon clumps into soot.",
+   "media": "video",
+   "ref": "https://inchemistry.acs.org/atomic-news/shining-light-on-candles.html",
+   "prompt": "Microscopic view inside a candle flame: many tiny round black carbon beads drifting in warm dim orange light and sticking together into branching chains and clusters like strings of black pearls, the biggest cluster in the upper middle of the frame, soft blurred clusters behind.",
+   "label": "SOOT@clumps",
+   "point": [
+    0.58,
+    0.34
+   ]
+  },
+  {
+   "text": "The soot glows. That's your yellow light.",
+   "media": "video",
+   "ref": "https://inchemistry.acs.org/atomic-news/shining-light-on-candles.html",
+   "prompt": "Microscopic view inside a candle flame: the same branching clusters of tiny round carbon beads now glowing hot, bright yellow and golden orange like embers, hundreds of them rising upward through brilliant yellow light, the biggest glowing cluster in the upper middle of the frame."
+  },
+  {
+   "text": "Then a chemist pulled particles from the middle of the flame.",
+   "media": "video",
+   "ref": "https://news.st-andrews.ac.uk/archive/candle-flames-contain-millions-of-tiny-diamonds/",
+   "prompt": "Close view in a dark laboratory: a very thin flat sheet of pale foil held by fine steel tweezers passes through the middle of one candle flame, small dark specks of soot collecting on the foil, the flame bright yellow in the upper middle of the frame, blurred lab glass behind. No face."
+  },
+  {
+   "text": "Some were diamonds, far too small to see.",
+   "media": "video",
+   "ref": "https://news.st-andrews.ac.uk/archive/candle-flames-contain-millions-of-tiny-diamonds/",
+   "prompt": "Microscopic view inside a candle flame: one tiny clear sparkling diamond crystal with sharp flat faces floats in the upper middle of the frame among small round black carbon beads, golden light shining through it, a few smaller clear crystals blurred behind it, warm orange background.",
+   "label": "NANODIAMOND@diamonds",
+   "point": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "text": "About one and a half million a second. Then the flame burns them up.",
+   "media": "video",
+   "ref": "https://news.st-andrews.ac.uk/archive/candle-flames-contain-millions-of-tiny-diamonds/",
+   "prompt": "Very close view of one tall teardrop candle flame filling the frame against black, seen as if see-through: thousands of tiny clear sparkling points drifting upward through its bright golden middle and fading away near the tip, small blue base around the dark wick. The bright middle is in the upper middle of the frame."
+  }
+ ],
+ "caption_short": "The yellow in candlelight is soot, glowing hot. So what would a perfectly clean flame look like in a dark room?",
+ "caption": "A candle seems like the simplest thing in the room. There's a small factory going on in there.\n\nThe flame melts the wax, and the wick soaks it up the way a paper towel takes in a spill. Near the top it gets hot enough to turn into a gas, and the gas is the part that burns.\n\nAt the blue base the burning is complete, leaving carbon dioxide and water. Further in there's too little oxygen, so leftover carbon gathers into specks of soot. They heat up and glow, and that's the warm yellow you see.\n\nIn 2011, Wuzong Zhou, a chemist at the University of St Andrews, and his student Zixue Su sampled the center of a flame. They found all four known forms of carbon, diamond included: roughly 1.5 million nanoparticles of it each second. Don't plan on collecting any. They burn away and become carbon dioxide.\n\nStranger still, in the weightlessness of the space station, a flame is round, and bluer.\n\nSizes and colors here are simplified, and the diamonds are drawn far bigger than they are.\n\nMichael Faraday built his 1860 Christmas lectures around a candle. What would you ask him about it?",
+ "hashtags": [
+  "#CandleFlame",
+  "#Diamonds",
+  "#Chemistry",
+  "#ChemicalReactions",
+  "#Science"
+ ],
+ "keywords": [
+  "how does a candle work",
+  "what is flame made of",
+  "candle flame",
+  "why candle flame is yellow",
+  "candle flame colors"
+ ],
+ "thumbnail": {
+  "image": "img/b9.png"
+ },
+ "sources": [
+  {
+   "name": "University of St Andrews: Candle flames contain millions of tiny diamonds (Zhou & Su, 2011)",
+   "url": "https://news.st-andrews.ac.uk/archive/candle-flames-contain-millions-of-tiny-diamonds/",
+   "quote": "Professor Zhou's investigation revealed around 1.5 million diamond nanoparticles are created every second in a candle flame as it burns. he was able to remove particles from the centre of the flame and found to his surprise that a candle flame contains all four known forms of carbon. Unfortunately the diamond particles are burned away in the process, and converted into carbon dioxide"
+  },
+  {
+   "name": "American Chemical Society, inChemistry: Shining a Light on Candles",
+   "url": "https://inchemistry.acs.org/atomic-news/shining-light-on-candles.html",
+   "quote": "Heat from the flame melts the nearby wax, which is then drawn up into the wick via capillary action. When the liquid wax gets to the flame, it evaporates, and that gaseous form is what actually burns. the first and hottest is the blue flame, a region where evaporated wax combusts completely. there isn't enough oxygen around for the evaporated wax to burn fully. These dark, carbon-rich particles called soot exit the flame without burning. The flame's heat then makes the soot glow bright yellow in a physical process called incandescence. This lack of buoyant convection creates a spherical flame. In microgravity, spherical flames are bluer and less yellow."
+  },
+  {
+   "name": "Royal Society of Chemistry: The chemistry of candles",
+   "url": "https://edu.rsc.org/feature/the-chemistry-of-candles/3007566.article",
+   "quote": "The six Christmas lectures delivered by Michael Faraday at the Royal Institution in December 1860 and January 1861 were on The Chemical History of a Candle. In a burning candle, wax is drawn up the wick by capillary action and evaporates, so what is burned is a gas."
+  }
+ ]
+}

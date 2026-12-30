@@ -1,0 +1,167 @@
+{
+ "number": 13,
+ "title": "Inside a Venus Flytrap as It Counts",
+ "series": "inside view",
+ "topic": "trees and plants",
+ "hook": "contradiction",
+ "beats": [
+  {
+   "text": "A Venus flytrap can count to five. Without a single nerve.",
+   "media": "video",
+   "ref": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/the-pressure-sensor-of-the-venus-flytrap/",
+   "prompt": "Veo 3.1 Lite. Extreme close-up of one open Venus flytrap trap facing the camera, two glossy deep red lobes spread like an open book, a pale green midrib between them, long green teeth along the outer rims, exactly three thin dark stiff hairs standing on the inner face of each lobe. The plant is whole, nothing is cut open. Slow push-in until the hairs of one lobe fill the upper half of the frame. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "Look inside: three tiny hairs on each side.",
+   "media": "same",
+   "ref": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/the-pressure-sensor-of-the-venus-flytrap/",
+   "label": "TRIGGER HAIR@hairs",
+   "point": [
+    0.672,
+    0.318
+   ]
+  },
+  {
+   "text": "A fly brushes one, and an electric signal spreads through the leaf.",
+   "media": "video",
+   "ref": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/the-pressure-sensor-of-the-venus-flytrap/",
+   "prompt": "Veo 3.1 Lite. Macro view on the glossy red inner surface of a Venus flytrap lobe: one small housefly stands beside a single thin stiff dark hair in the upper half of the frame, its leg gently bends the hair, and a soft pale blue ring of light spreads out smoothly over the leaf surface from the base of the hair, then fades. The fly stays calm and whole. Slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "But nothing moves. That's one.",
+   "media": "same",
+   "ref": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1"
+  },
+  {
+   "text": "The touch also sends a wave of calcium through its cells.",
+   "media": "video",
+   "ref": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1",
+   "prompt": "Veo 3.1 Lite. Microscopic view inside living leaf tissue: rows of plump translucent plant cells packed wall to wall, and a smooth wave of soft green light passes through them from cell to cell across the upper half of the frame, then slowly dims. Slow sideways glide. One continuous shot, nothing breaks apart or appears, no sparks, no speech.",
+   "label": "CALCIUM WAVE@calcium",
+   "point": [
+    0.63,
+    0.36
+   ]
+  },
+  {
+   "text": "After a minute, it's mostly gone.",
+   "media": "same",
+   "ref": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1"
+  },
+  {
+   "text": "A second touch within about thirty seconds, and the waves add up.",
+   "media": "video",
+   "ref": "https://www.harvardmagazine.com/2005/05/leaves-that-lunch-html",
+   "prompt": "Veo 3.1 Lite. Side view macro of an open Venus flytrap trap, glossy red inside, with one small housefly standing in the middle between the lobes beside a thin dark hair. The red lobes glow softly green and brighten, then both lobes swing shut together in one very fast movement and the long green teeth along the rims interlock over the fly. The plant and the fly stay whole. Camera still. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "Snap. The leaf flips shut in about a tenth of a second.",
+   "media": "video",
+   "ref": "https://www.harvardmagazine.com/2005/05/leaves-that-lunch-html",
+   "prompt": "Veo 3.1 Lite. Made from three matching Flow stills of the same trap: open, half shut, fully shut with interlocked teeth, then a slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "The fly keeps moving. Three. Four. Five.",
+   "media": "video",
+   "ref": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751343/",
+   "prompt": "Veo 3.1 Lite. View from inside the closed trap of a Venus flytrap: a narrow glowing red cavity between two curved glossy walls covered with tiny round dome-shaped glands like beads, soft daylight coming through the leaf walls, a small whole housefly resting lower in the frame in soft shadow. Clear droplets slowly swell from the tiny red glands on the wall in the upper half of the frame. Slow push-in toward the glands. One continuous shot, nothing breaks apart or appears, no sparks, no speech."
+  },
+  {
+   "text": "Now the leaf makes digestive enzymes. It's a stomach.",
+   "media": "video",
+   "ref": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751343/",
+   "prompt": "Veo 3.1 Lite. Made from two matching Flow stills of the gland-covered inner wall: small droplets on the glands swell into large ones, slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no speech.",
+   "label": "DIGESTIVE ENZYMES@enzymes",
+   "point": [
+    0.44,
+    0.505
+   ]
+  }
+ ],
+ "caption_short": "A Venus flytrap keeps a kind of memory of your touch for about thirty seconds. Is that remembering, if there's no brain to do it?",
+ "caption": "No brain, no nerves, and it still keeps count.\n\nLook closely at an open Venus flytrap and you'll see a few fine hairs standing on its red inner faces, usually three on each side. Those are the sensors. Bend one and an electric signal spreads through the whole trap. Then, strangely, nothing happens.\n\nThe plant is waiting. Each touch also sends a wave of calcium through the leaf's cells, and that wave fades. If a second touch comes within about thirty seconds, the new wave lands on top of what's left of the first. Think of filling a leaking cup: pour twice quickly and it overflows, pour too slowly and it never does.\n\nThat overflow springs the trap. The curved leaf flips the way a soft contact lens pops inside out.\n\nFrom about the fifth signal, the leaf starts making digestive enzymes. A struggling insect orders its own dinner service.\n\nIt's not a perfect rule. A 2020 study found that a single touch can sometimes be enough.\n\nThe glows and colors are added so you can see the signals.\n\nA trap can only reopen a limited number of times, so why might counting be worth the trouble?",
+ "hashtags": [
+  "#VenusFlytrap",
+  "#CarnivorousPlants",
+  "#Botany",
+  "#PlantScience",
+  "#Nature"
+ ],
+ "keywords": [
+  "how do venus flytraps work",
+  "venus flytrap eating a fly",
+  "venus flytrap",
+  "can plants count",
+  "plants"
+ ],
+ "sources": [
+  {
+   "name": "University of Würzburg, How the Venus Flytrap Counts (Nature Plants study)",
+   "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1",
+   "quote": "The carnivorous Venus flytrap (Dionaea muscipula) can count to five: A team led by biophysicist Rainer Hedrich, professor at Julius-Maximilians-Universität (JMU) Würzburg in Bavaria, Germany, proved this in 2016."
+  },
+  {
+   "name": "Harvard Magazine, Leaves That Lunch (Nature study)",
+   "url": "https://www.harvardmagazine.com/2005/05/leaves-that-lunch-html",
+   "quote": "Lakshminarayanan Mahadevan demonstrates how the plant springs its trap, even without nerves or muscles."
+  },
+  {
+   "name": "University of Würzburg, The Pressure Sensor of the Venus Flytrap",
+   "url": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/the-pressure-sensor-of-the-venus-flytrap/",
+   "quote": "The hinged trap of Dionaea consists of two halves, each carrying three sensory hairs. When a hair is bent by touch, an electrical signal, an action potential, is generated at its base."
+  },
+  {
+   "name": "University of Würzburg, How the Venus Flytrap Counts (Nature Plants study)",
+   "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1",
+   "quote": "This so-called action potential spreads over the entire trap. As a reaction to this, nothing happens at first. But when within 30 seconds a second action potential electrically excites the trap, it snaps shut."
+  },
+  {
+   "name": "University of Würzburg, How the Venus Flytrap Counts (Nature Plants study)",
+   "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1",
+   "quote": "When a sensory hair is touched, the calcium level in the cells in the foot of the sensory hair increases in a flash and spreads as a wave over the entire trap."
+  },
+  {
+   "name": "University of Würzburg, How the Venus Flytrap Counts (Nature Plants study)",
+   "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1",
+   "quote": "After one minute it has largely died away."
+  },
+  {
+   "name": "University of Würzburg, How the Venus Flytrap Counts (Nature Plants study)",
+   "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1",
+   "quote": "If a further action potential comes, its calcium value is added to the first signal."
+  },
+  {
+   "name": "Harvard Magazine, Leaves That Lunch (Nature study)",
+   "url": "https://www.harvardmagazine.com/2005/05/leaves-that-lunch-html",
+   "quote": "The most famous carnivore of the plant kingdom, the Venus flytrap, lures insects to its leafy green lips with a sweet-smelling scent, then snaps its mouth-like leaves shut in just 0.1 second to ensnare its prey."
+  },
+  {
+   "name": "Harvard Magazine, Leaves That Lunch (Nature study)",
+   "url": "https://www.harvardmagazine.com/2005/05/leaves-that-lunch-html",
+   "quote": "They hypothesized that the plant might be exploiting a dynamic instability in the leaf’s structure, flipping from one mode to the other in much the same way one can invert a soft contact lens."
+  },
+  {
+   "name": "University of Würzburg, How the Venus Flytrap Counts (Nature Plants study)",
+   "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1",
+   "quote": "From the fifth electrical excitation on, the Venus flytrap produces digestive enzymes to decompose the prey and transport proteins to aid in the assimilation of the nutrients from the meal."
+  },
+  {
+   "name": "Böhm et al., Current Biology 2016",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751343/",
+   "quote": "Ongoing mechanical stimulation of the trigger hairs by the insect as it tries to escape initiates the hermetical sealing of the capture organ into a green stomach."
+  },
+  {
+   "name": "Burri et al., PLOS Biology 2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351144/",
+   "quote": "A single touch can provide sufficient mechanical stimulation to trigger Venus flytrap closure"
+  },
+  {
+   "name": "Review of Venus flytrap snap-trap biomechanics, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9478607/",
+   "quote": "Each trap can only reopen a finite amount of times (usually 3–12), before losing functionality (Bailey and McPherson, 2012)."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b1.png"
+ }
+}

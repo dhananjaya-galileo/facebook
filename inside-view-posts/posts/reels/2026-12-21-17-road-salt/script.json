@@ -1,0 +1,146 @@
+{
+ "number": 17,
+ "title": "Inside Road Salt as It Melts Ice",
+ "series": "inside view",
+ "trend": "winter storm watch",
+ "hook": "result",
+ "beats": [
+  {
+   "text": "Even frozen solid, the ice on your street is wet.",
+   "media": "video",
+   "ref": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "prompt": "Veo 3.1 Lite. Very low, very close view across a sheet of clear dark ice on black asphalt at blue winter dusk, trapped white bubbles in the ice, a thin glossy film of water shining on its surface. The camera glides slowly forward just above the ice. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "There's always a film of water on top.",
+   "media": "same",
+   "ref": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/"
+  },
+  {
+   "text": "That's all road salt needs.",
+   "media": "video",
+   "ref": "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+   "prompt": "Veo 3.1 Lite. Extreme macro of one rough, cloudy, slightly grey cube-shaped rock salt crystal sitting on clear blue ice in the upper middle of the frame, its foot standing in a small shallow puddle of clear water that slowly widens around it. Slow push-in. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "ROCK SALT@salt",
+   "point": [
+    0.5,
+    0.36
+   ]
+  },
+  {
+   "text": "A grain dissolves into the film, and splits into sodium and chloride.",
+   "media": "same",
+   "ref": "https://www.scientificamerican.com/article/why-does-salting-roads-make-them-safer/"
+  },
+  {
+   "text": "Look closer. Water molecules keep breaking off the ice, and others keep locking on.",
+   "media": "video",
+   "ref": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "prompt": "Veo 3.1 Lite. Molecular view: in the lower half a neat repeating honeycomb lattice of glossy water molecules, each one red ball with two small white balls, is solid ice; above it the same molecules drift loose and disordered as liquid water. A few molecules at the edge gently let go and a few settle on. Slow sideways glide along the edge. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "WATER MOLECULE@molecules",
+   "point": [
+    0.5,
+    0.51
+   ]
+  },
+  {
+   "text": "Salt doesn't knock any more of them loose.",
+   "media": "same",
+   "ref": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/"
+  },
+  {
+   "text": "It just gets in the way of the ones coming back.",
+   "media": "video",
+   "ref": "https://www.scientificamerican.com/article/why-does-salting-roads-make-them-safer/",
+   "prompt": "Veo 3.1 Lite. Molecular view: the honeycomb ice lattice of red and white water molecules in the lower half, loose water molecules above it, and among them larger smooth green balls and smaller violet balls, each surrounded by a few water molecules, drifting slowly between the loose water and the ice edge. Slow push-in. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "CHLORIDE ION@way",
+   "point": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "text": "So the ice loses ground, and the melt feeds itself.",
+   "media": "video",
+   "ref": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "prompt": "Veo 3.1 Lite. Macro of clear blue ice with several rough grey-white rock salt grains, each sunk in its own smooth round pit of clear meltwater, the pits slowly widening until they join. Slow push-in. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "Below about zero Fahrenheit, though, even the salt gives up.",
+   "media": "video",
+   "ref": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "prompt": "Veo 3.1 Lite. Macro of one rough rock salt crystal standing dry on hard, white-frosted ice, delicate feathery frost around it, cold blue light, a warm orange street light blurred far behind. Slow push-in. Very gentle motion only, one continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  }
+ ],
+ "caption_short": "Salt doesn't break ice apart. It just stops the water from coming back. What would you put on a road when it's too cold for salt?",
+ "caption": "With winter storm watches out for the Upper Midwest, the salt trucks are getting ready. But the salt they spread can't do much to dry, solid ice.\n\nIt needs water, and ice has some: a very thin liquid film that sits on its surface. A grain of salt dissolves in there first.\n\nAt the edge of the ice, molecules are always letting go while others lock on. Think of a busy train, with people getting on and off at the same rate. Salt doesn't push anyone off. It gets in the way of the ones trying to board, so the train slowly empties. The new meltwater dissolves more salt, and that melts more ice.\n\nThe stranger part: dissolving salt soaks up heat instead of giving it off.\n\nThere's a limit. Water that holds all the salt it can still freezes at about 0°F (-18°C), and on real roads salt is often said to work down to around 15°F (-9°C). A salted road can still be icy, so check your local forecast before you drive.\n\nThe molecules here are hugely enlarged, and their colors are added.\n\nWhy do you think some towns spread sand instead?",
+ "hashtags": [
+  "#RoadSalt",
+  "#WinterStorm",
+  "#Chemistry",
+  "#Ice",
+  "#Science"
+ ],
+ "keywords": [
+  "how does salt melt ice",
+  "salt on ice",
+  "road salt",
+  "black ice",
+  "freezing point of salt water"
+ ],
+ "sources": [
+  {
+   "name": "Scientific American, Why do we put salt on icy sidewalks in the winter? (Arthur Pelton, University of Montreal)",
+   "url": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "quote": "When added to ice, salt first dissolves in the film of liquid water that is always present on the surface, thereby lowering its freezing point below the ice's temperature."
+  },
+  {
+   "name": "Scientific American, Why do we put salt on icy sidewalks in the winter? (Arthur Pelton, University of Montreal)",
+   "url": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "quote": "Ice in contact with salty water therefore melts, creating more liquid water, which dissolves more salt, thereby causing more ice to melt, and so on."
+  },
+  {
+   "name": "Scientific American, Why do we put salt on icy sidewalks in the winter? (Arthur Pelton, University of Montreal)",
+   "url": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "quote": "Because of thermal vibrations in the ice, a large number of molecules per second become detached from its surface and enter into the water. During the same period of time, a large number of water molecules attach themselves to the surface of the ice and become part of the solid phase."
+  },
+  {
+   "name": "Scientific American, Why do we put salt on icy sidewalks in the winter? (Arthur Pelton, University of Montreal)",
+   "url": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "quote": "If salt is dissolved in the water, the rate of detachment of the ice molecules is unaffected but the rate at which water molecules attach to the ice surface is decreased"
+  },
+  {
+   "name": "Scientific American, Why do we put salt on icy sidewalks in the winter? (Arthur Pelton, University of Montreal)",
+   "url": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "quote": "Water containing a maximum amount of dissolved salt has a freezing point of about zero degrees Fahrenheit. Therefore, the application of salt will not melt the ice on a sidewalk if the temperature is below zero degrees F."
+  },
+  {
+   "name": "Scientific American, Why do we put salt on icy sidewalks in the winter? (Arthur Pelton, University of Montreal)",
+   "url": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+   "quote": "In other words, the total process of dissolution--decomposition into ions plus hydration--absorbs heat."
+  },
+  {
+   "name": "Scientific American, Why Does Salting Roads Make Them Safer? (2024)",
+   "url": "https://www.scientificamerican.com/article/why-does-salting-roads-make-them-safer/",
+   "quote": "each molecule splits into one ion each of sodium and chloride. Salt ions interfere with that alignment, however, and temperatures must drop lower to overcome that interference and for freezing to occur."
+  },
+  {
+   "name": "Julie Pollock, University of Richmond, in Scientific American / The Conversation",
+   "url": "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+   "quote": "These salt solutions decrease the freezing temperature of water to around 15 F"
+  },
+  {
+   "name": "Julie Pollock, University of Richmond, in Scientific American / The Conversation",
+   "url": "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+   "quote": "Sand doesn't change the melting temperature, it just provides a rough surface for your tires to prevent slipping and sliding."
+  },
+  {
+   "name": "FOX 9, NWS winter storm watch, 21 December 2026",
+   "url": "https://www.fox9.com/weather/minnesota-weather-forecast-winter-storm-watch-dec-21-2026",
+   "quote": "Minnesota weather: Winter storm watch issued for late Tuesday into Wednesday"
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b7.png"
+ }
+}

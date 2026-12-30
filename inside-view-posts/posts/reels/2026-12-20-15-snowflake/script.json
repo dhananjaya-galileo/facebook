@@ -1,0 +1,151 @@
+{
+ "number": 15,
+ "title": "Inside a Snowflake as It Grows",
+ "series": "inside view",
+ "trend": "winter storm pre-christmas delays",
+ "hook": "result",
+ "beats": [
+  {
+   "text": "About a hundred thousand cloud droplets vanish to make one big snowflake.",
+   "media": "video",
+   "ref": "http://www.snowcrystals.com/science/science.html",
+   "prompt": "Veo 3.1 Lite. One large clear six-armed snow crystal turns very slowly in the upper middle of the frame, surrounded by a dense fog of hundreds of tiny round liquid water droplets hanging in cold deep blue cloud light. The camera glides slowly past the crystal into the droplets. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "It's below freezing in here, yet most are still liquid.",
+   "media": "same",
+   "ref": "http://www.snowcrystals.com/science/science.html"
+  },
+  {
+   "text": "They need something to freeze onto, like dust.",
+   "media": "video",
+   "ref": "https://arxiv.org/pdf/1910.06389",
+   "prompt": "Veo 3.1 Lite. Extreme close-up of one clear round water droplet with one tiny rough brown dust speck inside, floating among other blurred droplets in deep blue cloud light. The droplet quietly turns to clear ice and becomes a small hexagonal ice prism. Slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "DUST SPECK@dust",
+   "point": [
+    0.5,
+    0.395
+   ]
+  },
+  {
+   "text": "One does, and becomes a tiny six-sided ice prism.",
+   "media": "video",
+   "ref": "https://arxiv.org/pdf/1910.06389",
+   "label": "ICE PRISM@prism",
+   "prompt": "Veo 3.1 Lite. Last part of the beat 3 clip: the small clear hexagonal ice prism turns slowly among round water droplets.",
+   "point": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "text": "Now its neighbors shrink into vapor, and the crystal takes it.",
+   "media": "video",
+   "ref": "https://arxiv.org/pdf/1910.06389",
+   "prompt": "Veo 3.1 Lite. A small thin six-sided plate of clear ice floats in the upper middle of the frame among round water droplets, the droplets near it slowly shrink away, and six short branches grow out of the six corners of the plate. Very slow push-in. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech.",
+   "label": "WATER VAPOR@vapor",
+   "point": [
+    0.11,
+    0.385
+   ]
+  },
+  {
+   "text": "Its corners stick out farthest, so they grow fastest. Six branches.",
+   "media": "same",
+   "ref": "https://arxiv.org/pdf/1910.06389"
+  },
+  {
+   "text": "Nothing tells those six arms to match.",
+   "media": "video",
+   "ref": "http://www.snowcrystals.com/science/science.html",
+   "prompt": "Veo 3.1 Lite. Extreme close-up gliding slowly along one arm of a large clear snow crystal, its paired side branches and fine ridges catching cold blue and pale gold light, toward the six-sided centre. The crystal is whole and does not change. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "When they do, it's because they fell through the same air.",
+   "media": "same",
+   "ref": "http://www.snowcrystals.com/science/science.html"
+  },
+  {
+   "text": "So, that flake on your glove?",
+   "media": "video",
+   "ref": "http://www.snowcrystals.com/science/science.html",
+   "prompt": "Veo 3.1 Lite. One large clear six-armed snow crystal rests on the dark blue wool fibres of a glove, very close, soft winter daylight, a few small flakes drift down behind it. Slow push-in to the crystal in the upper middle. One continuous shot, nothing breaks apart or appears, no sparks, no explosion, no speech."
+  },
+  {
+   "text": "It used to be a piece of cloud.",
+   "media": "same",
+   "ref": "http://www.snowcrystals.com/science/science.html"
+  }
+ ],
+ "caption_short": "Every big snowflake cost a cloud about a hundred thousand droplets. How many do you think are lying on one car roof right now?",
+ "caption": "A single large snowflake uses up the water of about 100,000 cloud droplets.\n\nThey don't crash into it. A winter cloud is full of droplets so small they hang in the air, and many stay liquid well below 32°F (0°C). Each one needs something solid to freeze onto, and a grain of dust usually does it.\n\nOnce one turns to ice, it becomes a tiny six-sided prism and starts pulling vapor out of the air. The droplets around it evaporate and top that vapor up. Think of a savings account that a hundred thousand small ones drain into.\n\nThe corners reach a little farther into the damp air than the flat sides, so they grow quicker. That's where the arms come from.\n\nNow the odd part. The arms have no way of signaling each other. They match when they meet the same cold and damp at the same moments, like neighbors who all take an umbrella because it's raining. And most real flakes aren't that neat. Lopsided ones are far commoner than the perfect stars in photos.\n\nThe droplets and the dust are drawn larger here than they'd look next to a real flake, and minutes of growth are squeezed into seconds.\n\nIf two flakes fell side by side the whole way down, how alike do you think they'd be?",
+ "hashtags": [
+  "#Snowflake",
+  "#WinterStorm",
+  "#Weather",
+  "#Physics",
+  "#Science"
+ ],
+ "keywords": [
+  "how do snowflakes form",
+  "why snowflakes have 6 sides",
+  "why are snowflakes symmetrical",
+  "snow storm",
+  "winter storm"
+ ],
+ "sources": [
+  {
+   "name": "Kenneth Libbrecht (Caltech), Snow Crystals, arXiv:1910.06389",
+   "url": "https://arxiv.org/pdf/1910.06389",
+   "quote": "About 100,000 cloud droplets evaporate to provide enough material to make one large stellar snow crystal."
+  },
+  {
+   "name": "Smithsonian Magazine, with Caltech physicist Kenneth Libbrecht",
+   "url": "https://www.smithsonianmag.com/science-nature/the-art-and-science-of-growing-snowflakes-in-a-lab-180949243/",
+   "quote": "Even at temperatures below freezing, though, most of these droplets typically stay in liquid form, because they need a particle upon which to freeze: either a dust particle or a few water molecules that have arranged themselves into the hexagonal matrix that characterizes ice."
+  },
+  {
+   "name": "NOAA, How do snowflakes form?",
+   "url": "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow",
+   "quote": "A snowflake begins to form when an extremely cold water droplet freezes onto a pollen or dust particle in the sky."
+  },
+  {
+   "name": "Kenneth Libbrecht (Caltech), Snow Crystals, arXiv:1910.06389",
+   "url": "https://arxiv.org/pdf/1910.06389",
+   "quote": "Going back to our single, just-frozen droplet, it quickly absorbs water vapor from the air around it and grows into the shape of a small, faceted hexagonal prism"
+  },
+  {
+   "name": "Kenneth Libbrecht (Caltech), Snow Crystals, arXiv:1910.06389",
+   "url": "https://arxiv.org/pdf/1910.06389",
+   "quote": "The growing crystal removes water vapor from the air, which is replenished by the evaporation of nearby water droplets"
+  },
+  {
+   "name": "Kenneth Libbrecht (Caltech), Snow Crystals, arXiv:1910.06389",
+   "url": "https://arxiv.org/pdf/1910.06389",
+   "quote": "As the small hexagonal plate grows larger, its six corners stick out slightly into the surrounding humid air, causing the tips of the hexagon to absorb water vapor a bit more quickly than other parts of the crystal."
+  },
+  {
+   "name": "Kenneth Libbrecht (Caltech), Snow Crystals, arXiv:1910.06389",
+   "url": "https://arxiv.org/pdf/1910.06389",
+   "quote": "This leads to a branching instability (described in Chapter 3) that causes six branches to sprout from the corners of the hexagon."
+  },
+  {
+   "name": "Kenneth Libbrecht (Caltech), SnowCrystals.com, Snowflake Science",
+   "url": "http://www.snowcrystals.com/science/science.html",
+   "quote": "What synchronizes the growth of the arms? Nothing. The six arms of a snow crystal all grow independently, as described in the previous section. But since they grow under the same randomly changing conditions, all six end up with similar shapes."
+  },
+  {
+   "name": "Kenneth Libbrecht (Caltech), SnowCrystals.com, Snowflake Science",
+   "url": "http://www.snowcrystals.com/science/science.html",
+   "quote": "Near-perfect, symmetrical snow crystals are fun to look at, and sought after by photographers, but they are not common."
+  },
+  {
+   "name": "Kenneth Libbrecht (Caltech), Snow Crystals, arXiv:1910.06389",
+   "url": "https://arxiv.org/pdf/1910.06389",
+   "quote": "Cloud droplets are so small – about 10-20 microns in diameter – that they can remain suspended in the air almost indefinitely."
+  }
+ ],
+ "thumbnail": {
+  "image": "img/b7.png"
+ }
+}

@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Snap",
+  "start": 0.0,
+  "end": 0.453
+ },
+ {
+  "word": "a",
+  "start": 0.522,
+  "end": 0.546
+ },
+ {
+  "word": "glow",
+  "start": 0.604,
+  "end": 0.824
+ },
+ {
+  "word": "stick.",
+  "start": 0.894,
+  "end": 1.347
+ },
+ {
+  "word": "That",
+  "start": 1.672,
+  "end": 1.858
+ },
+ {
+  "word": "crack",
+  "start": 1.916,
+  "end": 2.159
+ },
+ {
+  "word": "is",
+  "start": 2.229,
+  "end": 2.31
+ },
+ {
+  "word": "real",
+  "start": 2.426,
+  "end": 2.682
+ },
+ {
+  "word": "glass",
+  "start": 2.74,
+  "end": 3.088
+ },
+ {
+  "word": "breaking.",
+  "start": 3.146,
+  "end": 3.785
+ },
+ {
+  "word": "It",
+  "start": 4.11,
+  "end": 4.214
+ },
+ {
+  "word": "was",
+  "start": 4.249,
+  "end": 4.342
+ },
+ {
+  "word": "keeping",
+  "start": 4.389,
+  "end": 4.667
+ },
+ {
+  "word": "two",
+  "start": 4.725,
+  "end": 4.876
+ },
+ {
+  "word": "liquids",
+  "start": 4.957,
+  "end": 5.306
+ },
+ {
+  "word": "apart.",
+  "start": 5.341,
+  "end": 5.909
+ },
+ {
+  "word": "In",
+  "start": 6.235,
+  "end": 6.362
+ },
+ {
+  "word": "a",
+  "start": 6.397,
+  "end": 6.42
+ },
+ {
+  "word": "typical",
+  "start": 6.467,
+  "end": 6.792
+ },
+ {
+  "word": "stick,",
+  "start": 6.861,
+  "end": 7.338
+ },
+ {
+  "word": "the",
+  "start": 7.454,
+  "end": 7.546
+ },
+ {
+  "word": "glass",
+  "start": 7.593,
+  "end": 7.93
+ },
+ {
+  "word": "holds",
+  "start": 7.988,
+  "end": 8.29
+ },
+ {
+  "word": "weak",
+  "start": 8.371,
+  "end": 8.591
+ },
+ {
+  "word": "hydrogen",
+  "start": 8.673,
+  "end": 9.149
+ },
+ {
+  "word": "peroxide.",
+  "start": 9.218,
+  "end": 10.124
+ },
+ {
+  "word": "Around",
+  "start": 10.449,
+  "end": 10.844
+ },
+ {
+  "word": "it",
+  "start": 10.902,
+  "end": 10.971
+ },
+ {
+  "word": "waits",
+  "start": 11.029,
+  "end": 11.273
+ },
+ {
+  "word": "a",
+  "start": 11.32,
+  "end": 11.343
+ },
+ {
+  "word": "dye",
+  "start": 11.424,
+  "end": 11.761
+ },
+ {
+  "word": "and",
+  "start": 11.807,
+  "end": 11.889
+ },
+ {
+  "word": "a",
+  "start": 11.923,
+  "end": 11.947
+ },
+ {
+  "word": "chemical",
+  "start": 11.981,
+  "end": 12.388
+ },
+ {
+  "word": "called",
+  "start": 12.457,
+  "end": 12.748
+ },
+ {
+  "word": "an",
+  "start": 12.806,
+  "end": 12.887
+ },
+ {
+  "word": "oxalate",
+  "start": 12.98,
+  "end": 13.584
+ },
+ {
+  "word": "ester.",
+  "start": 13.642,
+  "end": 14.245
+ },
+ {
+  "word": "They",
+  "start": 14.629,
+  "end": 14.803
+ },
+ {
+  "word": "mix,",
+  "start": 14.896,
+  "end": 15.36
+ },
+ {
+  "word": "and",
+  "start": 15.395,
+  "end": 15.546
+ },
+ {
+  "word": "an",
+  "start": 15.604,
+  "end": 15.662
+ },
+ {
+  "word": "unstable",
+  "start": 15.743,
+  "end": 16.289
+ },
+ {
+  "word": "molecule",
+  "start": 16.335,
+  "end": 16.869
+ },
+ {
+  "word": "forms,",
+  "start": 16.927,
+  "end": 17.531
+ },
+ {
+  "word": "then",
+  "start": 17.601,
+  "end": 17.775
+ },
+ {
+  "word": "falls",
+  "start": 17.856,
+  "end": 18.135
+ },
+ {
+  "word": "apart.",
+  "start": 18.181,
+  "end": 18.75
+ },
+ {
+  "word": "It",
+  "start": 19.075,
+  "end": 19.203
+ },
+ {
+  "word": "hands",
+  "start": 19.261,
+  "end": 19.54
+ },
+ {
+  "word": "its",
+  "start": 19.586,
+  "end": 19.702
+ },
+ {
+  "word": "energy",
+  "start": 19.76,
+  "end": 20.097
+ },
+ {
+  "word": "to",
+  "start": 20.155,
+  "end": 20.201
+ },
+ {
+  "word": "the",
+  "start": 20.259,
+  "end": 20.329
+ },
+ {
+  "word": "dye.",
+  "start": 20.387,
+  "end": 20.944
+ },
+ {
+  "word": "The",
+  "start": 21.223,
+  "end": 21.351
+ },
+ {
+  "word": "dye's",
+  "start": 21.409,
+  "end": 21.745
+ },
+ {
+  "word": "electrons",
+  "start": 21.815,
+  "end": 22.488
+ },
+ {
+  "word": "jump",
+  "start": 22.605,
+  "end": 22.86
+ },
+ {
+  "word": "up,",
+  "start": 22.941,
+  "end": 23.278
+ },
+ {
+  "word": "then",
+  "start": 23.394,
+  "end": 23.568
+ },
+ {
+  "word": "drop",
+  "start": 23.626,
+  "end": 23.893
+ },
+ {
+  "word": "back,",
+  "start": 23.963,
+  "end": 24.265
+ },
+ {
+  "word": "and",
+  "start": 24.288,
+  "end": 24.381
+ },
+ {
+  "word": "out",
+  "start": 24.474,
+  "end": 24.718
+ },
+ {
+  "word": "comes",
+  "start": 24.799,
+  "end": 25.043
+ },
+ {
+  "word": "light.",
+  "start": 25.136,
+  "end": 25.623
+ },
+ {
+  "word": "Change",
+  "start": 26.006,
+  "end": 26.401
+ },
+ {
+  "word": "the",
+  "start": 26.447,
+  "end": 26.517
+ },
+ {
+  "word": "dye,",
+  "start": 26.575,
+  "end": 26.935
+ },
+ {
+  "word": "and",
+  "start": 26.958,
+  "end": 27.051
+ },
+ {
+  "word": "you",
+  "start": 27.098,
+  "end": 27.179
+ },
+ {
+  "word": "change",
+  "start": 27.26,
+  "end": 27.574
+ },
+ {
+  "word": "the",
+  "start": 27.608,
+  "end": 27.678
+ },
+ {
+  "word": "color.",
+  "start": 27.725,
+  "end": 28.282
+ },
+ {
+  "word": "Put",
+  "start": 28.607,
+  "end": 28.793
+ },
+ {
+  "word": "the",
+  "start": 28.828,
+  "end": 28.897
+ },
+ {
+  "word": "stick",
+  "start": 28.955,
+  "end": 29.211
+ },
+ {
+  "word": "in",
+  "start": 29.257,
+  "end": 29.327
+ },
+ {
+  "word": "ice",
+  "start": 29.42,
+  "end": 29.663
+ },
+ {
+  "word": "water",
+  "start": 29.71,
+  "end": 30.012
+ },
+ {
+  "word": "and",
+  "start": 30.081,
+  "end": 30.198
+ },
+ {
+  "word": "it",
+  "start": 30.256,
+  "end": 30.325
+ },
+ {
+  "word": "dims.",
+  "start": 30.395,
+  "end": 31.115
+ },
+ {
+  "word": "Same",
+  "start": 31.44,
+  "end": 31.753
+ },
+ {
+  "word": "chemistry,",
+  "start": 31.788,
+  "end": 32.543
+ },
+ {
+  "word": "just",
+  "start": 32.624,
+  "end": 32.81
+ },
+ {
+  "word": "slower.",
+  "start": 32.856,
+  "end": 33.448
+ },
+ {
+  "word": "And",
+  "start": 33.657,
+  "end": 33.797
+ },
+ {
+  "word": "it",
+  "start": 33.855,
+  "end": 33.924
+ },
+ {
+  "word": "glows",
+  "start": 33.971,
+  "end": 34.424
+ },
+ {
+  "word": "longer.",
+  "start": 34.505,
+  "end": 35.294
+ }
+]

@@ -1,0 +1,120 @@
+{
+ "number": 24,
+ "title": "Inside a Cat's Tongue as It Licks",
+ "series": "inside view",
+ "topic": "animals",
+ "hook": "question",
+ "beats": [
+  {
+   "text": "Why does a cat's tongue feel like sandpaper?",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "Very close view of the face of a living, whole ginger tabby cat licking toward the camera, its pink tongue stretched out large in the upper middle of the frame, the top of the tongue covered with rows of tiny pale spines, soft whiskers, warm window light. Nothing is cut open."
+  },
+  {
+   "text": "Zoom in. It's covered in hundreds of tiny hooks.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "Extreme macro across the top surface of a cat's tongue: wet glistening pink tissue covered with many neat rows of small pale see-through claw-shaped spines, every one curving the same way, to the left, sharp tips, tiny droplets of saliva between them.",
+   "label": "PAPILLAE@covered",
+   "point": [
+    0.585,
+    0.46
+   ]
+  },
+  {
+   "text": "They're keratin, like your nails, and they point backward.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "Extreme macro side view of three claw-shaped spines on a cat's tongue, pale ivory and slightly see-through like fingernail, each rising from a round soft pink base and curving to the left to a pointed tip, wet pink tongue tissue below, soft dark pink background."
+  },
+  {
+   "text": "But scientists scanned one, and it isn't solid.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "One single claw-shaped cat tongue spine standing large in the frame, see-through like pale amber glass, a thin glowing blue sheet of scanning light passing through its middle, showing hollow spaces inside at its wide base and at its tip, wet pink tongue tissue below, dark background."
+  },
+  {
+   "text": "The tip is hollow, like a tiny scoop.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "Extreme macro of the tip of one claw-shaped cat tongue spine, pale ivory and slightly see-through: along the tip runs an open U-shaped groove like the nib of a quill pen, empty and smooth inside, facing the camera, in the upper middle of the frame, blurred pink tongue behind.",
+   "label": "HOLLOW TIP@hollow",
+   "point": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "text": "Touch it to liquid, and it fills in under a tenth of a second.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "The same tip of one claw-shaped cat tongue spine with its open U-shaped groove now filled with clear glistening saliva, the curved surface of the liquid shining, its point just touching a clear round drop, blurred pink tongue behind."
+  },
+  {
+   "text": "Then comes the lick. The hooks stand up",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "Side view of a row of pale claw-shaped spines on a wet pink cat's tongue standing upright, their hollow tips filled with clear saliva, just about to touch a wall of dense ginger cat hairs above them."
+  },
+  {
+   "text": "and push through the fur, right down to the roots.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "Extreme macro inside dense ginger cat fur: tall fine hairs like a forest, several pale claw-shaped spines pushing down between them from a pink tongue above, their tips almost reaching the smooth pale pink skin where the hairs grow out."
+  },
+  {
+   "text": "There, each one lets go of its saliva.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "Extreme macro at the roots of ginger cat hairs: the hollow tip of one pale claw-shaped spine touches the hairs just above smooth pale pink skin, and clear saliva spreads out of it along the hairs in a thin shining film with small droplets.",
+   "label": "SALIVA@one",
+   "point": [
+    0.44,
+    0.635
+   ]
+  },
+  {
+   "text": "Nearly three hundred little scoops, washing and cooling one cat.",
+   "media": "video",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "prompt": "Close view of a living, whole ginger tabby cat calmly licking the fur of its raised front leg, its pink tongue with tiny pale spines pressed into the thick fur, wet hairs shining behind the tongue, eyes half closed, warm window light. The tongue is in the upper middle of the frame. Nothing is cut open."
+  }
+ ],
+ "caption_short": "Lions, tigers and house cats all have hollow spines on their tongues, and they're about the same height. Why would a lion not need bigger ones?",
+ "caption": "If a cat has ever licked your hand, you've felt it: warm, wet and strangely scratchy.\n\nThe scratch comes from papillae, stiff little spines about 2.3 mm (0.09 in) tall. They're made of keratin and point toward the throat. For decades they were described as solid cones.\n\nIn 2018, two Georgia Tech engineers put them in a micro-CT scanner. The tips turned out to have a U-shaped hollow, a bit like the nib of a fountain pen. Liquid climbs in by itself and stays put, even upside down, until it meets fur.\n\nThat matters because a tongue's flat surface only wets the top of the coat. The spines reach further, taking saliva down to where the hairs begin. The amount is tiny, about a tenth of an eyedropper drop per lick. As it dries, it carries heat away, up to a quarter of the cooling a cat needs.\n\nThe stranger detail: a lion's spines were about as tall as a house cat's.\n\nThe team worked with tongues from cats that had already died. The colors and sizes here are simplified so you can see inside.\n\nDoes your cat groom you, and which spot does it always choose?",
+ "hashtags": [
+  "#CatTongue",
+  "#Cats",
+  "#AnimalScience",
+  "#Biology",
+  "#Science"
+ ],
+ "keywords": [
+  "why are cat tongues rough",
+  "cat tongue close up",
+  "why do cats lick themselves",
+  "why do cats lick you",
+  "cat facts"
+ ],
+ "thumbnail": {
+  "image": "img/b8.png"
+ },
+ "sources": [
+  {
+   "name": "Noel & Hu 2018, PNAS: Cats use hollow papillae to wick saliva into fur",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077/",
+   "quote": "The cat tongue is most recognized for its hundreds of sharp, backward-facing keratin spines called filiform papillae. A 1982 study concluded that a cat papilla has the shape of a solid cone. The papillae of these cats each feature a hollow cavity at the tip that spontaneously wicks saliva from the mouth and then releases it onto hairs. Domestic cat papilla wicking red food dye in under 0.1 s. During expansion, the spines rotate until they are perpendicular to the tongue. For a total of 4.1 μL across 290 papillae or a 10th of an eyedropper drop. The height of the papillae enables this volume to be spread along the roots of the hairs. The saliva deposited contains enzymes that can dissolve blood and other contaminants. Moreover, as the saliva evaporates, it directly cools the skin. Saliva deposition near the cat's skin can provide up to 25% of the needed cooling for a cat's thermoregulation."
+  },
+  {
+   "name": "NOVA (PBS): Cat tongues",
+   "url": "https://www.pbs.org/wgbh/nova/article/cat-tongues-keep-them-cool",
+   "quote": "at the tip, forming a little U-shaped cavity like the nib of a quill pen"
+  },
+  {
+   "name": "MedlinePlus (NIH): Nail diseases",
+   "url": "https://medlineplus.gov/naildiseases.html",
+   "quote": "They are made up of layers of a hardened protein called keratin, which is also in your hair and skin."
+  }
+ ]
+}

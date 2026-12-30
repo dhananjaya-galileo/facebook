@@ -1,0 +1,467 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.221
+ },
+ {
+  "word": "pine",
+  "start": 0.29,
+  "end": 0.604
+ },
+ {
+  "word": "cone",
+  "start": 0.65,
+  "end": 0.929
+ },
+ {
+  "word": "is",
+  "start": 0.975,
+  "end": 1.057
+ },
+ {
+  "word": "dead,",
+  "start": 1.138,
+  "end": 1.695
+ },
+ {
+  "word": "but",
+  "start": 1.811,
+  "end": 1.95
+ },
+ {
+  "word": "it",
+  "start": 1.985,
+  "end": 2.032
+ },
+ {
+  "word": "can",
+  "start": 2.067,
+  "end": 2.171
+ },
+ {
+  "word": "still",
+  "start": 2.229,
+  "end": 2.461
+ },
+ {
+  "word": "move.",
+  "start": 2.531,
+  "end": 3.158
+ },
+ {
+  "word": "Rain",
+  "start": 3.437,
+  "end": 3.704
+ },
+ {
+  "word": "comes,",
+  "start": 3.785,
+  "end": 4.214
+ },
+ {
+  "word": "and",
+  "start": 4.238,
+  "end": 4.342
+ },
+ {
+  "word": "every",
+  "start": 4.435,
+  "end": 4.772
+ },
+ {
+  "word": "scale",
+  "start": 4.865,
+  "end": 5.317
+ },
+ {
+  "word": "folds",
+  "start": 5.387,
+  "end": 5.77
+ },
+ {
+  "word": "shut.",
+  "start": 5.828,
+  "end": 6.374
+ },
+ {
+  "word": "Dry",
+  "start": 6.815,
+  "end": 7.117
+ },
+ {
+  "word": "air,",
+  "start": 7.198,
+  "end": 7.396
+ },
+ {
+  "word": "and",
+  "start": 7.419,
+  "end": 7.488
+ },
+ {
+  "word": "they",
+  "start": 7.535,
+  "end": 7.651
+ },
+ {
+  "word": "all",
+  "start": 7.709,
+  "end": 7.848
+ },
+ {
+  "word": "swing",
+  "start": 7.918,
+  "end": 8.162
+ },
+ {
+  "word": "open",
+  "start": 8.22,
+  "end": 8.417
+ },
+ {
+  "word": "again.",
+  "start": 8.464,
+  "end": 8.928
+ },
+ {
+  "word": "So",
+  "start": 9.137,
+  "end": 9.253
+ },
+ {
+  "word": "what's",
+  "start": 9.311,
+  "end": 9.497
+ },
+ {
+  "word": "pulling?",
+  "start": 9.543,
+  "end": 10.124
+ },
+ {
+  "word": "There's",
+  "start": 10.449,
+  "end": 10.681
+ },
+ {
+  "word": "no",
+  "start": 10.716,
+  "end": 10.797
+ },
+ {
+  "word": "muscle,",
+  "start": 10.879,
+  "end": 11.436
+ },
+ {
+  "word": "not",
+  "start": 11.552,
+  "end": 11.726
+ },
+ {
+  "word": "one",
+  "start": 11.784,
+  "end": 11.958
+ },
+ {
+  "word": "living",
+  "start": 12.016,
+  "end": 12.272
+ },
+ {
+  "word": "cell.",
+  "start": 12.353,
+  "end": 12.899
+ },
+ {
+  "word": "Slice",
+  "start": 13.34,
+  "end": 13.735
+ },
+ {
+  "word": "one",
+  "start": 13.793,
+  "end": 14.013
+ },
+ {
+  "word": "scale",
+  "start": 14.06,
+  "end": 14.431
+ },
+ {
+  "word": "open,",
+  "start": 14.489,
+  "end": 15.0
+ },
+ {
+  "word": "and",
+  "start": 15.07,
+  "end": 15.197
+ },
+ {
+  "word": "you'll",
+  "start": 15.244,
+  "end": 15.418
+ },
+ {
+  "word": "see",
+  "start": 15.476,
+  "end": 15.662
+ },
+ {
+  "word": "two",
+  "start": 15.72,
+  "end": 15.929
+ },
+ {
+  "word": "layers.",
+  "start": 16.022,
+  "end": 16.637
+ },
+ {
+  "word": "The",
+  "start": 16.881,
+  "end": 16.997
+ },
+ {
+  "word": "top",
+  "start": 17.055,
+  "end": 17.357
+ },
+ {
+  "word": "is",
+  "start": 17.438,
+  "end": 17.531
+ },
+ {
+  "word": "stiff",
+  "start": 17.589,
+  "end": 17.868
+ },
+ {
+  "word": "fibers.",
+  "start": 17.926,
+  "end": 18.588
+ },
+ {
+  "word": "Water",
+  "start": 18.913,
+  "end": 19.261
+ },
+ {
+  "word": "barely",
+  "start": 19.354,
+  "end": 19.737
+ },
+ {
+  "word": "changes",
+  "start": 19.795,
+  "end": 20.167
+ },
+ {
+  "word": "their",
+  "start": 20.213,
+  "end": 20.364
+ },
+ {
+  "word": "length.",
+  "start": 20.422,
+  "end": 20.933
+ },
+ {
+  "word": "Underneath,",
+  "start": 21.258,
+  "end": 21.838
+ },
+ {
+  "word": "each",
+  "start": 21.908,
+  "end": 22.129
+ },
+ {
+  "word": "cell",
+  "start": 22.187,
+  "end": 22.489
+ },
+ {
+  "word": "is",
+  "start": 22.57,
+  "end": 22.651
+ },
+ {
+  "word": "wrapped",
+  "start": 22.709,
+  "end": 23.023
+ },
+ {
+  "word": "in",
+  "start": 23.058,
+  "end": 23.127
+ },
+ {
+  "word": "threads,",
+  "start": 23.208,
+  "end": 23.661
+ },
+ {
+  "word": "like",
+  "start": 23.696,
+  "end": 23.847
+ },
+ {
+  "word": "a",
+  "start": 23.87,
+  "end": 23.893
+ },
+ {
+  "word": "spool.",
+  "start": 23.963,
+  "end": 24.625
+ },
+ {
+  "word": "Water",
+  "start": 25.008,
+  "end": 25.345
+ },
+ {
+  "word": "makes",
+  "start": 25.403,
+  "end": 25.6
+ },
+ {
+  "word": "them",
+  "start": 25.635,
+  "end": 25.763
+ },
+ {
+  "word": "longer,",
+  "start": 25.832,
+  "end": 26.273
+ },
+ {
+  "word": "so",
+  "start": 26.308,
+  "end": 26.413
+ },
+ {
+  "word": "the",
+  "start": 26.482,
+  "end": 26.552
+ },
+ {
+  "word": "scale",
+  "start": 26.61,
+  "end": 26.982
+ },
+ {
+  "word": "curls",
+  "start": 27.028,
+  "end": 27.342
+ },
+ {
+  "word": "up.",
+  "start": 27.411,
+  "end": 27.748
+ },
+ {
+  "word": "Shut",
+  "start": 28.189,
+  "end": 28.433
+ },
+ {
+  "word": "tight,",
+  "start": 28.491,
+  "end": 29.002
+ },
+ {
+  "word": "the",
+  "start": 29.118,
+  "end": 29.211
+ },
+ {
+  "word": "cone",
+  "start": 29.269,
+  "end": 29.536
+ },
+ {
+  "word": "protects",
+  "start": 29.582,
+  "end": 29.989
+ },
+ {
+  "word": "its",
+  "start": 30.035,
+  "end": 30.151
+ },
+ {
+  "word": "winged",
+  "start": 30.209,
+  "end": 30.523
+ },
+ {
+  "word": "seeds.",
+  "start": 30.581,
+  "end": 31.231
+ },
+ {
+  "word": "Scientists",
+  "start": 31.614,
+  "end": 32.369
+ },
+ {
+  "word": "wet",
+  "start": 32.45,
+  "end": 32.671
+ },
+ {
+  "word": "fossil",
+  "start": 32.787,
+  "end": 33.158
+ },
+ {
+  "word": "cones,",
+  "start": 33.216,
+  "end": 33.727
+ },
+ {
+  "word": "over",
+  "start": 33.808,
+  "end": 34.017
+ },
+ {
+  "word": "eleven",
+  "start": 34.087,
+  "end": 34.389
+ },
+ {
+  "word": "million",
+  "start": 34.435,
+  "end": 34.726
+ },
+ {
+  "word": "years",
+  "start": 34.772,
+  "end": 34.981
+ },
+ {
+  "word": "old.",
+  "start": 35.039,
+  "end": 35.457
+ },
+ {
+  "word": "They",
+  "start": 35.666,
+  "end": 35.828
+ },
+ {
+  "word": "moved",
+  "start": 35.887,
+  "end": 36.13
+ },
+ {
+  "word": "too.",
+  "start": 36.188,
+  "end": 36.78
+ }
+]
